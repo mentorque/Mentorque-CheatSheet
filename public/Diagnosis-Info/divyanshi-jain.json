@@ -1,0 +1,174 @@
+{
+  "name": "Divyanshi Jain",
+  "email": "jaindivyanshi22@gmail.com",
+  "targetRole": "Financial Risk Management / Investment Banking & Financial Analysis",
+  "sections": [
+    {
+      "title": "Diagnosis Summary",
+      "sectionType": "spider",
+      "spiderGraph": {
+        "labels": ["Resume & Experience Clarity", "Answer Structure", "Technical Readiness", "Role-Specific Technical", "Behavioural Story"],
+        "values": [3.6, 3.8, 3.7, 3.0, 3.8],
+        "maxValue": 5
+      },
+      "content": "**Primary Risk: The \"Polished Analyst Without Executive Conviction\" — Communication & Confidence Risk.**\n\nDivyanshi, your profile shows a strong analytical and structural baseline. With Answer Structure at **3.8**, Behavioural Story at **3.8**, Technical Readiness at **3.7**, and Resume & Experience Clarity at **3.6**, you already know *what* to say and *how* to organize it. Backed by an MSc in Financial Risk Management from Trinity College Dublin, ACCA part-qualification, 10+ M&A/capital-raising models for ~$10M transactions at Marquee Equity, and national consulting case competition wins (including National Finalist out of 546 teams at EY SRCC Case 180), your foundational credentials are genuinely competitive.\n\nHowever, your **Communication score of 3.0** and **Overall Readiness of 3.0** expose your single critical bottleneck: **Communication & Confidence Risk**. In finance, investment banking, and risk interviews, having the right answer is only half the test—the other half is projecting calm authority, decisive pacing, and commercial conviction when challenged.\n\n**The Mapping Rule Analysis:**\n\nNotice the gap between your structural/technical scores (3.7–3.8) and your Communication delivery (3.0). When an interviewer pushes back on your DCF assumptions, asks about your transition from M&A in India to Parliamentary policy analysis in Ireland, or questions the 15% Excel VBA turnaround gain at Marquee Equity, a 3.0 in Communication suggests you soften your tone, hedge your conclusions, or rush through key financial insights instead of holding the floor like an advisor.\n\nThis \"Strong Analyst Who Sounds Tentative\" persona is your primary hurdle: you have the technical rigor to pass written screens and case rounds, but tentative delivery or over-hedging can cost you final-round offers in client-facing finance roles."
+    },
+    {
+      "title": "How This Risk Shows Up in Interviews",
+      "sectionType": "content",
+      "content": "**Scenario A: The Resume Walkthrough (15m)**\n\n**The Red Flag:** \"Divyanshi, you did Investment Banking at Marquee Equity and securities evaluation at SMC Global, then moved into a Parliamentary Analyst role in Ireland. Why are you pivoting back to finance now?\"\n\n**Justification:** With Communication at 3.0, you risk sounding apologetic or overly defensive about your non-linear path rather than framing policy research at the Houses of the Oireachtas as rigorous regulatory and socioeconomic risk analysis. If your tone wavers, interviewers may doubt your commitment to finance.\n\n---\n\n**Scenario B: The Technical Case (45m)**\n\n**The Red Flag:** \"Walk me through one of the ~$10M M&A valuation models you built at Marquee Equity. Why did you choose your terminal growth rate and WACC assumptions, and how sensitive was the valuation?\"\n\n**Justification:** Your Technical Readiness is solid (3.7), so you know the mechanics of DCF and comparable company analysis. However, at 3.0 Communication, when an interviewer challenges an assumption (\"Isn't that WACC too aggressive for a mid-market deal?\"), you may retreat into hesitant phrasing (\"I think maybe...\" or \"We just used standard inputs\") instead of calmly defending your sensitivity range with conviction.\n\n---\n\n**Scenario C: The Behavioral Blend**\n\n**The Red Flag:** \"Tell me about a time you presented a financial analysis or case recommendation where senior stakeholders disagreed with your conclusion.\"\n\n**Justification:** Although your Behavioural Story (3.8) and Structure (3.8) are strong, a 3.0 in Communication flattens the persuasive punch of the story. In high-stakes finance and consulting interviews (like your 180 Degrees Consulting wins), interviewers test whether you can command a room and stand behind data under executive pushback."
+    },
+    {
+      "title": "Priority Fix Order",
+      "sectionType": "stepper",
+      "steps": [
+        {
+          "week": "Week 1",
+          "title": "The \"Executive Conviction & Pacing\" Drill",
+          "content": "Eliminate hedging language (\"I think\", \"maybe\", \"kind of\", \"just\") from your core answers. Practice delivering your 90-second career pitch and your Marquee Equity DCF walkthrough using assertive, bottom-line-up-front (BLUF) phrasing, pausing cleanly for 1–2 seconds after key numbers. **Score Target:** Communication 3.0 → 4.0"
+        },
+        {
+          "week": "Week 2",
+          "title": "Resume Cleanup & Transition Framing",
+          "content": "Fix the literal `[verified financial indicators]` placeholder under SMC Global Securities and verify the `Sep 2026 – Present` date under Parliamentary Analyst on your CV. Craft a razor-sharp narrative linking Oireachtas regulatory/policy analysis, Trinity Financial Risk Management (OLS & GARCH), and Indian IB/equity research into one cohesive risk-and-valuation story. **Score Target:** Resume Clarity 3.6 → 4.4"
+        },
+        {
+          "week": "Week 3",
+          "title": "Adversarial Valuation & Risk Defense",
+          "content": "Since your technical baseline is strong (3.7), drill live defense under interruption: WACC/beta adjustments, DCF vs. trading/transaction comps, IPO risk assessment, and OLS/GARCH volatility modeling from your MSc. Practice holding your ground calmly when challenged. **Score Target:** Role-Specific Technical 3.0 → 4.4"
+        },
+        {
+          "week": "Week 4",
+          "title": "The Pressure Test",
+          "content": "Full-speed finance & risk mock interviews combining rapid-fire technical pushback, market-view questions, and executive stakeholder scenarios to lock in vocal authority. **Score Target:** Overall Readiness 3.0 → 4.5"
+        }
+      ],
+      "content": "Complete each phase before moving to the next. Do not skip ahead."
+    },
+    {
+      "title": "Resume-Anchored Technical Prep",
+      "sectionType": "content",
+      "content": "**Project 1: Marquee Equity — M&A & Capital-Raising Financial Models (~$10M Transactions, 15% VBA Turnaround Gain)**\n\n**Interviewer Probe:** \"Walk me through one of the 10+ financial models you built at Marquee Equity. How did you structure the DCF and comps for a ~$10M transaction, and what exactly did your Excel VBA automation do to cut turnaround time by 15%?\"\n\n**Likely Struggle:** You can describe the model tabs, but under live questioning you may rush through the valuation judgment calls (illiquidity discounts for $10M private deals, terminal multiple vs. perpetuity growth) or give a vague explanation of the VBA macro.\n\n**Prep Drill:** Prepare a crisp 90-second walkthrough: \"For a ~$10M mid-market transaction, public comps alone overstate value due to scale and liquidity differences, so I anchored the valuation on a 5-year unlevered DCF cross-checked with size-adjusted precedent transactions and sensitivity tables across WACC and terminal growth. To eliminate manual formatting and data-pull bottlenecks across 10+ deal drafts, I wrote Excel VBA macros to automate sensitivity table generation, standardized ratio outputs, and slide-ready summary exports, cutting model turnaround time by roughly 15%.\"\n\n---\n\n**Project 2: SMC Global Securities — Fundamental Analysis & IPO Evaluation (20+ Securities, 5+ IPOs)**\n\n**Interviewer Probe:** \"Which specific financial indicators did you prioritize when evaluating those 20+ securities and 5+ IPOs, and give me one example where your risk assessment led you to recommend passing on an IPO.\"\n\n**Likely Struggle:** Note that your resume currently displays a placeholder (`[verified financial indicators]`)—if an interviewer spots that or asks for concrete metrics, sounding vague will immediately hurt confidence. You must name exact ratios and an actual investment thesis.\n\n**Prep Drill:** Replace the placeholder on your CV and prepare a concrete thesis: \"Across 20+ equities and 5+ IPOs, I focused on cash conversion (CFO/EBITDA), debt-service coverage, ROE sustainability, and EV/EBITDA or P/B multiples relative to sector peers. For IPOs, I specifically scrutinized promoter dilution, use of proceeds (debt paydown vs. capex), and working-capital stretch prior to listing to flag valuation risk.\"\n\n---\n\n**Project 3: Trinity MSc & Houses of the Oireachtas — Quantitative Risk (OLS & GARCH) & Policy Datasets**\n\n**Interviewer Probe:** \"How does your MSc work in OLS & GARCH modeling and your Parliamentary Analyst role in Ireland apply to a commercial Financial Risk or Finance Analyst seat?\"\n\n**Likely Struggle:** Treating your Oireachtas role as pure non-finance policy work and failing to highlight the shared analytical core: analyzing 8–10 messy socioeconomic datasets, regulatory risk evaluation, and translating complex evidence into executive briefs.\n\n**Prep Drill:** Bridge them confidently: \"In financial risk, you need both quantitative modeling and regulatory judgment. My Trinity MSc grounded me in OLS regression and GARCH volatility clustering for time-series risk, while my Parliamentary Analyst role trained me to synthesize 8–10 multi-source datasets into concise, defensible briefs for senior decision-makers on tight legislative timelines—the exact skill set needed for risk committees and investment memos.\""
+    },
+    {
+      "title": "Interview Answer Construction Guidance",
+      "sectionType": "content",
+      "content": "**Project:** Streamlining M&A financial modeling workflows and valuation delivery at Marquee Equity.\n\n**Baseline Answer (Score 3.0 - Competent but Tentative):**\n\"At Marquee Equity, I worked as an Investment Banking Analyst for three months. I built around 10 financial models for M&A and capital-raising deals of about $10M. Models took a lot of time to update manually, so I used some Excel VBA to automate parts of it, which helped save maybe 15% of the time and supported client proposals.\"\n\n**Fixed Answer (Score 4.5+ - Assertive, Commercial & Executive):**\n\"At Marquee Equity, our deal team needed to turn around investor-ready valuation models and proposal decks for mid-market M&A and capital-raising mandates averaging $10M—where manual updates across sensitivity tables and summary outputs were slowing client delivery. (Situation) My mandate was to build reliable valuation drafts while eliminating repetitive workflow friction across concurrent deals. (Task) I built 10+ integrated 3-statement and DCF/comps models tailored to mid-market risk profiles, and engineered Excel VBA macros to automate sensitivity grid refreshes, error checks, and summary table formatting for client proposals. (Action) This cut model turnaround time by an estimated 15%, standardized output quality across our deal pipeline, and directly supported senior bankers in live client valuation discussions. (Result)\"\n\n**Justification:** Both answers cover the same facts, but the Fixed version removes weak qualifiers (\"around\", \"maybe\", \"some\"), leads with the commercial bottleneck, uses decisive active verbs (\"engineered\", \"standardized\", \"cut\"), and projects the composure expected in banking and financial risk interviews."
+    },
+    {
+      "title": "High-Risk Questions (The Landmines)",
+      "sectionType": "content",
+      "content": "\"Why did you move from Investment Banking at Marquee Equity into a Parliamentary Analyst role in Ireland, and why are you returning to finance now?\" **(Risk: Communication 3.0 — must be delivered with zero hesitation)**\n\n\"On your resume under SMC Global Securities, what specific financial indicators did you use to evaluate those 5+ IPOs, and what was your worst call?\" **(Risk: Resume Clarity 3.6 + Confidence — especially given the `[verified financial indicators]` placeholder on the CV)**\n\n\"Walk me through how you would value a $10M private company with negative free cash flow for the next two years.\" **(Risk: Role-Specific Technical 3.0 — testing composure under technical pressure)**\n\n\"Explain when you would use GARCH over standard historical volatility or OLS, and what assumptions break down during a market shock.\" **(Risk: Technical Readiness 3.7 — defending Trinity MSc quant skills concisely)**\n\n\"You have three short internships (2–3 months each) and a recent policy role. How do we know you will stay and perform in a demanding full-time finance role?\" **(Risk: Communication & Confidence 3.0 — testing ownership and commitment)**\n\n\"Tell me about a time in your EY SRCC or 180 Degrees Consulting case competitions where your team disagreed on the financial model. How did you persuade them?\" **(Risk: Communication 3.0 — converting a 3.8 behavioral story into persuasive spoken presence)**\n\n\"How far along are you with your ACCA exams, and how do you balance technical accounting standards with forward-looking financial risk modeling?\" **(Risk: Resume Clarity 3.6 — clarifying ACCA part-qualified status cleanly)**"
+    },
+    {
+      "title": "Mock Interview Plan (Mentor-Led)",
+      "sectionType": "mockGraphs",
+      "graphs": [
+        {
+          "title": "Mock Interview Timeline",
+          "type": "timeline",
+          "data": [
+            {
+              "timing": "Week 2, Day 1",
+              "label": "Session 1: Executive Presence & Career Narrative",
+              "duration": "45 minutes",
+              "objective": "Eliminate hedging language and establish confident pacing on the India-to-Ireland and policy-to-finance story. Move Communication from 3.0 toward 4.0."
+            },
+            {
+              "timing": "Week 2, Day 5",
+              "label": "Session 2: Valuation, Risk & Quant Deep-Dive",
+              "duration": "50 minutes",
+              "objective": "Stress-test DCF, WACC, IPO evaluation, Excel VBA, and OLS/GARCH modeling with deliberate interruptions to test composure."
+            },
+            {
+              "timing": "Week 3, Day 3",
+              "label": "Session 3: Stakeholder Pushback & Case Defense",
+              "duration": "45 minutes",
+              "objective": "Leverage her 3.8 Behavioral strength and consulting case wins to practice commanding disagreement and defending numbers to senior stakeholders."
+            },
+            {
+              "timing": "Week 4, Day 2",
+              "label": "Session 4: The Final Pressure Test",
+              "duration": "60 minutes",
+              "objective": "Full-intensity Investment Banking / Financial Risk simulation including rapid-fire market & technical drills. Validate Overall Readiness reaches 4.5."
+            }
+          ]
+        },
+        {
+          "title": "Focus Areas by Session",
+          "type": "bar",
+          "data": [
+            { "label": "Session 1: Communication & Confidence", "value": 10, "max": 10 },
+            { "label": "Session 2: Valuation & Risk Defense", "value": 9, "max": 10 },
+            { "label": "Session 3: Stakeholder Persuasion", "value": 8, "max": 10 },
+            { "label": "Session 4: Full Simulation", "value": 10, "max": 10 }
+          ]
+        }
+      ],
+      "content": "**Session 1: Executive Presence & Career Narrative**\n\n**Focus:** Pacing, vocal authority, and the career transition story.\n\n**Mentor Push:** Flag every hedge word (\"maybe\", \"kind of\", \"I think\"). Interrupt her 90-second intro if she sounds tentative about moving from Oireachtas policy work back to financial risk/IB.\n\n---\n\n**Session 2: Valuation, Risk & Quant Deep-Dive**\n\n**Focus:** DCF/comps for $10M deals, IPO indicators, Excel VBA, and OLS/GARCH.\n\n**Mentor Push:** Challenge her assumptions mid-answer (\"That terminal growth rate is unrealistic—defend it\"). Grade not just whether her math is right, but whether she stays calm and authoritative under pushback.\n\n---\n\n**Session 3: Stakeholder Persuasion & Case Defense**\n\n**Focus:** Consulting case wins (EY SRCC, 180 Degrees) and Marquee Equity client proposals.\n\n**Mentor Push:** Roleplay a skeptical MD or risk committee member who disagrees with her valuation or policy brief. Demand a crisp 60-second executive defense.\n\n---\n\n**Session 4: The Final Pressure Test**\n\n**Focus:** Full 60-minute finance & risk interview simulation.\n\n**Mentor Push:** Mix rapid-fire technicals, market awareness, and behavioral stress tests. Verify that Communication and Overall Readiness consistently hit 4.5/5."
+    },
+    {
+      "title": "Expected Outcome",
+      "sectionType": "expectedOutcome",
+      "currentScore": 3.0,
+      "targetScore": 4.5,
+      "maxScore": 5,
+      "metrics": [
+        { "label": "Resume walkthrough", "current": "3.6", "target": "4.5" },
+        { "label": "Answer Structure", "current": "3.8", "target": "4.5" },
+        { "label": "Role-Specific Technical", "current": "3.0", "target": "4.5" },
+        { "label": "Behavioral + Technical", "current": "3.8", "target": "4.5" }
+      ],
+      "content": "**Target Average Score: 4.5**\n\n**Measurable Change:**\n\n- Move from hesitant, qualified phrasing (\"I built around 10 models and saved maybe 15% time\") to crisp, executive ownership (\"I built 10+ integrated valuation models for $10M transactions and engineered VBA automation that cut turnaround time by 15%\").\n- Turn the Parliamentary Analyst experience from a perceived detour into a clear differentiator in regulatory risk analysis and executive briefing.\n- The \"After\" Persona: A \"Composed, Client-Ready Financial Risk & Valuation Analyst\" whose spoken confidence finally matches her Trinity MSc, ACCA progress, and national case competition track record."
+    },
+    {
+      "title": "How to Use This Plan",
+      "sectionType": "howToUse",
+      "candidateSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Complete Week 1 Conviction Drill & fix CV typos before Session 1",
+          "content": "Remove the `[verified financial indicators]` placeholder and verify dates on your CV, then record 60-second zero-hedge pitches for each role. Targets Communication (3.0 → 4.0)."
+        },
+        {
+          "icon": "FileText",
+          "title": "Log every hesitation trigger",
+          "content": "After each mock, write down the exact moment your tone softened or you hedged an answer—was it a technical challenge, a career-gap question, or a number defense?"
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Re-record challenged answers within 24 hours",
+          "content": "Listen back to your recordings on 1x speed. Re-record any answer containing filler/hedge words until the conclusion lands cleanly and decisively."
+        },
+        {
+          "icon": "Target",
+          "title": "Do NOT proceed until previous session scores 4.5/5+",
+          "content": "Because your Structure and Technical scores are already 3.7–3.8, your gate is delivery authority. Do not advance to Session 4 until Communication hits 4.0+."
+        }
+      ],
+      "mentorSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Hold the bar on delivery, not just correctness",
+          "content": "Do not pass a technically correct answer if it is delivered tentatively or with hedging qualifiers. Require advisor-level conviction."
+        },
+        {
+          "icon": "AlertCircle",
+          "title": "Challenge assumptions mid-answer",
+          "content": "Interrupt respectfully to test composure (\"Why that WACC?\" / \"Why should we ignore your policy detour?\"). Observe whether she defends calmly or retreats."
+        },
+        {
+          "icon": "FileText",
+          "title": "Give specific feedback on vocal pacing and phrasing",
+          "content": "Note exact hedge phrases used and mark whether the issue was confidence, transition framing, or technical articulation under pressure."
+        },
+        {
+          "icon": "Ban",
+          "title": "Reset expectations",
+          "content": "Passing Session 4 validates interview readiness, not a guaranteed offer. Finance interviews vary widely by desk and firm—use Session 4 to lock in repeatable composure."
+        }
+      ],
+      "content": "**Non-negotiable rule:**\nIf you fail Session 4 (score <4.5/5), repeat Sessions 2-4 in Week 5. Do not apply to top-tier IB or risk roles until you pass Session 4.\n\n**Timeline:**\n- Week 1: Conviction Drill & CV Cleanup (`[verified financial indicators]` fix)\n- Week 2: Sessions 1-2 (Executive Presence + Valuation & Risk Defense)\n- Week 3: Session 3 (Stakeholder Persuasion & Case Defense)\n- Week 4: Session 4 (Final Pressure Test)\n- Week 5: Buffer for repetition if needed\n\nStart Week 1 Conviction Drill today. Send your cleaned CV and your recorded 90-second career narrative to your mentor before Session 1."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "name": "Anurag Jaipal Rathore",
+  "email": "anuragrathore722@gmail.com",
+  "targetRole": "Application Support & Data Analytics / Operational Reporting Analyst",
+  "sections": [
+    {
+      "title": "Diagnosis Summary",
+      "sectionType": "spider",
+      "spiderGraph": {
+        "labels": ["Resume & Experience Clarity", "Answer Structure", "Technical Readiness", "Role-Specific Technical", "Behavioural Story"],
+        "values": [2.6, 2.4, 1.4, 1.25, 2.2],
+        "maxValue": 5
+      },
+      "content": "**Primary Risk: The \"Silent Support Operator\" — Communication & Confidence Risk (Compounded by Severe Technical Articulation Gap).**\n\nAnurag, your diagnostic assessment reveals a critical readiness gap. On paper, you bring 4+ years of experience across data reconciliation, SAP ERP exception analysis at WNS Global Services, 100,000-row dataset checks at AM Infoweb, and current hospitality systems administration (Procure Wizard, Sage 200, Oracle Opera Cloud, Simphony, Alkimii) at Clayton Hotel Liffey Valley, paired with an MSc in Data Analytics from the National College of Ireland.\n\nHowever, your **Communication score of 1.25**, **Overall Readiness of 1.25**, and **Technical score of 1.4** (Technical Readiness Score: **1.83**) show that in a live interview, you are unable to project confidence, organize your thoughts cleanly (Structure: **2.4**), or defend the technical mechanics behind your work.\n\n**The Mapping Rule Analysis:**\n\nYour Behavioural score (**2.2**) and Resume Clarity (**2.6**) are weak, but the twin anchor dragging your Overall Readiness down to **1.25** is **Communication (1.25)** combined with **Technical (1.4)**. When an interviewer asks *\"Walk me through how you reduced invoice-matching delays by 25% across €180k in monthly POs\"* or *\"How did you build the dashboards for 35 users at WNS?\"*, hesitant phrasing, low vocal conviction, and shallow technical explanations make it sound as if you only performed basic manual data entry rather than genuine root-cause analysis, SQL/Python querying, and cross-system troubleshooting.\n\nThis \"Hesitant Ticket-Handler\" persona is your primary hurdle: hiring managers see an MSc in Data Analytics and SAP/SQL/Power BI on your CV, but in the room, tentative delivery and an inability to explain technical workflows cause immediate rejection."
+    },
+    {
+      "title": "How This Risk Shows Up in Interviews",
+      "sectionType": "content",
+      "content": "**Scenario A: The Resume Walkthrough (15m)**\n\n**The Red Flag:** \"Anurag, you worked as a Data Analyst at WNS and now you are a Procurement & Store Administrator at Clayton Hotel. Why did you step into store administration, and what are you targeting next?\"\n\n**Justification:** With Communication at 1.25 and Resume Clarity at 2.6, you are likely to give a hesitant, apologetic answer that sounds disconnected rather than framing Clayton Hotel as hands-on hospitality ERP and application support (Procure Wizard, Sage 200, Oracle Opera Cloud) while completing your MSc in Dublin.\n\n---\n\n**Scenario B: The Technical Case (45m)**\n\n**The Red Flag:** \"At WNS, you investigated SAP ERP discrepancies across four business units and built dashboards for 35 users that cut reporting time by 30%. Walk me through the exact SQL queries, data model, or Python scripts you used.\"\n\n**Justification:** Your Technical score of 1.4 is a major red flag. When pressed for concrete SQL joins, Excel/Power BI data modeling, or Python reconciliation logic, you risk freezing up, giving vague one-liners (\"I used Power BI and Excel to clean the data\"), or admitting you cannot explain the technical pipeline behind your own resume bullets.\n\n---\n\n**Scenario C: The Behavioral Blend**\n\n**The Red Flag:** \"Tell me about a time a supplier or Finance stakeholder pushed back on a pricing or invoice discrepancy you flagged at Clayton Hotel. How did you handle it?\"\n\n**Justification:** With Behavioural at 2.2, Answer Structure at 2.4, and Communication at 1.25, the story lacks a clear conflict, personal decision, and confident delivery. Instead of showing how you drove cross-system issue resolution through to closure, you trail off after describing routine email follow-ups."
+    },
+    {
+      "title": "Priority Fix Order",
+      "sectionType": "stepper",
+      "steps": [
+        {
+          "week": "Week 1",
+          "title": "The \"Voice, Pacing & Ownership\" Foundation",
+          "content": "Before fixing complex technical stories, stabilize your delivery. Record a daily 60-second walkthrough of your Clayton Hotel and WNS roles—speaking at full volume, eliminating filler pauses, and finishing every sentence cleanly without trailing off. **Score Target:** Communication 1.25 → 2.8"
+        },
+        {
+          "week": "Week 2",
+          "title": "Technical \"First Principles\" (SQL, Excel, Power BI & Support Triage)",
+          "content": "Rebuild your technical credibility from the ground up. Practice explaining out loud: SQL joins/GROUP BY/window functions for discrepancy checks, Power BI star-schema modeling & DAX basics, Python pandas reconciliation scripts, and structured application support triage (L1/L2 escalation, root-cause analysis). **Score Target:** Technical 1.4 → 3.2"
+        },
+        {
+          "week": "Week 3",
+          "title": "The \"Structure & Transition\" Drill",
+          "content": "Convert your top 6 resume bullets (Clayton Hotel €180k POs, WNS 35-user dashboards, AM Infoweb 100k-row checks) into crisp 60–90 second STAR stories. Anchor your pivot clearly: bridging ERP/hospitality application support with data analytics. **Score Target:** Structure 2.4 → 3.8; Resume Clarity 2.6 → 3.8"
+        },
+        {
+          "week": "Week 4",
+          "title": "The Pressure Test",
+          "content": "Full-speed mock interviews combining live SQL/troubleshooting probes, cross-system incident scenarios, and assertive stakeholder storytelling. **Score Target:** Overall Readiness 1.25 → 4.5"
+        }
+      ],
+      "content": "Complete each phase before moving to the next. Do not skip ahead."
+    },
+    {
+      "title": "Resume-Anchored Technical Prep",
+      "sectionType": "content",
+      "content": "**Project 1: Clayton Hotel Liffey Valley — Cross-System Discrepancy & €180k PO Reconciliation**\n\n**Interviewer Probe:** \"Walk me through how a pricing or quantity exception happens between Procure Wizard, Sage 200, and Oracle Opera/Simphony. How did you investigate those 400 monthly POs and cut invoice-matching delays by 25%?\"\n\n**Likely Struggle:** Mapping to Technical (1.4) and Communication (1.25), you may name the three systems without explaining how data flows between them or how you isolated the root cause of a 3-way match failure (PO vs. Goods Received Note vs. Supplier Invoice).\n\n**Prep Drill:** Practice this exact explanation aloud: \"At Clayton Hotel, ordering happened in Procure Wizard across six departments, while accounting and invoice matching ran through Sage 200. Discrepancies arose when suppliers delivered partial quantities, substituted SKUs, or billed outdated contract prices—blocking 3-way matching across our ~400 monthly POs (€180k). I pulled weekly exception exports, reconciled PO line items against goods-receiving logs and supplier credit notes, and categorized recurring errors by supplier. By resolving price-file mismatches directly with our top 40 suppliers and standardizing receiving sign-off across the six departments, I cut invoice-matching delays by 25%.\"\n\n---\n\n**Project 2: WNS Global Services — SAP ERP Exceptions & 35-User Dashboards (30% Time Reduction)**\n\n**Interviewer Probe:** \"What were the 30–50 monthly SAP ERP discrepancies you found across four business units? How did you automate the 6 weekly datasets to halve turnaround time?\"\n\n**Likely Struggle:** Saying \"I made Power BI dashboards\" without explaining the data extraction, transformation, or validation logic.\n\n**Prep Drill:** Specify the workflow and tools: \"Ahead of financial close, I extracted spend, PO, vendor, and invoice tables from SAP ERP and ran validation checks in SQL and Excel—looking for duplicate vendor master records, unapproved POs, and mismatched cost-center mappings (30–50 exceptions/month). Previously, analysts manually VLOOKUPed six separate CSVs every week. I standardized the schema, built a repeatable Power Query/SQL transformation pipeline feeding a Power BI dashboard for ~35 procurement and finance users, which cut manual reporting time by ~30% and halved weekly turnaround.\"\n\n---\n\n**Project 3: AM Infoweb & Hospitality Procurement Dashboard — 100k-Row Anomalies & Python/Excel**\n\n**Interviewer Probe:** \"How did you check 100,000-row datasets for anomalies at AM Infoweb, and what is your Python/Excel Hospitality Procurement Dashboard actually doing?\"\n\n**Likely Struggle:** At 1.4 Technical, you may struggle to explain basic pandas or SQL anomaly queries, or be caught off guard if asked why your Dalata-modelled dashboard is still listed as 'Developing'.\n\n**Prep Drill:** Be concrete and honest: \"At AM Infoweb, I used SQL and Python (pandas) to profile weekly 100k-row operational files—checking null rates, negative quantities, timestamp gaps, and duplicate transaction IDs before escalating broken upstream feeds. For my Hospitality Procurement Intelligence Dashboard, I am using synthetic Dalata-style procurement data in Python and Excel to model supplier price variance, par-level breaches, and category spend—turning my day-to-day hotel procurement workflow into a portfolio-ready analytics case.\""
+    },
+    {
+      "title": "Interview Answer Construction Guidance",
+      "sectionType": "content",
+      "content": "**Project:** Reducing invoice-matching delays by 25% across €180k monthly POs at Clayton Hotel Liffey Valley.\n\n**Baseline Answer (Score 1.25 - Hesitant & Unstructured):**\n\"At Clayton Hotel, I work with Procure Wizard and Sage 200. There were issues with purchase orders and supplier invoices not matching. I checked the orders and talked to suppliers and Finance. After that, invoice matching got 25% faster.\"\n\n**Fixed Answer (Score 4.5+ - Confident, Technical & Structured):**\n\"At Clayton Hotel Liffey Valley, our Finance team was losing hours every week to failed 3-way invoice matches across roughly 400 monthly purchase orders worth €180k, because Procure Wizard order records, central store deliveries, and Sage 200 supplier invoices frequently conflicted on unit pricing and short-shipped quantities. (Situation) As Procurement & Store Administrator, I needed to trace the root causes across six departments and 40 suppliers so month-end stock and Finance close stayed accurate. (Task) I built a weekly exception reconciliation log comparing Procure Wizard POs against goods-received notes and Sage 200 invoice queues, isolated the recurring pricing and unit-of-measure mismatches by vendor, and drove direct resolution with suppliers to issue credit notes and update master price lists—while coaching 20+ internal ordering users on standardized receiving checks. (Action) This reduced invoice-matching delays by 25%, prevented F&B stock-outs across all six departments, and gave eight Finance and Operations stakeholders reliable par-level and month-end reporting. (Result)\"\n\n**Justification:** The Fixed answer replaces vague phrases (\"there were issues\", \"checked the orders\") with exact systems, business stakes (€180k/400 POs), technical mechanics (3-way match, exception log, master price lists), and clear personal ownership—directly fixing Communication (1.25), Technical (1.4), and Structure (2.4)."
+    },
+    {
+      "title": "High-Risk Questions (The Landmines)",
+      "sectionType": "content",
+      "content": "\"Write or walk me through a SQL query to find duplicate invoices or unmatched POs between two tables.\" **(Risk: Technical 1.4 — cannot hide behind tool names without basic SQL fluency)**\n\n\"Why did you move from a Data Analyst role at WNS into a Procurement & Store Administrator role at a hotel?\" **(Risk: Communication 1.25 + Resume Clarity 2.6 — sounds like a step backward unless framed deliberately)**\n\n\"Explain how Procure Wizard, Sage 200, and Oracle Opera/Simphony integrate—or fail to integrate—in your daily support work.\" **(Risk: Technical 1.4 — probes real application support depth vs. basic user entry)**\n\n\"At WNS, how exactly did you halve weekly report turnaround across six datasets? Walk me through the before and after.\" **(Risk: Answer Structure 2.4 + Technical 1.4)**\n\n\"Tell me about a time you escalated a critical data or system issue and a stakeholder pushed back or ignored it.\" **(Risk: Behavioural 2.2 + Communication 1.25)**\n\n\"Your CV says you are 'developing' the Hospitality Procurement Intelligence Dashboard. What have you actually built so far, and what insight did it uncover?\" **(Risk: Technical 1.4 — probes whether the project is real or just a placeholder)**\n\n\"You hold an MSc in Data Analytics from NCI, yet your core work is operational reconciliation. Are you applying for Application Support or Data Analytics roles?\" **(Risk: Communication 1.25 — requires a decisive, confident positioning statement)**"
+    },
+    {
+      "title": "Mock Interview Plan (Mentor-Led)",
+      "sectionType": "mockGraphs",
+      "graphs": [
+        {
+          "title": "Mock Interview Timeline",
+          "type": "timeline",
+          "data": [
+            {
+              "timing": "Week 2, Day 1",
+              "label": "Session 1: Communication & Delivery Reset",
+              "duration": "45 minutes",
+              "objective": "Fix vocal volume, pacing, and sentence completion on the Clayton Hotel and WNS walkthroughs. Move Communication from 1.25 toward 2.8."
+            },
+            {
+              "timing": "Week 2, Day 5",
+              "label": "Session 2: Technical & Application Support Deep-Dive",
+              "duration": "50 minutes",
+              "objective": "Drill SQL reconciliation queries, Power BI modeling, Python pandas, and L1/L2 ERP troubleshooting workflows to lift Technical from 1.4 toward 3.2."
+            },
+            {
+              "timing": "Week 3, Day 3",
+              "label": "Session 3: Structured STAR & Stakeholder Escalations",
+              "duration": "45 minutes",
+              "objective": "Test 60-second STAR stories on supplier disputes, 100k-row data anomalies, and non-technical stakeholder communication."
+            },
+            {
+              "timing": "Week 4, Day 2",
+              "label": "Session 4: The Final Pressure Test",
+              "duration": "60 minutes",
+              "objective": "Full-length Application Support / Data Analyst simulation with live technical troubleshooting and rapid follow-ups. Validate Overall Readiness reaches 4.5."
+            }
+          ]
+        },
+        {
+          "title": "Focus Areas by Session",
+          "type": "bar",
+          "data": [
+            { "label": "Session 1: Communication & Confidence", "value": 10, "max": 10 },
+            { "label": "Session 2: Technical & SQL/ERP Depth", "value": 10, "max": 10 },
+            { "label": "Session 3: Structure & Behavioural Stories", "value": 8, "max": 10 },
+            { "label": "Session 4: Full Simulation", "value": 10, "max": 10 }
+          ]
+        }
+      ],
+      "content": "**Session 1: Communication & Delivery Reset**\n\n**Focus:** Vocal clarity, confidence, and career positioning.\n\n**Mentor Push:** Time his \"Tell me about yourself\" and Clayton Hotel walkthrough. If he trails off, mumbles, or stops under 45 seconds, stop and make him repeat the answer with clear pacing and complete endings.\n\n---\n\n**Session 2: Technical & Application Support Deep-Dive**\n\n**Focus:** SQL, Power BI, Python, SAP ERP, and hospitality systems triage.\n\n**Mentor Push:** Do not accept \"I used SQL/Python.\" Ask him to verbalize a `LEFT JOIN` to find unmatched POs, explain how he standardized the 6 WNS datasets, and walk through an L2 ticket escalation step-by-step.\n\n---\n\n**Session 3: Structured STAR & Stakeholder Escalations**\n\n**Focus:** Non-technical stakeholder communication and supplier/Finance conflict.\n\n**Mentor Push:** Demand specific incidents from WNS, AM Infoweb, and Clayton Hotel. Interrupt if he slips into \"we did this\"—force \"I investigated, I escalated, I resolved.\"\n\n---\n\n**Session 4: The Final Pressure Test**\n\n**Focus:** Rapid-fire technical troubleshooting + behavioral interview.\n\n**Mentor Push:** Throw live scenarios: \"Monday morning, 20 ordering users can't sync Procure Wizard POs to Sage 200 before month-end close—walk me through your first 15 minutes.\" Verify Overall Readiness moves from 1.25 toward 4.5."
+    },
+    {
+      "title": "Expected Outcome",
+      "sectionType": "expectedOutcome",
+      "currentScore": 1.25,
+      "targetScore": 4.5,
+      "maxScore": 5,
+      "metrics": [
+        { "label": "Resume walkthrough", "current": "2.6", "target": "4.5" },
+        { "label": "Answer Structure", "current": "2.4", "target": "4.5" },
+        { "label": "Technical Readiness", "current": "1.4", "target": "4.5" },
+        { "label": "Communication + Behavioural", "current": "1.25", "target": "4.5" }
+      ],
+      "content": "**Target Average Score: 4.5**\n\n**Measurable Change:**\n\n- Move from \"I checked orders in Procure Wizard and Sage 200\" to \"I reconciled 400 monthly POs worth €180k across Procure Wizard and Sage 200, isolated vendor price-file mismatches causing 3-way match failures, and cut invoice-matching delays by 25%.\"\n- Replace vague tool-dropping with confident, step-by-step explanations of SQL exception queries, Power BI standardization across 6 datasets, and structured L1/L2 application support triage.\n- The \"After\" Persona: A \"Composure-Ready Application Support & Data Analyst\" who bridges ERP/hospitality systems operations with hands-on SQL, Python, and Power BI problem-solving."
+    },
+    {
+      "title": "How to Use This Plan",
+      "sectionType": "howToUse",
+      "candidateSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Complete Week 1 Voice & Ownership Drill before Session 1",
+          "content": "Record a 60-second pitch for Clayton Hotel and WNS every day for 7 days. Focus on speaking clearly, finishing sentences, and owning your actions. Targets Communication (1.25 → 2.8)."
+        },
+        {
+          "icon": "FileText",
+          "title": "Write out your SQL, Power BI, and ERP triage cheat-sheet",
+          "content": "After each session, write down every technical question you couldn't answer cleanly—especially SQL joins, 3-way invoice matching, and SAP exception logic."
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Re-practice failed questions within 24 hours",
+          "content": "Say the corrected answer out loud three times until it flows naturally without reading notes."
+        },
+        {
+          "icon": "Target",
+          "title": "Do NOT proceed until previous session scores 4.0/5+",
+          "content": "Each session is a gate. Do not move to Session 4 pressure testing until your Communication (1.25) and Technical (1.4) foundations are rebuilt."
+        }
+      ],
+      "mentorSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Follow session instructions exactly",
+          "content": "Do not soften technical or delivery standards. At 1.25 Communication and 1.4 Technical, polite passes will only set the candidate up to fail live interviews."
+        },
+        {
+          "icon": "AlertCircle",
+          "title": "Probe until candidate explains the actual mechanism",
+          "content": "Never accept \"I used SQL/Python/Power BI\" at face value. Ask *how* the query joined tables, *what* the exception rule was, and *what* he personally said to the supplier."
+        },
+        {
+          "icon": "FileText",
+          "title": "Separate delivery feedback from technical gaps",
+          "content": "After each mock, explicitly list whether a failed question was a Communication issue (hesitation/low volume) or a Technical knowledge gap."
+        },
+        {
+          "icon": "Ban",
+          "title": "Reset expectations",
+          "content": "Passing Session 4 validates interview readiness, not a guaranteed offer. Continue refining live troubleshooting speed and target-role alignment."
+        }
+      ],
+      "content": "**Non-negotiable rule:**\nIf you fail Session 4 (score <4.5/5), repeat Sessions 2-4 in Week 5. Do not apply to competitive Application Support or Data Analyst roles until you pass Session 4.\n\n**Timeline:**\n- Week 1: Voice, Pacing & Ownership Drill (daily recordings)\n- Week 2: Sessions 1-2 (Delivery Reset + Technical SQL/ERP Deep-Dive)\n- Week 3: Session 3 (Structured STAR & Stakeholder Escalations)\n- Week 4: Session 4 (Final Pressure Test)\n- Week 5: Buffer for repetition if needed\n\nStart Week 1 Voice & Ownership Drill today. Record your 60-second Clayton Hotel and WNS walkthroughs and send them to your mentor before Session 1."
+    }
+  ]
+}

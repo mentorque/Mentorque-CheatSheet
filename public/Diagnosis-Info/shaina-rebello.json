@@ -1,0 +1,174 @@
+{
+  "name": "Shaina Emily Rebello",
+  "email": "shaina.rebello18@gmail.com",
+  "targetRole": "Data Analytics / AI Quality & Data Operations Analyst",
+  "sections": [
+    {
+      "title": "Diagnosis Summary",
+      "sectionType": "spider",
+      "spiderGraph": {
+        "labels": ["Resume & Experience Clarity", "Answer Structure", "Technical Readiness", "Role-Specific Technical", "Behavioural Story"],
+        "values": [2.6, 3, 1.9, 1.67, 3.8],
+        "maxValue": 5
+      },
+      "content": "**Primary Risk: The \"Story-Strong, Technically Tentative\" Paradox — Communication & Confidence Risk (Compounded by Technical Depth Gap).**\n\nShaina, your diagnostic scores show a very distinct split. You actually have a strong **Behavioural Story score of 3.8** and a solid **Answer Structure of 3.0**—your customer operations, DSAT root-cause analysis, and 100% quality track record at Teleperformance Ireland and Mintleaf give you relatable, structured real-world stories.\n\nHowever, your **Communication score of 1.75** and **Overall Readiness of 1.75**, paired with **Technical at 1.9** (Technical Readiness Score: **1.67**), reveal why you are getting blocked before final rounds. The moment an interview shifts from general behavioural storytelling into vocal authority or technical defense—such as explaining your DCU CatBoost elite-athlete project (R² = 0.94, 91 time-series features) or your PySpark Amazon review pipeline—your confidence drops, your pacing becomes hesitant, and your technical explanations stay surface-level.\n\n**The Mapping Rule Analysis:**\n\nYour **Resume & Experience Clarity (2.6)** also creates friction: your CV spills onto a sparse second page, lists overlapping Teleperformance roles starting the same month (`Mar 2026`), and includes beginner-level virtual internship projects (Titanic survival prediction, Cats vs. Dogs CNN, text-based ATM simulation) alongside an MSc in Computing (Data Analytics) from DCU. When interviewers probe *why* you built those models or *how* you validated them, **1.75 Communication** and **1.9 Technical** make you sound unsure of your own analytics skills.\n\nThis \"Strong Operational Reviewer Who Loses Confidence on Technicals\" persona is your main hurdle: you come across well on people and process questions, but hesitant delivery and weak technical defense cost you Data Analytics offers."
+    },
+    {
+      "title": "How This Risk Shows Up in Interviews",
+      "sectionType": "content",
+      "content": "**Scenario A: The Resume Walkthrough (15m)**\n\n**The Red Flag:** \"Shaina, walk me through your background—how do your AI quality review work at Teleperformance, your Mintleaf supervisor role, and those 2024 virtual internships prepare you for a full-time Data Analyst role?\"\n\n**Justification:** With Communication at 1.75 and Resume Clarity at 2.6, you risk sounding apologetic or rushed when connecting operational QA/hospitality roles to your DCU MSc in Data Analytics, rather than pitching a confident, unified narrative around data quality, bias detection, and root-cause analysis.\n\n---\n\n**Scenario B: The Technical Case (45m)**\n\n**The Red Flag:** \"In your DCU project on Elite Athletes, you engineered 91 time-series features and hit an R² of 0.94 with CatBoost. How did you prevent data leakage across training sessions, and why CatBoost over XGBoost or ARIMA?\"\n\n**Justification:** Your Technical score (1.9) and Technical Readiness Score (1.67) indicate that while you can state the final metric (R² = 0.94), you struggle under follow-up questioning on train/test splitting for time-series data, feature selection, SQL querying, or why an accuracy metric on Titanic/CNN doesn't prove production readiness.\n\n---\n\n**Scenario C: The Behavioral Blend**\n\n**The Red Flag:** \"Tell me about a recurring DSAT or AI classification bias pattern you uncovered at Teleperformance Ireland. How did you convince Team Leaders to act on your findings?\"\n\n**Justification:** Behavioural Story (3.8) and Structure (3.0) are your strengths here—you know the situation and outcome. The risk is **Communication (1.75)**: if you speak too softly, rush through your DSAT metrics, or sound tentative when describing how you influenced Team Leaders, your 100% quality achievement loses its executive impact."
+    },
+    {
+      "title": "Priority Fix Order",
+      "sectionType": "stepper",
+      "steps": [
+        {
+          "week": "Week 1",
+          "title": "The \"Vocal Presence & Crisp Intro\" Drill",
+          "content": "Fix the 1.75 Communication bottleneck first. Record a daily 60-second pitch connecting your DCU MSc, Teleperformance AI QA (50+ cases/day, 100% quality), and Python/SQL toolkit. Focus on steady volume, clean pauses after metrics, and zero filler/trailing endings. **Score Target:** Communication 1.75 → 3.2"
+        },
+        {
+          "week": "Week 2",
+          "title": "Technical \"First Principles\" (CatBoost, PySpark, SQL & Power BI)",
+          "content": "Rebuild technical defense around your strongest work: (1) time-series feature engineering & preventing data leakage in your 2,037-session Athlete Training Load project, (2) PySpark data cleaning & aggregations on 701,528 Amazon reviews, and (3) practical SQL (JOINs, GROUP BY, window functions) and Power BI/Tableau KPI design. **Score Target:** Technical 1.9 → 3.5"
+        },
+        {
+          "week": "Week 3",
+          "title": "CV Consolidation & Internship Positioning",
+          "content": "Condense your resume cleanly to 1 page, clarify the `Mar 2026` Teleperformance role overlap, and de-emphasize basic virtual tasks (text ATM, Titanic) in favor of your DCU MSc thesis/project, MeriSKILL PySpark pipeline, and Teleperformance DSAT root-cause analytics. **Score Target:** Resume Clarity 2.6 → 4.0"
+        },
+        {
+          "week": "Week 4",
+          "title": "The Pressure Test",
+          "content": "Full-speed Data Analytics mock interviews combining live SQL/ML probing with confident delivery of your 3.8 behavioral stories. **Score Target:** Overall Readiness 1.75 → 4.5"
+        }
+      ],
+      "content": "Complete each phase before moving to the next. Do not skip ahead."
+    },
+    {
+      "title": "Resume-Anchored Technical Prep",
+      "sectionType": "content",
+      "content": "**Project 1: DCU MSc Project — Using AI to Estimate Training Loads for Elite Athletes (CatBoost, R² = 0.94)**\n\n**Interviewer Probe:** \"Walk me through how you engineered 91 time-series features from 2,037 athlete training sessions. How did you split the data to avoid time-series leakage, and why did CatBoost hit R² = 0.94?\"\n\n**Likely Struggle:** Mapping to Technical (1.9) and Communication (1.75), you may describe the outcome (\"I built 91 features and got 0.94 R²\") without being able to explain rolling-window aggregations, athlete-grouped cross-validation, or how you checked for overfitting.\n\n**Prep Drill:** Practice this crisp technical summary aloud: \"Across 2,037 GPS and physiological sessions, raw per-session metrics miss cumulative fatigue. I engineered 91 rolling-window, lag, and acute-to-chronic workload ratio features. Crucially, to prevent data leakage, I used chronological/group-based splitting by athlete rather than random shuffling. I benchmarked linear and tree-based models and selected CatBoost because its symmetric trees handled feature interactions and skewed physiological distributions cleanly without overfitting, achieving an R² of 0.94 on unseen validation sessions.\"\n\n---\n\n**Project 2: Teleperformance Ireland — AI Quality Review & DSAT Root-Cause Analysis (50+ Cases/Day, 100% Quality)**\n\n**Interviewer Probe:** \"How did you systematically identify classification errors, false positives, and regional biases across 50+ AI-generated content cases daily, and how did you turn DSAT cases into coaching insights?\"\n\n**Likely Struggle:** Treating Teleperformance as purely manual moderation rather than structured data validation, error-taxonomy analysis, and operational QA analytics.\n\n**Prep Drill:** Frame it analytically: \"Using SRT and Agent Connect, I audited 50+ AI-generated outputs daily against labelling guidelines, tagging failure modes by error type—false positives, edge-case misclassifications, and regional/dialectal bias—maintaining 100% weekly QA against a 90% target. Beyond daily reviews, I aggregated DSAT cases to isolate recurring root causes by queue and policy rule, delivering structured error breakdowns to QA leads and Team Leaders for targeted coaching.\"\n\n---\n\n**Project 3: MeriSKILL — Amazon All Beauty Reviews (701,528 → 694,251 Records in PySpark)**\n\n**Interviewer Probe:** \"Why did you use PySpark on 701k records, how did you define duplicates, and how did you verify that verified-purchase reviews drove 87–91% of helpful votes?\"\n\n**Likely Struggle:** Reciting the numbers (701,528 and 87–91%) without explaining the PySpark transformations (`dropDuplicates`, `filter`, `groupBy`), null-handling trade-offs, or why Power BI/SQL wasn't used instead.\n\n**Prep Drill:** Keep it grounded: \"I used PySpark to handle distributed cleaning across 701,528 review records—removing ~7,277 null/duplicate rows based on composite user-product-timestamp keys down to 694,251 clean records. I then aggregated helpful-vote ratios segmented by star rating and `verified_purchase` flag, proving that 87–91% of helpful votes concentrated in verified purchases across rating tiers.\""
+    },
+    {
+      "title": "Interview Answer Construction Guidance",
+      "sectionType": "content",
+      "content": "**Project:** Estimating training loads for elite athletes using CatBoost (R² = 0.94).\n\n**Baseline Answer (Score 1.75 - Tentative & Surface-Level):**\n\"In my MSc project, I worked on predicting training loads for athletes. I had around 2,000 training sessions with GPS and physiological data. I created 91 features and tried different machine learning models. CatBoost gave the best R² score of 0.94, which helped coaches with injury risk.\"\n\n**Fixed Answer (Score 4.5+ - Confident, Technical & Structured):**\n\"Elite sports coaches struggle to balance peak conditioning against overtraining injuries because raw GPS and heart-rate logs don't capture cumulative fatigue across consecutive sessions. (Situation) My objective was to build a predictive model that accurately estimated athlete training load from physiological and GPS telemetry so coaches could flag injury risk early. (Task) Across 2,037 training sessions, I engineered 91 time-series features—including rolling averages, lag variables, and workload ratios—to capture temporal fatigue patterns. To prevent time-series data leakage, I validated models using chronologically ordered, athlete-aware splits rather than random sampling, and benchmarked CatBoost against alternative regressors using RMSE and R². (Action) CatBoost achieved an R² of 0.94 on held-out sessions, giving coaching staff a reliable, data-driven benchmark to adjust training intensity and manage injury risk. (Result)\"\n\n**Justification:** The Fixed answer leverages your natural structural strength (3.0) while eliminating tentative phrasing (\"around\", \"tried different\"). It explicitly explains *why* 91 time-series features mattered and *how* leakage was prevented—directly resolving both Communication (1.75) and Technical (1.9) weaknesses."
+    },
+    {
+      "title": "High-Risk Questions (The Landmines)",
+      "sectionType": "content",
+      "content": "\"Your CV shows both Quality Expert Reviewer and Operations Expert at Teleperformance starting in Mar 2026, and spills onto two pages with beginner Titanic/ATM projects. Walk me through your actual timeline.\" **(Risk: Resume Clarity 2.6 + Communication 1.75 — fix on CV and prepare a crisp 20-second answer)**\n\n\"In your Athlete Training Load project, how did you prevent data leakage when engineering 91 time-series features, and what was your RMSE alongside R² = 0.94?\" **(Risk: Technical 1.9 — probes real ML validation vs. headline metric)**\n\n\"On your 701,528-row Amazon dataset in PySpark, write or talk me through the SQL equivalent to calculate the 87–91% verified-purchase share of helpful votes by star rating.\" **(Risk: Technical 1.9 — tests whether SQL/PySpark skills hold up live)**\n\n\"You list Power BI and Tableau under skills, yet none of your work bullets or projects describe a BI dashboard you built. Give me one concrete example.\" **(Risk: Technical Readiness Score 1.67 — cannot list BI tools without a concrete walkthrough)**\n\n\"Why did you move from a Data Science/Python internship in India into a Mintleaf Supervisor role and Teleperformance Operations in Ireland after your MSc?\" **(Risk: Communication 1.75 — requires confident framing around Dublin relocation, work authorization, and AI QA experience)**\n\n\"Explain the difference between precision, recall, and false-positive rate in the context of your AI content review work at Teleperformance.\" **(Risk: Technical 1.9 — connects your daily QA work to ML evaluation metrics)**\n\n\"Tell me about a time your analysis or recommendation at Teleperformance or Mintleaf was challenged by a Team Leader or customer.\" **(Risk: Communication 1.75 — protect your 3.8 Behavioural score by delivering it with vocal authority)**"
+    },
+    {
+      "title": "Mock Interview Plan (Mentor-Led)",
+      "sectionType": "mockGraphs",
+      "graphs": [
+        {
+          "title": "Mock Interview Timeline",
+          "type": "timeline",
+          "data": [
+            {
+              "timing": "Week 2, Day 1",
+              "label": "Session 1: Vocal Presence & Resume Narrative Reset",
+              "duration": "45 minutes",
+              "objective": "Eliminate soft/hesitant delivery and tighten the 60-second career story across DCU MSc, Teleperformance AI QA, and Mintleaf. Move Communication from 1.75 toward 3.2."
+            },
+            {
+              "timing": "Week 2, Day 5",
+              "label": "Session 2: Technical & SQL/ML Deep-Dive",
+              "duration": "50 minutes",
+              "objective": "Drill CatBoost time-series validation, PySpark aggregations, SQL window functions/GROUP BY, and Power BI KPI design to move Technical from 1.9 toward 3.5."
+            },
+            {
+              "timing": "Week 3, Day 3",
+              "label": "Session 3: High-Impact Behavioural & QA Analytics",
+              "duration": "45 minutes",
+              "objective": "Pair her 3.8 Behavioural strength with assertive delivery on DSAT root-cause analysis, regional AI bias flags, and Mintleaf operational leadership."
+            },
+            {
+              "timing": "Week 4, Day 2",
+              "label": "Session 4: The Final Pressure Test",
+              "duration": "60 minutes",
+              "objective": "Full-length Data Analyst / AI Quality Analytics simulation with live technical probing and rapid follow-ups. Validate Overall Readiness reaches 4.5."
+            }
+          ]
+        },
+        {
+          "title": "Focus Areas by Session",
+          "type": "bar",
+          "data": [
+            { "label": "Session 1: Communication & Confidence", "value": 10, "max": 10 },
+            { "label": "Session 2: Technical, SQL & ML Depth", "value": 10, "max": 10 },
+            { "label": "Session 3: Behavioural Authority", "value": 7, "max": 10 },
+            { "label": "Session 4: Full Simulation", "value": 10, "max": 10 }
+          ]
+        }
+      ],
+      "content": "**Session 1: Vocal Presence & Resume Narrative Reset**\n\n**Focus:** Speaking volume, pacing, and explaining the Teleperformance/Mintleaf/DCU path cleanly.\n\n**Mentor Push:** Do not accept quiet, rushed, or apologetic answers. Make Shaina repeat her 60-second introduction until her pacing is steady, her voice projects clearly, and the transition from Mintleaf to Teleperformance AI QA sounds intentional.\n\n---\n\n**Session 2: Technical & SQL/ML Deep-Dive**\n\n**Focus:** Athlete CatBoost project, MeriSKILL PySpark pipeline, SQL queries, and Power BI.\n\n**Mentor Push:** Probe past the headline numbers (0.94 R², 701k rows, 87–91%). Ask: \"Write the SQL logic for that aggregation,\" \"How did you avoid leakage in time-series features?\" and \"Show me where you used Power BI.\" Expose and fix every technical gap.\n\n---\n\n**Session 3: Behavioural Authority & QA Analytics**\n\n**Focus:** Retaining her 3.8 Behavioural strength while upgrading delivery confidence.\n\n**Mentor Push:** Ask about DSAT root-cause escalation and biometric fraud verification at Teleperformance. Ensure she emphasizes *her* analytical judgment and coaching impact rather than sounding passive.\n\n---\n\n**Session 4: The Final Pressure Test**\n\n**Focus:** Rapid-fire Data Analyst & AI Quality Analytics simulation.\n\n**Mentor Push:** Combine live SQL/metric questions with unexpected follow-ups (\"Why should we hire you over a candidate with 2 years of pure BI experience?\"). Verify Communication and Technical hold at 4.0+ and Overall Readiness reaches 4.5."
+    },
+    {
+      "title": "Expected Outcome",
+      "sectionType": "expectedOutcome",
+      "currentScore": 1.75,
+      "targetScore": 4.5,
+      "maxScore": 5,
+      "metrics": [
+        { "label": "Resume walkthrough", "current": "2.6", "target": "4.5" },
+        { "label": "Answer Structure", "current": "3", "target": "4.5" },
+        { "label": "Technical Readiness", "current": "1.9", "target": "4.5" },
+        { "label": "Communication + Behavioural", "current": "1.75", "target": "4.5" }
+      ],
+      "content": "**Target Average Score: 4.5**\n\n**Measurable Change:**\n\n- Move from \"I created 91 features and got 0.94 R²\" to \"I engineered 91 rolling and workload-ratio time-series features across 2,037 sessions, prevented temporal leakage via athlete-grouped validation, and achieved R² = 0.94 with CatBoost.\"\n- Elevate Teleperformance AI QA from \"I reviewed 50 cases a day\" to a sharp data-quality and error-taxonomy story backed by DSAT root-cause analytics.\n- The \"After\" Persona: A \"Composed, Technically Credible Data & AI Quality Analyst\" whose vocal confidence and technical defense match her already strong 3.8 behavioural storytelling."
+    },
+    {
+      "title": "How to Use This Plan",
+      "sectionType": "howToUse",
+      "candidateSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Complete Week 1 Voice Drill & 1-Page CV Edit before Session 1",
+          "content": "Record a daily 60-second pitch for your DCU project and Teleperformance QA role, and condense your CV to 1 clean page. Targets Communication (1.75 → 3.2)."
+        },
+        {
+          "icon": "FileText",
+          "title": "Document every technical probe you couldn't defend",
+          "content": "After each mock, write down the exact SQL, PySpark, or ML validation questions where you hesitated or went blank."
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Re-practice failed answers aloud within 24 hours",
+          "content": "Don't just read notes—speak the corrected technical explanation out loud three times until your pacing and tone stay steady."
+        },
+        {
+          "icon": "Target",
+          "title": "Do NOT proceed until previous session scores 4.0/5+",
+          "content": "Each session is a gate. Do not move to Session 4 until your Communication (1.75) and Technical (1.9) scores clear 3.5+."
+        }
+      ],
+      "mentorSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Hold the line on vocal confidence and technical precision",
+          "content": "Do not let her 3.8 Behavioural warmth mask 1.75 Communication hesitation or 1.9 Technical gaps."
+        },
+        {
+          "icon": "AlertCircle",
+          "title": "Probe past headline metrics on every project",
+          "content": "Ask *how* 91 time-series features were built without leakage, *how* 701k rows were deduplicated in PySpark, and *where* Power BI/SQL were actually applied."
+        },
+        {
+          "icon": "FileText",
+          "title": "Separate delivery feedback from technical knowledge gaps",
+          "content": "After each session, explicitly note whether a weak answer was caused by tentative delivery (Communication) or missing methodology (Technical)."
+        },
+        {
+          "icon": "Ban",
+          "title": "Reset expectations",
+          "content": "Passing Session 4 validates interview readiness, not a guaranteed offer. Keep practicing live SQL and confident pacing between applications."
+        }
+      ],
+      "content": "**Non-negotiable rule:**\nIf you fail Session 4 (score <4.5/5), repeat Sessions 2-4 in Week 5. Do not apply to competitive Data Analytics roles until you pass Session 4.\n\n**Timeline:**\n- Week 1: Vocal Presence Drill (daily 60-second recordings)\n- Week 2: Sessions 1-2 (Delivery Reset + SQL/ML Deep-Dive)\n- Week 3: Session 3 (1-Page CV Cleanup + Behavioural Authority)\n- Week 4: Session 4 (Final Pressure Test)\n- Week 5: Buffer for repetition if needed\n\nStart Week 1 Voice Drill today. Record your 60-second DCU Athlete project and Teleperformance QA pitches and send them to your mentor before Session 1."
+    }
+  ]
+}

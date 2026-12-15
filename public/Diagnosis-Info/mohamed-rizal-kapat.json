@@ -1,0 +1,174 @@
+{
+  "name": "Mohamed Rizal Kapat",
+  "email": "rizalkapat8@gmail.com",
+  "targetRole": "IT Support / Service Desk & Junior SOC Analyst",
+  "sections": [
+    {
+      "title": "Diagnosis Summary",
+      "sectionType": "spider",
+      "spiderGraph": {
+        "labels": ["Resume & Experience Clarity", "Answer Structure", "Technical Readiness", "Role-Specific Technical", "Behavioural Story"],
+        "values": [3, 2.8, 3.4, 1.75, 2.6],
+        "maxValue": 5
+      },
+      "content": "**Primary Risk: The \"Capable Troubleshooter Who Loses the Room\" Paradox — Communication & Confidence Risk.**\n\nMohamed Rizal, your diagnostic profile highlights a sharp divide between your technical foundation and your live interview presence. With **Technical Readiness at 3.4**, a **CompTIA Security+ (2025)** certification, an **MSc in Cybersecurity** from Dublin Business School, Cisco CCNA in progress, and practical SIEM/network labs (Wazuh, Sysmon, Snort, Fail2Ban, Splunk), you clearly understand troubleshooting, networking, and security monitoring fundamentals.\n\nHowever, your **Communication score of 1.75** and **Overall Readiness of 1.75**—paired with **Behavioural Story at 2.6** and **Answer Structure at 2.8**—expose a critical bottleneck. In IT Support, Service Desk, and Junior SOC roles, hiring managers aren't just hiring technical knowledge; they are hiring someone who can speak calmly, clearly, and reassuringly to frustrated non-technical users or escalate incidents crisply to Tier 2/3 engineers.\n\n**The Mapping Rule Analysis:**\n\nWhen an interviewer probes your **Centra** Customer Support role (*\"How much of this was retail checkout vs. genuine IT support?\"*), asks about your `4+ years of experience` claim, or tests how you'd handle a panicking user over the phone, **1.75 Communication** shows up as hesitant phrasing, low vocal projection, and trailing off mid-explanation. Meanwhile, **2.6 Behavioural** means your stories lack clear conflict and personal ownership—making you sound passive rather than like an accountable technician who owns tickets from triage through resolution."
+    },
+    {
+      "title": "How This Risk Shows Up in Interviews",
+      "sectionType": "content",
+      "content": "**Scenario A: The Resume Walkthrough (15m)**\n\n**The Red Flag:** \"Mohamed, your summary says 4+ years of IT Support experience, yet your role since 2023 is Customer Support at Centra and your previous role was supporting 10–20 employees in India. Walk me through your actual IT experience.\"\n\n**Justification:** With Communication at 1.75 and Resume Clarity at 3.0, you risk sounding defensive or uncertain when asked about retail vs. enterprise IT, rather than calmly framing Centra's POS/card-payment troubleshooting, 8-member credential/access management, and shift-handover incident logs as genuine Tier-1 support habits.\n\n---\n\n**Scenario B: The Technical Case (45m)**\n\n**The Red Flag:** \"A user calls saying they can't access Microsoft 365 or connect over VPN. Walk me through your live troubleshooting steps—and tell me what you've actually done in Active Directory and ServiceNow versus lab awareness.\"\n\n**Justification:** Your Technical Readiness (3.4) means you know TCP/IP, DNS/DHCP, Windows 10/11, and CompTIA Security+ concepts. The risk at 1.75 Communication is giving short, fragmented answers (\"I would check DNS and restart\") instead of speaking through a clear, reassuring user-triage script and stating your `ServiceNow (Awareness)` / `macOS Awareness` exposure honestly.\n\n---\n\n**Scenario C: The Behavioral Blend**\n\n**The Red Flag:** \"Tell me about a time a POS terminal or payment system went down during a busy shift at Centra, or an employee at AJ Human AI was frustrated by a recurring hardware issue.\"\n\n**Justification:** With Behavioural Story at 2.6 and Answer Structure at 2.8, the human pressure and your calm de-escalation steps get skipped. You mention escalating to vendors or logging a ticket without explaining how you communicated ETAs, kept operations running, or prevented repeat errors (like your 20-incidents/month training reduction)."
+    },
+    {
+      "title": "Priority Fix Order",
+      "sectionType": "stepper",
+      "steps": [
+        {
+          "week": "Week 1",
+          "title": "The \"Vocal Clarity & User-Facing Tone\" Drill",
+          "content": "Tackle the 1.75 Communication bottleneck immediately. Record a daily 60-second introduction connecting your AJ Human AI support, Centra POS/access work, DBS MSc Cybersecurity, and Security+ certification. Speak at full volume, slow your pace, and finish every sentence cleanly without trailing off. **Score Target:** Communication 1.75 → 3.2"
+        },
+        {
+          "week": "Week 2",
+          "title": "Structure & Behavioural Storybank (STAR)",
+          "content": "Convert 5 real incidents into crisp 60–75 second STAR stories: (1) Centra POS/card-payment outage escalation, (2) reducing operational errors by 20/month via staff training, (3) AJ Human AI remote troubleshooting for a frustrated user, (4) Wazuh/Sysmon false-positive investigation, and (5) a mistake or missed detail during a shift handover. **Score Target:** Structure 2.8 → 3.8; Behavioural 2.6 → 3.8"
+        },
+        {
+          "week": "Week 3",
+          "title": "CV Cleanup & Honest Tool Positioning",
+          "content": "Align your email address (`rizalkapat8@gmail.com` vs `Rizalkapatt@gmail.com` on CV), fix `Dublin , Ireland`, add exact months to roles, and ensure `4+ years` accurately reflects your timeline. Practice crisp 45-second explanations of Wazuh/Sysmon FIM, Snort/Fail2Ban/Splunk, DNS/DHCP/VPN triage, and honest framing of Active Directory/ServiceNow awareness. **Score Target:** Technical 3.4 → 4.2"
+        },
+        {
+          "week": "Week 4",
+          "title": "The Pressure Test",
+          "content": "Full-speed IT Support & Junior SOC mock interviews featuring live phone-support roleplays (irate user scenarios), rapid OSI/TCP-IP troubleshooting, and SIEM alert triage. **Score Target:** Overall Readiness 1.75 → 4.5"
+        }
+      ],
+      "content": "Complete each phase before moving to the next. Do not skip ahead."
+    },
+    {
+      "title": "Resume-Anchored Technical Prep",
+      "sectionType": "content",
+      "content": "**Project 1: Centra Dublin & AJ Human AI — Tier-1 Troubleshooting, Access Management & Incident Handover**\n\n**Interviewer Probe:** \"Walk me through how you troubleshot a POS or card-payment failure at Centra before escalating to a vendor, and how your training reduced operational errors by 20 incidents per month.\"\n\n**Likely Struggle:** Mapping to Communication (1.75) and Behavioural (2.6), you may say \"I checked the cables and called the vendor\" instead of walking through systematic Layer-1-to-Layer-7 isolation, workarounds during checkout, and structured handover documentation.\n\n**Prep Drill:** Practice this crisp 60-second walkthrough aloud: \"When a POS or card terminal failed at Centra, I isolated the fault systematically: checking physical power/Ethernet connectivity, verifying local network/DHCP lease and payment-gateway status, and testing on an adjacent till to distinguish hardware vs. network faults. If vendor escalation was required, I logged exact error codes and steps already tested for shift handovers so colleagues never duplicated work. Noticing repeated credential and till-operation mistakes across our 8-member team, I built simple step-by-step training guides, cutting monthly operational errors by 20 incidents.\"\n\n---\n\n**Project 2: SIEM & Endpoint Monitoring Lab — Wazuh, Sysmon & Windows 11**\n\n**Interviewer Probe:** \"Walk me through how you configured Wazuh + Sysmon on Windows 11. Give me one concrete example of a brute-force or file-integrity alert you triaged and how you ruled out a false positive.\"\n\n**Likely Struggle:** Describing the setup generically (\"I installed Wazuh and Sysmon to monitor logs\") without naming specific Windows Event IDs, Sysmon telemetry, or false-positive triage logic.\n\n**Prep Drill:** Keep it concrete and confident: \"I deployed the Wazuh agent alongside Sysmon on Windows 11 to capture granular process creation (Event ID 1), network connections (Event ID 3), and registry/file-integrity changes—monitoring failed logon bursts (Windows Event ID 4625) for brute-force detection and automated account lockout. When triaging alerts, I cross-checked source IP, parent-process lineage, and signed binary paths to separate legitimate admin updates (false positives) from suspicious execution, documenting CVE risk and remediation.\"\n\n---\n\n**Project 3: Network Security Lab — Snort, iptables, Fail2Ban & Splunk**\n\n**Interviewer Probe:** \"Explain how your custom Snort rule, iptables, Fail2Ban, and Splunk pipeline worked together—what exactly triggered an automated block?\"\n\n**Likely Struggle:** Mixing up IDS detection (Snort) with host-based log banning (Fail2Ban + iptables) under live questioning.\n\n**Prep Drill:** State the chain cleanly: \"Snort inspected network traffic against custom signature rules to flag suspicious port scans or brute-force payloads, while Fail2Ban monitored authentication logs (`auth.log`) and dynamically updated `iptables` firewall rules to ban offending IPs after repeated failures—forwarding all alerts and firewall actions to Splunk for centralized dashboard triage.\""
+    },
+    {
+      "title": "Interview Answer Construction Guidance",
+      "sectionType": "content",
+      "content": "**Project:** Reducing operational errors by 20 incidents/month and managing shift handovers at Centra.\n\n**Baseline Answer (Score 1.75 - Passive & Under-Explained):**\n\"At Centra I do Customer Support. I fix POS terminals and card payment machines and manage passwords for 8 people. Sometimes new staff made mistakes with the systems, so I trained them and wrote handover notes, which reduced errors by 20 incidents per month.\"\n\n**Fixed Answer (Score 4.5+ - Confident, Structured & Support-Ready):**\n\"At Centra in Dublin, checkout disruptions and recurring till/access mistakes across an 8-member team were generating roughly 20 avoidable operational incidents every month—slowing customer service and creating inconsistent shift handovers. (Situation) As the point person for store systems, I needed to stabilize first-line POS troubleshooting and standardize how incidents and access changes were handled across shifts. (Task) I established a structured incident-handover log documenting exact symptoms, troubleshooting steps already attempted, and vendor ticket statuses, while tightening user credential and password-reset tracking during staff changes. On top of that, I ran hands-on training sessions for new hires covering POS fault triage and daily system procedures. (Action) This reduced operational errors by 20 incidents per month, kept checkout operations running smoothly during peak hours, and gave incoming shifts clear context to resolve or escalate issues faster. (Result)\"\n\n**Justification:** The Fixed answer transforms a retail job into clear Service Desk proof: it highlights root-cause pattern spotting, documentation discipline, access administration, and measurable error reduction—directly fixing Communication (1.75), Structure (2.8), and Behavioural ownership (2.6)."
+    },
+    {
+      "title": "High-Risk Questions (The Landmines)",
+      "sectionType": "content",
+      "content": "\"Your CV lists `rizalkapat8@gmail.com` in our records but `Rizalkapatt@gmail.com` on the PDF, and claims `4+ years of experience` starting in 2022. Can you clarify your exact dates and contact email?\" **(Risk: Resume Clarity 3.0 — fix both on CV immediately)**\n\n\"A frustrated remote user calls saying their Outlook isn't syncing and their VPN keeps dropping before a client meeting. Roleplay how you talk to them for the first 60 seconds.\" **(Risk: Communication 1.75 — tests calm tone, empathy, and structured triage)**\n\n\"Your CV says `Active Directory` and `ServiceNow (Awareness)`. Have you ever managed AD Group Policy or ServiceNow SLAs in a live enterprise environment?\" **(Risk: Technical 3.4 vs. Confidence 1.75 — be 100% honest about lab vs. production exposure without sounding defeated)**\n\n\"What is the difference between DNS and DHCP, and if a Windows 11 laptop gets a `169.254.x.x` APIPA address, what happened and how do you fix it?\" **(Risk: Technical Readiness 3.4 — deliver the troubleshooting steps crisply without hesitation)**\n\n\"In your Wazuh + Sysmon lab, walk me through one real false positive you investigated and how you tuned it out.\" **(Risk: Answer Structure 2.8 + Communication 1.75)**\n\n\"Tell me about a time you made a troubleshooting mistake or couldn't solve an issue before your shift ended. How did you handle it?\" **(Risk: Behavioural Story 2.6 — tests ownership and escalation discipline)**\n\n\"You have an MSc in Cybersecurity and CompTIA Security+. Why are you applying for IT Support instead of waiting for a pure Cybersecurity role—and will you leave in 3 months?\" **(Risk: Communication 1.75 — requires a confident, grounded growth pitch)**"
+    },
+    {
+      "title": "Mock Interview Plan (Mentor-Led)",
+      "sectionType": "mockGraphs",
+      "graphs": [
+        {
+          "title": "Mock Interview Timeline",
+          "type": "timeline",
+          "data": [
+            {
+              "timing": "Week 2, Day 1",
+              "label": "Session 1: Vocal Authority & Career Positioning Reset",
+              "duration": "45 minutes",
+              "objective": "Fix soft/hesitant delivery and lock in a confident 60-second IT Support + Security+ narrative across AJ Human AI, Centra, and DBS. Lift Communication from 1.75 toward 3.2."
+            },
+            {
+              "timing": "Week 2, Day 5",
+              "label": "Session 2: Tier-1 Troubleshooting & Security Lab Deep-Dive",
+              "duration": "50 minutes",
+              "objective": "Drill live user-triage scenarios (DNS/DHCP/VPN/M365/AD) plus Wazuh/Sysmon and Snort/Fail2Ban/Splunk architecture to lift Technical articulation."
+            },
+            {
+              "timing": "Week 3, Day 3",
+              "label": "Session 3: STAR Incidents & Live User-Support Roleplay",
+              "duration": "45 minutes",
+              "objective": "Practice 5 crisp STAR stories (Centra 20-incident reduction, POS escalation, AJ Human AI tickets) and run live phone-support roleplays with a stressed user."
+            },
+            {
+              "timing": "Week 4, Day 2",
+              "label": "Session 4: The Final Pressure Test",
+              "duration": "60 minutes",
+              "objective": "Full-length IT Support / Junior SOC interview simulation combining live troubleshooting, SIEM alert triage, and rapid behavioral follow-ups. Validate Overall Readiness reaches 4.5."
+            }
+          ]
+        },
+        {
+          "title": "Focus Areas by Session",
+          "type": "bar",
+          "data": [
+            { "label": "Session 1: Communication & Confidence", "value": 10, "max": 10 },
+            { "label": "Session 2: Troubleshooting & Lab Defense", "value": 8, "max": 10 },
+            { "label": "Session 3: STAR Stories & User Roleplay", "value": 9, "max": 10 },
+            { "label": "Session 4: Full Pressure Simulation", "value": 10, "max": 10 }
+          ]
+        }
+      ],
+      "content": "**Session 1: Vocal Authority & Career Positioning Reset**\n\n**Focus:** Speaking volume, pacing, and pitching Centra + AJ Human AI + Security+ with pride.\n\n**Mentor Push:** Stop Mohamed Rizal whenever he drops his volume or sounds apologetic about Centra being retail. Demand he explain his POS/access/training impact with calm, confident service-desk presence.\n\n---\n\n**Session 2: Tier-1 Troubleshooting & Security Lab Deep-Dive**\n\n**Focus:** Windows 10/11, M365, TCP/IP, DNS/DHCP, AD/ServiceNow honesty, and Wazuh/Snort labs.\n\n**Mentor Push:** Keep his 3.4 Technical base sharp while forcing *structured* answers: \"State your troubleshooting order from Layer 1 up in 45 seconds—don't jump around.\"\n\n---\n\n**Session 3: STAR Incidents & Live User-Support Roleplay**\n\n**Focus:** Lifting Behavioural (2.6) and Communication (1.75) via live helpdesk simulation.\n\n**Mentor Push:** Roleplay an impatient employee whose laptop won't connect to VPN 5 minutes before a presentation. Evaluate whether Mohamed stays calm, asks clear diagnostic questions, and reassures the caller.\n\n---\n\n**Session 4: The Final Pressure Test**\n\n**Focus:** Full 60-minute IT Support / Service Desk / Junior SOC simulation.\n\n**Mentor Push:** Mix rapid-fire networking questions, Wazuh Event ID probes, and \"Why IT Support with an MSc in Cybersecurity?\" Verify Communication clears 4.0 and Overall Readiness reaches 4.5."
+    },
+    {
+      "title": "Expected Outcome",
+      "sectionType": "expectedOutcome",
+      "currentScore": 1.75,
+      "targetScore": 4.5,
+      "maxScore": 5,
+      "metrics": [
+        { "label": "Resume walkthrough", "current": "3", "target": "4.5" },
+        { "label": "Answer Structure", "current": "2.8", "target": "4.5" },
+        { "label": "Technical Readiness", "current": "3.4", "target": "4.5" },
+        { "label": "Communication + Behavioural", "current": "1.75", "target": "4.5" }
+      ],
+      "content": "**Target Average Score: 4.5**\n\n**Measurable Change:**\n\n- Move from quiet, fragmented descriptions of retail/helpdesk duties to poised, reassuring service-desk communication backed by systematic Layer-1-to-7 troubleshooting and clear ticket ownership.\n- Turn CompTIA Security+ and the Wazuh/Sysmon/Snort labs into structured, credible differentiators for Tier-1/Tier-2 IT Support and Junior SOC roles.\n- The \"After\" Persona: A \"Calm, User-Ready IT Support & Security Operations Specialist\" whose vocal confidence and structured storytelling match his 3.4 technical baseline."
+    },
+    {
+      "title": "How to Use This Plan",
+      "sectionType": "howToUse",
+      "candidateSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Complete Week 1 Voice Drill & fix CV email/dates before Session 1",
+          "content": "Standardize your email (`rizalkapat8@gmail.com` vs `Rizalkapatt@gmail.com`), fix `Dublin , Ireland`, reconcile `4+ years`, and record a daily 60-second pitch at full volume. Targets Communication (1.75 → 3.2)."
+        },
+        {
+          "icon": "FileText",
+          "title": "Document every hesitation during live roleplays",
+          "content": "After each session, write down exact moments where you lost pacing, forgot a STAR step, or hesitated on a troubleshooting sequence."
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Re-practice failed roleplays & STAR stories within 24 hours",
+          "content": "Record yourself answering the missed question aloud three times until your tone stays calm, steady, and structured."
+        },
+        {
+          "icon": "Target",
+          "title": "Do NOT proceed until previous session scores 4.0/5+",
+          "content": "Each session is a gate. Do not move to Session 4 until your Communication (1.75) and Behavioural (2.6) scores both clear 3.5+."
+        }
+      ],
+      "mentorSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Prioritize vocal clarity and user-facing reassurance",
+          "content": "In IT Support, how Mohamed speaks to a stressed user matters as much as his 3.4 Technical score. Never pass a mumbled or tentative answer."
+        },
+        {
+          "icon": "AlertCircle",
+          "title": "Test live troubleshooting structure & lab honesty",
+          "content": "Verify he follows a logical triage order (physical → network → OS/app) and accurately separates Wazuh/Snort lab work and AD/ServiceNow awareness from production experience."
+        },
+        {
+          "icon": "FileText",
+          "title": "Give specific feedback on pacing, STAR structure, and CV fixes",
+          "content": "Check that his email discrepancy and `4+ years` experience wording are resolved before live applications go out."
+        },
+        {
+          "icon": "Ban",
+          "title": "Reset expectations",
+          "content": "Passing Session 4 validates interview readiness, not a guaranteed offer. Continue daily vocal warm-ups and troubleshooting drills before every phone screen."
+        }
+      ],
+      "content": "**Non-negotiable rule:**\nIf you fail Session 4 (score <4.5/5), repeat Sessions 1 and 3 in Week 5. Do not apply to competitive IT Support or Junior SOC roles until your Communication clears 4.0+.\n\n**Timeline:**\n- Week 1: Vocal Clarity & User-Facing Tone Drill\n- Week 2: Sessions 1-2 (Delivery Reset + Troubleshooting & Lab Deep-Dive)\n- Week 3: Session 3 (CV Cleanup + STAR & Phone Roleplays)\n- Week 4: Session 4 (Final Pressure Test)\n- Week 5: Buffer for repetition if needed\n\nStart Week 1 Voice Drill today. Send your cleaned CV and your first 60-second recorded introduction to your mentor before Session 1."
+    }
+  ]
+}

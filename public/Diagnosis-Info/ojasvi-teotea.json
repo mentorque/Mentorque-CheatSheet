@@ -1,0 +1,174 @@
+{
+  "name": "Ojasvi Teotea",
+  "email": "o.teotea007@gmail.com",
+  "targetRole": "B2B Business Development / Tech Sales & Account Management Specialist",
+  "sections": [
+    {
+      "title": "Diagnosis Summary",
+      "sectionType": "spider",
+      "spiderGraph": {
+        "labels": ["Resume & Experience Clarity", "Answer Structure", "Technical Readiness", "Role-Specific Technical", "Behavioural Story"],
+        "values": [3.6, 3, 2.7, 2.25, 3.2],
+        "maxValue": 5
+      },
+      "content": "**Primary Risk: The \"Retail-Strong, Room-Tentative\" Paradox — Communication & Confidence Risk (Compounded by B2B Sales Technical Translation Gap).**\n\nOjasvi, your diagnostic profile shows a classic contrast between strong paper credentials and underpowered live sales presence. Your **Resume & Experience Clarity score of 3.6** reflects real commercial wins: First Class Honours in MSc Digital Marketing from UCD Smurfit School, ranking top 2 at L'Occitane En Provence with €82,000+ annual revenue (42.4% recruitment vs. 30% benchmark; 50% customer creation vs. 40% target), driving a 40% qualified-lead lift at Student Grad, earning EY GDS's Exceptional Client Service Award on global accounts (Hilton, Victoria's Secret, Bath & Body Works), and co-founding Azure Finds (€15,000+ revenue, 300+ customers). Your **Behavioural Story (3.2)** and **Answer Structure (3.0)** provide a workable foundation.\n\nHowever, your **Communication score of 2.25** and **Overall Readiness of 2.25**—paired with **Technical at 2.7**—expose your primary barrier. In B2B sales, SDR/BDR, and client-facing commercial roles, **delivery confidence is the first filter**. At 2.25 Communication, tentative tone, rushed transitions, and soft objection handling make hiring managers question whether you can command cold calls or C-suite discovery conversations.\n\n**The Mapping Rule Analysis:**\n\nYour **Technical (2.7)** gap compounds this when interviewers probe how B2C luxury retail (L'Occitane) and audit assurance (EY GDS) translate into **B2B SaaS outbound prospecting, HubSpot CRM funnel math, and multi-stakeholder deal cycles**, or ask you to reconcile concurrent `Present` roles (`L'Occitane` and `Student Grad`). Until your spoken conviction matches your €82K+ sales numbers, you risk losing offers in live sales screens."
+    },
+    {
+      "title": "How This Risk Shows Up in Interviews",
+      "sectionType": "content",
+      "content": "**Scenario A: The Resume Walkthrough (15m)**\n\n**The Red Flag:** \"Ojasvi, you worked in assurance at EY, co-founded a D2C clothing brand, and are currently both a Sales Associate at L'Occitane and a Marketing Specialist at Student Grad. Why are you pivoting into B2B Tech Sales / Account Management?\"\n\n**Justification:** With Communication at 2.25 and Structure at 3.0, you risk sounding scattered or apologetic when explaining concurrent roles (`Sept 2024 – Present` and `Apr 2025 – Present`) and your move out of EY Assurance, rather than pitching one crisp commercial narrative: *client relationship building, consultative discovery, and measurable revenue/lead generation.*\n\n---\n\n**Scenario B: The Technical Case (45m)**\n\n**The Red Flag:** \"At Student Grad you increased qualified leads by 40% using HubSpot CRM and AI-assisted outreach, and at L'Occitane you hit a 42.4% recruitment rate. Walk me through your exact HubSpot funnel stages, lead-scoring criteria, and how you'd build a 30-day B2B outbound sequence.\"\n\n**Justification:** Your Technical score of 2.7 indicates a gap when shifting from B2C retail selling to B2B CRM/outbound mechanics. At 2.25 Communication, you may describe general outreach activities instead of confidently defining ICP criteria, MQL-to-SQL conversion definitions, objection-handling frameworks, and HubSpot pipeline tracking.\n\n---\n\n**Scenario C: The Behavioral Blend**\n\n**The Red Flag:** \"Tell me about a time a high-value customer or senior EY stakeholder pushed back on your recommendation or raised a difficult objection.\"\n\n**Justification:** With Behavioural Story at 3.2 and Communication at 2.25, you have good raw examples (EY SPOT Certificate, L'Occitane consultations, Azure Finds pricing negotiations), but soft delivery or hedging language flattens the tension and makes your persuasion sound passive."
+    },
+    {
+      "title": "Priority Fix Order",
+      "sectionType": "stepper",
+      "steps": [
+        {
+          "week": "Week 1",
+          "title": "The \"Vocal Conviction & Commercial Intro\" Drill",
+          "content": "Target the 2.25 Communication bottleneck first. Record a daily 60-second pitch leading with commercial results (€82K+ revenue, 42.4% vs. 30% benchmark, +40% qualified leads, EY Client Service Award) rather than job titles. Slow down after metrics, project steady vocal energy, and cut all hedging qualifiers. **Score Target:** Communication 2.25 → 3.6"
+        },
+        {
+          "week": "Week 2",
+          "title": "B2B SaaS Translation & HubSpot Technical Depth",
+          "content": "Bridge Technical from 2.7 to 4.0 by mastering B2B sales mechanics: HubSpot CRM lifecycle stages & funnel conversion math, BANT/MEDDIC qualification, multi-touch outbound cadences (cold email + LinkedIn + phone), and clearly translating L'Occitane consultative selling into enterprise discovery. **Score Target:** Technical 2.7 → 4.0"
+        },
+        {
+          "week": "Week 3",
+          "title": "Timeline Clarity & High-Stakes Objection Stories",
+          "content": "Tighten Structure (3.0 → 4.0) around 5 STAR stories: (1) turning a skeptical L'Occitane buyer into a repeat high-ticket sale, (2) driving the +40% qualified lead lift at Student Grad, (3) resolving a tense stakeholder issue on EY's Hilton/Victoria's Secret account, (4) negotiating supplier/customer pricing at Azure Finds, and (5) handling a lost deal. Clarify concurrent `Present` roles cleanly. **Score Target:** Behavioural 3.2 → 4.2"
+        },
+        {
+          "week": "Week 4",
+          "title": "The Pressure Test",
+          "content": "Full-speed SDR/BDR & Account Management mock interviews featuring live cold-call openers, objection-handling roleplays, and rapid CRM probing. **Score Target:** Overall Readiness 2.25 → 4.5"
+        }
+      ],
+      "content": "Complete each phase before moving to the next. Do not skip ahead."
+    },
+    {
+      "title": "Resume-Anchored Technical Prep",
+      "sectionType": "content",
+      "content": "**Project 1: L'Occitane En Provence — Consultative Selling (€82,000+ Revenue, 42.4% Recruitment, 50% Creation)**\n\n**Interviewer Probe:** \"Explain what `42.4% recruitment rate` and `50% customer creation rate` mean in retail, and how those consultative habits translate into B2B outbound prospecting and closing.\"\n\n**Likely Struggle:** Mapping to Communication (2.25) and Technical (2.7), you may define the retail KPIs passively without connecting them to B2B pipeline metrics (discovery-to-demo conversion, average deal size expansion via cross-selling/upselling, and quota attainment).\n\n**Prep Drill:** Practice this crisp sales translation aloud: \"At L'Occitane, recruitment rate measured new loyalty/account sign-ups per transaction (42.4% vs. 30% store benchmark), and customer creation tracked capturing verified buyer profiles for repeat outreach (50% vs. 40% target). Both require the exact habits of B2B sales: asking rapid diagnostic discovery questions to uncover unspoken needs, overcoming price objections with tailored value—which drove €82,000+ in annual revenue and a top-2 ranking—and cross-selling complementary solutions to expand basket size.\"\n\n---\n\n**Project 2: Student Grad — AI-Assisted Outreach & HubSpot Funnel (+40% Qualified Leads)**\n\n**Interviewer Probe:** \"Walk me through how you used AI-assisted engagement and HubSpot CRM to lift qualified leads by 40%. What qualified a lead, and what was your conversion rate down-funnel?\"\n\n**Likely Struggle:** Mentioning `AI-assisted engagement` and `HubSpot` as buzzwords without explaining segmentation criteria, A/B subject-line/hook testing, or how you aligned with internal sales teams on lead handoff.\n\n**Prep Drill:** Keep it structured and analytical: \"At Student Grad, raw inquiries were stalling before sales conversations. I segmented prospects in HubSpot by intent signals and inquiry patterns, used AI tools to personalize first-touch outreach sequences by segment, and tracked reply and qualification rates across the funnel. By refining messaging based on objection patterns and aligning handoff criteria with internal sales, we increased qualified leads by 40%.\"\n\n---\n\n**Project 3: EY GDS & Azure Finds — Enterprise Stakeholder Trust & D2C Commercial Execution (€15K+ Revenue)**\n\n**Interviewer Probe:** \"How did managing global assurance accounts like Hilton and Victoria's Secret at EY—and running Azure Finds—prepare you for commercial B2B account management?\"\n\n**Likely Struggle:** Treating EY Assurance as non-commercial audit work and Azure Finds as a small student Instagram shop, rather than spotlighting stakeholder communication, negotiation, and end-to-end revenue ownership.\n\n**Prep Drill:** Connect them confidently: \"EY taught me enterprise rigor—communicating cleanly with senior stakeholders on global accounts like Hilton and Victoria's Secret under tight deadlines, earning the Exceptional Client Service Award. Azure Finds gave me full commercial ownership: pitching suppliers, negotiating pricing, growing a 10K+ audience, and closing 300+ customers for €15,000+ in revenue.\""
+    },
+    {
+      "title": "Interview Answer Construction Guidance",
+      "sectionType": "content",
+      "content": "**Project:** Ranking top 2 at L'Occitane En Provence (€82,000+ revenue) and exceeding acquisition benchmarks.\n\n**Baseline Answer (Score 2.25 - Tentative & Retail-Only):**\n\"At L'Occitane, I've been a Sales Associate since September 2024. I talk to customers, understand what they need, and recommend products using upselling and cross-selling. I ranked in the top 2 with €82,000+ revenue and got a 42.4% recruitment rate against a 30% target.\"\n\n**Fixed Answer (Score 4.5+ - Commercial, Confident & Sales-Grade):**\n\"At L'Occitane En Provence, footfall alone doesn't hit revenue targets—store growth depends on converting casual browsers into high-value, repeat buyers despite premium price sensitivity. (Situation) My goal was to consistently beat our 30% recruitment and 40% customer-creation benchmarks while maximizing average transaction value. (Task) Instead of pitching single products, I ran structured consultative discovery—asking targeted lifestyle and skin-need questions upfront, handling price objections by framing long-term product value, and cross-selling complementary regimens to lift basket size. (Action) That approach generated €82,000+ in annual revenue, placed me among the top 2 sales performers, and delivered a 42.4% recruitment rate and 50% customer creation rate. (Result)\"\n\n**Justification:** The Fixed answer replaces passive phrasing (\"I talk to customers\") with deliberate commercial terminology (price sensitivity, consultative discovery, objection handling, basket-size expansion)—projecting the confidence of a quota-ready B2B seller while keeping every metric crisp."
+    },
+    {
+      "title": "High-Risk Questions (The Landmines)",
+      "sectionType": "content",
+      "content": "\"Your CV shows both L'Occitane (`Sept 2024 – Present`) and Student Grad (`Apr 2025 – Present`) as current roles, plus EY overlapping with Azure Finds. How are you managing two current jobs, and what are you committing to full-time?\" **(Risk: Communication 2.25 + Resume Clarity 3.6 — explain the schedule cleanly in 20 seconds)**\n\n\"You've never carried a B2B SaaS outbound quota. Pitch me our product—or run a 60-second cold-call opener—right now.\" **(Risk: Communication 2.25 — live roleplay immediately exposes soft tone or hesitation)**\n\n\"At Student Grad, how did you define a 'qualified lead' in HubSpot when reporting a 40% increase, and what happened to those leads after handoff?\" **(Risk: Technical 2.7 — probes real CRM funnel rigor vs. marketing buzzwords)**\n\n\"Why did you leave EY GDS Assurance after earning the Exceptional Client Service Award to do a Digital Marketing MSc and work in retail at L'Occitane?\" **(Risk: Communication 2.25 — must sound like a deliberate strategic move toward revenue-generating roles)**\n\n\"Tell me about a time a customer or stakeholder gave you a flat 'No, it's too expensive.' Walk me through word-for-word how you handled the objection.\" **(Risk: Communication 2.25 + Behavioural 3.2 — sales interviewers test exact phrasing and poise)**\n\n\"Your CV email is `work.ojasviteotea@gmail.com` while our assessment record has `o.teotea007@gmail.com`—and your summary claims `4+ years` of sales experience when 2 years were in EY Assurance. Can you clarify?\" **(Risk: Resume Clarity 3.6 — standardize email and frame EY client-facing work accurately)**\n\n\"In Azure Finds, what were your unit economics and customer acquisition cost across those 300+ customers and €15,000+ revenue?\" **(Risk: Technical 2.7 — know your basic AOV ~€50 and margin math cold)**"
+    },
+    {
+      "title": "Mock Interview Plan (Mentor-Led)",
+      "sectionType": "mockGraphs",
+      "graphs": [
+        {
+          "title": "Mock Interview Timeline",
+          "type": "timeline",
+          "data": [
+            {
+              "timing": "Week 2, Day 1",
+              "label": "Session 1: Vocal Authority & Commercial Career Pitch",
+              "duration": "45 minutes",
+              "objective": "Eliminate soft pacing and hedging, unify EY → UCD MSc → L'Occitane/Student Grad into a decisive 60-second B2B sales story. Lift Communication from 2.25 toward 3.6."
+            },
+            {
+              "timing": "Week 2, Day 5",
+              "label": "Session 2: B2B SaaS Mechanics & HubSpot Funnel Deep-Dive",
+              "duration": "50 minutes",
+              "objective": "Drill outbound cadences, BANT/MEDDIC qualification, HubSpot lead scoring/segmentation, and Azure Finds / Student Grad conversion math to lift Technical from 2.7 toward 4.0."
+            },
+            {
+              "timing": "Week 3, Day 3",
+              "label": "Session 3: Live Cold-Call & Objection-Handling Roleplay",
+              "duration": "45 minutes",
+              "objective": "Run 3 live discovery/objection roleplays (\"Too expensive\", \"Send me an email\", \"We use a competitor\") plus EY & L'Occitane STAR stories."
+            },
+            {
+              "timing": "Week 4, Day 2",
+              "label": "Session 4: The Final Pressure Test",
+              "duration": "60 minutes",
+              "objective": "Full-intensity SDR/BDR & Account Management simulation with skeptical buyer pushback and rapid CRM probes. Validate Overall Readiness reaches 4.5."
+            }
+          ]
+        },
+        {
+          "title": "Focus Areas by Session",
+          "type": "bar",
+          "data": [
+            { "label": "Session 1: Communication & Pitch Conviction", "value": 10, "max": 10 },
+            { "label": "Session 2: B2B Outbound & HubSpot Depth", "value": 9, "max": 10 },
+            { "label": "Session 3: Live Roleplays & Objections", "value": 10, "max": 10 },
+            { "label": "Session 4: Full Pressure Simulation", "value": 10, "max": 10 }
+          ]
+        }
+      ],
+      "content": "**Session 1: Vocal Authority & Commercial Career Pitch**\n\n**Focus:** Pacing, vocal confidence, and explaining concurrent `Present` roles cleanly.\n\n**Mentor Push:** Stop Ojasvi whenever she softens her tone or rushes past €82K+ / 42.4% / +40% metrics. Demand she explain the EY-to-Sales pivot in 30 confident seconds with zero apologies.\n\n---\n\n**Session 2: B2B SaaS Mechanics & HubSpot Funnel Deep-Dive**\n\n**Focus:** HubSpot CRM lifecycle stages, AI-assisted outreach workflows, qualification frameworks, and unit-economics math.\n\n**Mentor Push:** Probe Student Grad's `+40% qualified leads` and Azure Finds' €15K+ revenue. Ask: \"What was your exact MQL definition? How would you build an outbound sequence for a B2B SaaS product from scratch?\"\n\n---\n\n**Session 3: Live Cold-Call & Objection-Handling Roleplay**\n\n**Focus:** Real-time sales composure under buyer resistance.\n\n**Mentor Push:** Play a busy, skeptical prospect who says \"We don't have budget right now\" within 15 seconds. Coach Ojasvi to pause, acknowledge, ask a sharp diagnostic question, and hold the floor calmly.\n\n---\n\n**Session 4: The Final Pressure Test**\n\n**Focus:** Full 60-minute Tech Sales / SDR / Account Executive simulation.\n\n**Mentor Push:** Mix tough career-timeline probes, a live 3-minute discovery roleplay, and behavioral conflict questions. Verify Communication and Technical clear 4.0 and Overall Readiness reaches 4.5."
+    },
+    {
+      "title": "Expected Outcome",
+      "sectionType": "expectedOutcome",
+      "currentScore": 2.25,
+      "targetScore": 4.5,
+      "maxScore": 5,
+      "metrics": [
+        { "label": "Resume walkthrough", "current": "3.6", "target": "4.5" },
+        { "label": "Answer Structure", "current": "3", "target": "4.5" },
+        { "label": "Technical Readiness", "current": "2.7", "target": "4.5" },
+        { "label": "Communication + Behavioural", "current": "2.25", "target": "4.5" }
+      ],
+      "content": "**Target Average Score: 4.5**\n\n**Measurable Change:**\n\n- Move from soft descriptions of retail/marketing tasks to assertive, quota-ready B2B narratives backed by consultative discovery, HubSpot funnel metrics, and €82K+ / +40% commercial proof.\n- Explain concurrent roles (`L'Occitane` + `Student Grad`) and the EY Assurance pivot cleanly without hesitation.\n- The \"After\" Persona: A \"Poised, Quota-Driven B2B Business Development & Client Strategy Specialist\" whose spoken energy and B2B fluency match her First Class Honours UCD pedigree and top-2 sales track record."
+    },
+    {
+      "title": "How to Use This Plan",
+      "sectionType": "howToUse",
+      "candidateSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Complete Week 1 Commercial Pitch Drill & unify CV email before Session 1",
+          "content": "Align your email (`o.teotea007@gmail.com` vs `work.ojasviteotea@gmail.com`) and record a daily 60-second \"Why B2B Sales\" pitch at full vocal energy. Targets Communication (2.25 → 3.6)."
+        },
+        {
+          "icon": "FileText",
+          "title": "Document every objection or CRM question that tripped you up",
+          "content": "After each mock and roleplay, log exact phrases where your voice dipped or you struggled to translate B2C retail into B2B SaaS terms."
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Re-record weak roleplays and pitches within 24 hours",
+          "content": "Listen back to your recordings and re-drill until your tone stays calm, assertive, and conversational under buyer pushback."
+        },
+        {
+          "icon": "Target",
+          "title": "Do NOT proceed until previous session scores 4.0/5+",
+          "content": "Each session is a gate. Do not move to Session 4 until Communication (2.25) and Technical B2B framing (2.7) both clear 3.6+."
+        }
+      ],
+      "mentorSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Hold a high bar on vocal energy and commercial tone",
+          "content": "In sales interviews, polite/quiet answers fail even with strong metrics. Demand crisp pacing, pauses after numbers, and advisor-level presence."
+        },
+        {
+          "icon": "AlertCircle",
+          "title": "Run unscripted objection & cold-call roleplays",
+          "content": "Push Ojasvi live with \"Too expensive\" and \"Why no B2B SaaS experience?\" to build real-time composure rather than rehearsed scripts."
+        },
+        {
+          "icon": "FileText",
+          "title": "Audit CV clarity & B2B terminology",
+          "content": "Verify her explanation of the concurrent `Present` roles, `4+ years` wording (distinguishing EY Assurance from pure sales), and HubSpot metric definitions."
+        },
+        {
+          "icon": "Ban",
+          "title": "Reset expectations",
+          "content": "Passing Session 4 validates interview readiness, not a guaranteed offer. Keep doing 5-minute vocal and cold-call warm-ups before every live sales interview."
+        }
+      ],
+      "content": "**Non-negotiable rule:**\nIf you fail Session 4 (score <4.5/5), repeat Sessions 1 and 3 in Week 5. Do not interview for top Dublin SDR/BDR or Account Management roles until your Communication clears 4.0+.\n\n**Timeline:**\n- Week 1: Vocal Conviction & Commercial Intro Drill\n- Week 2: Sessions 1-2 (Commercial Pitch + B2B SaaS & HubSpot Deep-Dive)\n- Week 3: Session 3 (Timeline Clarity + Live Cold-Call/Objection Roleplays)\n- Week 4: Session 4 (Final Pressure Test)\n- Week 5: Buffer for repetition if needed\n\nStart Week 1 Commercial Pitch Drill today. Send your standardized CV and your 60-second recorded sales pitch to your mentor before Session 1."
+    }
+  ]
+}

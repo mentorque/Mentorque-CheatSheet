@@ -1,0 +1,174 @@
+{
+  "name": "Vasumathi Gopalakrishanan",
+  "email": "vasu.mathi630@gmail.com",
+  "targetRole": "Microsoft 365 & Power Platform Developer / Business Analytics Specialist",
+  "sections": [
+    {
+      "title": "Diagnosis Summary",
+      "sectionType": "spider",
+      "spiderGraph": {
+        "labels": ["Resume & Experience Clarity", "Answer Structure", "Technical Readiness", "Role-Specific Technical", "Behavioural Story"],
+        "values": [4, 4, 3.6, 3, 3.4],
+        "maxValue": 5
+      },
+      "content": "**Primary Risk: The \"Structured Builder Without Commercial Punch\" Paradox — Communication & Confidence Risk.**\n\nVasumathi, your diagnostic profile shows a strong structural and paper baseline. With **Resume & Experience Clarity at 4.0**, **Answer Structure at 4.0**, **Technical Readiness at 3.6**, and **Behavioural Story at 3.4**, you know how to organize your thoughts cleanly. You bring 2 years of Microsoft 365 & Power Platform experience at IT Trident Software (Power Apps, Power Automate, custom React/TypeScript SPFx web parts, SharePoint Online governance, Power BI, Copilot Studio), an MSc in Business Analytics from the University of Limerick, and an impressive Microsoft certification stack (**PL-400**, **AB-620 AI Agent Builder**, **AZ-104**).\n\nHowever, your **Communication score of 3.0**, **Overall Readiness of 3.0**, and **Technical Readiness Score of 3.0** reveal why you risk stalling in final rounds: **your spoken delivery lacks executive conviction, and your technical wins lack quantified business impact.**\n\n**The Mapping Rule Analysis:**\n\nLook closely at your resume bullets: while your layout is clean (4.0), **none of your work bullets contain a single metric**—no user counts, no approval turnaround savings, no SharePoint site/ticket volumes. In a live interview, a **3.0 Communication** score means you describe *features you built* (\"I built Power Apps and automated approvals\") in a quiet, modest tone rather than pitching *business problems you solved* with measurable authority. Add in unaddressed questions around your **BSc Aeronautical Science → M365 Developer → MSc Business Analytics** path and overlapping India/Ireland dates (`Feb 2024 – Jan 2026` vs. `Sep 2025 – Sep 2026`), and tentative delivery quickly undermines your PL-400 credibility."
+    },
+    {
+      "title": "How This Risk Shows Up in Interviews",
+      "sectionType": "content",
+      "content": "**Scenario A: The Resume Walkthrough (15m)**\n\n**The Red Flag:** \"Vasumathi, you have a BSc in Aeronautical Science, worked at IT Trident Software in Chennai until Jan 2026 while starting your MSc in Limerick in Sep 2025, and are now targeting Power Platform / Business Analytics. Walk me through your path.\"\n\n**Justification:** With Communication at 3.0, you risk sounding hesitant or overly apologetic when explaining the Aeronautical Science pivot and the 4-month overlap between IT Trident and your University of Limerick MSc—instead of delivering a crisp, confident narrative tying technical systems, Power Platform automation, and analytics together.\n\n---\n\n**Scenario B: The Technical Case (45m)**\n\n**The Red Flag:** \"Walk me through the architecture of the Power Apps + SharePoint + Power Automate solutions you built at IT Trident—why SharePoint lists vs. Dataverse, how did you handle SPFx permissions/API calls, and what measurable time savings did you deliver?\"\n\n**Justification:** Your Technical Readiness (3.6) means you know the tools, but your **Technical Readiness Score (3.0)** and **Communication (3.0)** show vulnerability when defending architectural trade-offs (delegation limits in Power Apps, SPFx PnPjs/Graph API auth, Power Automate error handling) and quantifying business ROI under live probing.\n\n---\n\n**Scenario C: The Behavioral Blend**\n\n**The Red Flag:** \"Tell me about a time business users resisted a new SharePoint governance policy or Power Apps workflow you rolled out.\"\n\n**Justification:** With Behavioural Story at 3.4 and Answer Structure at 4.0, your story stays organized, but **3.0 Communication** softens the stakeholder tension and your leadership voice—making you sound like a compliant order-taker rather than an advisor who guided non-technical business users."
+    },
+    {
+      "title": "Priority Fix Order",
+      "sectionType": "stepper",
+      "steps": [
+        {
+          "week": "Week 1",
+          "title": "The \"Vocal Conviction & Quantified Impact\" Drill",
+          "content": "Fix the 3.0 Communication bottleneck by attaching concrete scope/impact metrics to every IT Trident bullet (users supported, workflows automated, hours saved, approval turnaround) and recording daily 60-second pitches with steady volume, zero hedging, and clean pauses after numbers. **Score Target:** Communication 3.0 → 4.1"
+        },
+        {
+          "week": "Week 2",
+          "title": "Power Platform & Analytics Architecture Defense",
+          "content": "Raise Role-Specific Technical (3.0 → 4.2) by drilling architectural trade-offs: SharePoint vs. Dataverse & Power Apps delegation limits, Power Automate retry/error-handling patterns, SPFx React/TypeScript Graph API integration, Copilot Studio grounding/guardrails (AB-620), and honest framing of Snowflake/Databricks/SQL/Python coursework vs. production use. **Score Target:** Role-Specific Technical 3.0 → 4.2"
+        },
+        {
+          "week": "Week 3",
+          "title": "Stakeholder Persuasion & Career Pivot Polish",
+          "content": "Sharpen your 3.4 Behavioural stories around user adoption resistance, SharePoint governance enforcement, and requirements gathering—and lock in a 20-second, zero-hesitation explanation of your Aeronautical Science → M365 → UL MSc trajectory. **Score Target:** Behavioural 3.4 → 4.2"
+        },
+        {
+          "week": "Week 4",
+          "title": "The Pressure Test",
+          "content": "Full-speed Power Platform / M365 & Business Analytics mock interviews featuring live architectural pushback, GDPR/AI governance probing (from your Copilot for Education project), and assertive executive delivery. **Score Target:** Overall Readiness 3.0 → 4.5"
+        }
+      ],
+      "content": "Complete each phase before moving to the next. Do not skip ahead."
+    },
+    {
+      "title": "Resume-Anchored Technical Prep",
+      "sectionType": "content",
+      "content": "**Project 1: IT Trident Software — Power Apps, Power Automate & SharePoint Online Solutions**\n\n**Interviewer Probe:** \"Walk me through one end-to-end business app you built at IT Trident. Why did you integrate Power Apps with SharePoint Online instead of Dataverse, how did you handle delegation limits, and how much manual effort did Power Automate actually save?\"\n\n**Likely Struggle:** Mapping to Technical Readiness Score (3.0) and Communication (3.0), you may describe generic features (\"I created approval emails and SharePoint lists\") without quantifying turnaround gains or defending SharePoint vs. Dataverse trade-offs (licensing cost vs. relational complexity/row limits).\n\n**Prep Drill:** Practice this crisp architectural walkthrough aloud: \"At IT Trident, internal approval requests were tracked over scattered emails, causing multi-day bottlenecks. I built a Canvas Power App backed by SharePoint Online lists—chosen over Dataverse to avoid premium per-user licensing while staying well within delegable query limits (`Filter`/`StartsWith` on indexed columns)—and connected a Power Automate approval flow with parallel/sequential sign-offs, timeout reminders, and structured error-handling scopes. That replaced manual email chasing for [X] business users and cut approval turnaround significantly.\"\n\n---\n\n**Project 2: Custom SPFx Web Parts (React/TypeScript) & SharePoint Governance / Copilot Studio**\n\n**Interviewer Probe:** \"Why did you build custom SPFx web parts in React/TypeScript when out-of-the-box SharePoint or Power Apps existed, and how did your Copilot Studio chatbots handle permissions and grounding?\"\n\n**Likely Struggle:** Separating UI coding from business/security governance—especially explaining how Microsoft Entra ID and SharePoint permissions prevent Copilot Studio from surfacing restricted documents.\n\n**Prep Drill:** Keep it decisive: \"Out-of-the-box web parts couldn't meet bespoke UI/UX and multi-list aggregation requirements, so I built custom SPFx components in React and TypeScript using SharePoint/Graph APIs. On governance, I structured SharePoint site permissions around Entra ID security groups rather than ad-hoc item-level permissions—ensuring our Copilot Studio chatbots respected user-level access boundaries when answering employee queries.\"\n\n---\n\n**Project 3: Data & AI Governance (Copilot for Education) + Room Booking App**\n\n**Interviewer Probe:** \"In your Copilot for Education project, what specific GDPR and responsible AI risks did you identify for automated grading—and how does your Room Booking App prevent double-bookings?\"\n\n**Likely Struggle:** Keeping the Copilot project high-level instead of naming concrete GDPR articles/principles (data minimization, automated decision-making under Art. 22, bias in grading) or skipping concurrency/conflict checks in the Room Booking App.\n\n**Prep Drill:** Anchor both technically: \"For Copilot in education, automated grading triggers GDPR Article 22 concerns around solely automated decisions, student data minimization, and rubric bias—requiring human-in-the-loop review. In my Power Apps Room Booking App, I prevented double-bookings by checking overlapping `[StartTime, EndTime]` intervals against SharePoint/Exchange availability before patching reservations via Power Automate.\""
+    },
+    {
+      "title": "Interview Answer Construction Guidance",
+      "sectionType": "content",
+      "content": "**Project:** Automating business approval workflows using Power Apps, SharePoint Online, and Power Automate at IT Trident Software.\n\n**Baseline Answer (Score 3.0 - Clean Structure, Soft Delivery & Zero Metrics):**\n\"At IT Trident Software, I worked as a Microsoft 365 Developer. Business users had manual approval processes that took a lot of effort. I developed a Power Apps application connected to SharePoint Online and built Power Automate workflows to send email notifications and handle approvals, which reduced manual processing effort and improved accessibility.\"\n\n**Fixed Answer (Score 4.5+ - Authoritative, Quantified & Architecturally Crisp):**\n\"At IT Trident Software, our business operations team was relying on manual email chains to route approvals and task sign-offs, creating visibility blind spots and slow turnaround times. (Situation) My mandate was to replace that ad-hoc tracking with a secure, self-service operational workflow without incurring unnecessary premium licensing overhead. (Task) I designed a responsive Power Apps front-end integrated with indexed SharePoint Online lists, engineered a multi-stage Power Automate approval flow with automated reminders, status tracking, and exception-handling branches, and enforced Entra ID group-based SharePoint permissions to lock down sensitive records. (Action) This eliminated manual email follow-ups for the operations team, standardized audit-ready approval logs, and gave managers real-time visibility via a connected Power BI reporting dashboard. (Result)\"\n\n**Justification:** Your 4.0 Structure is already working for you—the Fixed version upgrades *word choice and technical specificity* (\"indexed SharePoint lists\", \"exception-handling branches\", \"Entra ID group-based permissions\", \"premium licensing trade-off\") so your spoken answer sounds like a PL-400 certified engineer rather than a junior developer."
+    },
+    {
+      "title": "High-Risk Questions (The Landmines)",
+      "sectionType": "content",
+      "content": "\"Your CV has zero numbers or metrics under IT Trident Software—how many users used your apps, how many SPFx web parts did you ship, and how much time did your flows save?\" **(Risk: Resume Clarity 4.0 vs. Confidence 3.0 — estimate and defend realistic scope confidently)**\n\n\"You completed a BSc in Aeronautical Science in March 2024, started at IT Trident in February 2024, and began your MSc in Limerick in September 2025 while IT Trident runs until January 2026. Walk me through those overlaps.\" **(Risk: Communication 3.0 — must be answered in 20 calm seconds)**\n\n\"Your Core Skills list `Snowflake`, `Databricks`, `Python`, and `SQL`, yet none appear in your work or project bullets. What have you actually built with them?\" **(Risk: Technical Readiness Score 3.0 — separate UL MSc coursework from IT Trident production experience honestly)**\n\n\"In Power Apps + SharePoint, how do you solve the 500/2,000-row delegation limit when a list grows past 10,000 items?\" **(Risk: Role-Specific Technical 3.0 — standard PL-400 interview trap)**\n\n\"How do you ensure a Copilot Studio agent doesn't hallucinate or leak restricted SharePoint files to unauthorized staff?\" **(Risk: Technical 3.6 + AB-620 — explain Entra ID auth, grounding sources, and fallback topics)**\n\n\"Tell me about a time a Power Automate flow failed in production or a stakeholder changed requirements mid-sprint.\" **(Risk: Behavioural 3.4 + Communication 3.0 — show decisive ownership)**\n\n\"With PL-400, AB-620, AZ-104, and an MSc in Business Analytics, are you aiming to be a Power Platform Developer, a SharePoint Admin, or a Data/BI Analyst?\" **(Risk: Communication 3.0 — deliver one clear, committed target positioning)**"
+    },
+    {
+      "title": "Mock Interview Plan (Mentor-Led)",
+      "sectionType": "mockGraphs",
+      "graphs": [
+        {
+          "title": "Mock Interview Timeline",
+          "type": "timeline",
+          "data": [
+            {
+              "timing": "Week 2, Day 1",
+              "label": "Session 1: Vocal Conviction & Career Narrative Polish",
+              "duration": "45 minutes",
+              "objective": "Eliminate hesitant tone, add realistic scope/impact metrics to IT Trident stories, and lock in a crisp 20-second timeline explanation. Lift Communication from 3.0 toward 4.1."
+            },
+            {
+              "timing": "Week 2, Day 5",
+              "label": "Session 2: Power Platform, SPFx & Copilot Architecture Deep-Dive",
+              "duration": "50 minutes",
+              "objective": "Stress-test PL-400/AB-620/AZ-104 concepts (delegation, Dataverse vs. SharePoint, SPFx Graph API, Power BI DAX, Snowflake/SQL honesty) to lift Role-Specific Technical from 3.0 toward 4.2."
+            },
+            {
+              "timing": "Week 3, Day 3",
+              "label": "Session 3: Stakeholder Pushback & Governance Stories",
+              "duration": "45 minutes",
+              "objective": "Elevate her 3.4 Behavioural stories around user resistance, SharePoint governance, and Copilot GDPR ethics with assertive, advisor-level delivery."
+            },
+            {
+              "timing": "Week 4, Day 2",
+              "label": "Session 4: The Final Pressure Test",
+              "duration": "60 minutes",
+              "objective": "Full-intensity Power Platform / M365 & BI Developer simulation with live architectural pushback and rapid technical follow-ups. Validate Overall Readiness reaches 4.5."
+            }
+          ]
+        },
+        {
+          "title": "Focus Areas by Session",
+          "type": "bar",
+          "data": [
+            { "label": "Session 1: Communication & Metric Framing", "value": 10, "max": 10 },
+            { "label": "Session 2: PL-400 & Architecture Defense", "value": 9, "max": 10 },
+            { "label": "Session 3: Stakeholder & Behavioural Authority", "value": 8, "max": 10 },
+            { "label": "Session 4: Full Pressure Simulation", "value": 10, "max": 10 }
+          ]
+        }
+      ],
+      "content": "**Session 1: Vocal Conviction & Career Narrative Polish**\n\n**Focus:** Speaking authority, quantified scope, and the Aeronautical → M365 → UL MSc story.\n\n**Mentor Push:** Stop Vasumathi whenever she delivers a flat, metric-free summary. Ask: \"How many users? How many hours saved? Why should I hire you as a mid-level PL-400 developer?\" Coach vocal pacing and pauses.\n\n---\n\n**Session 2: Power Platform, SPFx & Copilot Architecture Deep-Dive**\n\n**Focus:** SharePoint vs. Dataverse, delegation, Power Automate error handling, SPFx React/TS, Copilot Studio, and SQL/Snowflake boundaries.\n\n**Mentor Push:** Challenge her choices mid-answer (\"What happens when your SharePoint list hits 15,000 rows?\"). Demand confident, PL-400-grade architectural reasoning rather than textbook definitions.\n\n---\n\n**Session 3: Stakeholder Pushback & Governance Stories**\n\n**Focus:** SharePoint governance resistance, GDPR in Copilot for Education, and Agile/Jira requirement changes.\n\n**Mentor Push:** Roleplay a frustrated department head who demands open \"Everyone\" permissions on a SharePoint site. Test whether Vasumathi holds firm calmly using risk and governance logic.\n\n---\n\n**Session 4: The Final Pressure Test**\n\n**Focus:** Full 60-minute M365 / Power Platform & Analytics simulation.\n\n**Mentor Push:** Mix rapid technical probes, live architecture design (\"Design a scalable Room Booking App for 5,000 employees\"), and behavioral conflict. Confirm Communication and Role-Specific Technical hit 4.2+ and Overall Readiness reaches 4.5."
+    },
+    {
+      "title": "Expected Outcome",
+      "sectionType": "expectedOutcome",
+      "currentScore": 3.0,
+      "targetScore": 4.5,
+      "maxScore": 5,
+      "metrics": [
+        { "label": "Resume walkthrough", "current": "4", "target": "4.5" },
+        { "label": "Answer Structure", "current": "4", "target": "4.5" },
+        { "label": "Role-Specific Technical", "current": "3", "target": "4.5" },
+        { "label": "Communication + Behavioural", "current": "3", "target": "4.5" }
+      ],
+      "content": "**Target Average Score: 4.5**\n\n**Measurable Change:**\n\n- Move from modest, metric-free feature descriptions (\"I built Power Apps and automated approvals\") to authoritative architectural walkthroughs backed by scope, licensing trade-offs, delegation/security design, and business ROI.\n- Own the Aeronautical Science → M365 Developer → Business Analytics MSc trajectory with calm, advisor-level presence.\n- The \"After\" Persona: A \"Composure-Ready Senior Power Platform & Analytics Solutions Developer\" whose spoken conviction and technical defense finally match her 4.0 structure and PL-400/AB-620/AZ-104 credentials."
+    },
+    {
+      "title": "How to Use This Plan",
+      "sectionType": "howToUse",
+      "candidateSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Complete Week 1 Impact & Conviction Drill before Session 1",
+          "content": "Add realistic user/workflow/time-saved scope to your IT Trident examples and record a daily 60-second pitch at steady, assertive volume. Targets Communication (3.0 → 4.1)."
+        },
+        {
+          "icon": "FileText",
+          "title": "Build a 1-page Power Platform & Analytics defense sheet",
+          "content": "Write out crisp 3-sentence answers on delegation, Dataverse vs. SharePoint, SPFx Graph API, Copilot Studio permissions, and your UL MSc SQL/Snowflake coursework."
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Re-record weak technical defenses within 24 hours",
+          "content": "Listen back to any answer where your tone dropped or sounded unsure, and re-record with assertive bottom-line-up-front phrasing."
+        },
+        {
+          "icon": "Target",
+          "title": "Do NOT proceed until previous session scores 4.5/5+",
+          "content": "Your Structure (4.0) and Resume (4.0) are already strong—your gate is delivery authority and architectural depth. Do not advance until Communication clears 4.0+."
+        }
+      ],
+      "mentorSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Push beyond her 4.0 Structure into vocal conviction",
+          "content": "Because Vasumathi already structures answers cleanly (4.0), don't mistake neat formatting for confidence—grade tone, pace, and assertiveness."
+        },
+        {
+          "icon": "AlertCircle",
+          "title": "Stress-test PL-400/AB-620 depth and coursework boundaries",
+          "content": "Probe delegation, SharePoint permissions, and Snowflake/Databricks/Python exposure to ensure she speaks with precision rather than overclaiming or underclaiming."
+        },
+        {
+          "icon": "FileText",
+          "title": "Provide written feedback on metric gaps and hesitation",
+          "content": "Flag every answer missing concrete user/workflow scope and note exact moments where she sounded tentative on degree/work overlaps."
+        },
+        {
+          "icon": "Ban",
+          "title": "Reset expectations",
+          "content": "Passing Session 4 validates interview readiness, not a guaranteed offer. Keep quantifying business impact in every live screening and technical round."
+        }
+      ],
+      "content": "**Non-negotiable rule:**\nIf you fail Session 4 (score <4.5/5), repeat Sessions 1-2 in Week 5. With 4.0 Structure and 4.0 Resume scores, sharpening Communication & Role-Specific Technical defense is the fastest path to offers.\n\n**Timeline:**\n- Week 1: Vocal Conviction & Quantified Impact Drill\n- Week 2: Sessions 1-2 (Delivery & Career Story + Power Platform/Analytics Deep-Dive)\n- Week 3: Session 3 (Stakeholder Persuasion & Governance)\n- Week 4: Session 4 (Final Pressure Test)\n- Week 5: Buffer for repetition if needed\n\nStart Week 1 Impact & Conviction Drill today. Send your quantified IT Trident talking points and 60-second pitch recording to your mentor before Session 1."
+    }
+  ]
+}

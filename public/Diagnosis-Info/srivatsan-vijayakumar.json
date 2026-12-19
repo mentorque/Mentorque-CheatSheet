@@ -1,0 +1,174 @@
+{
+  "name": "Srivatsan Vijayakumar",
+  "email": "srivatsanirl@gmail.com",
+  "targetRole": "Business Analyst / Systems & Process Analyst",
+  "sections": [
+    {
+      "title": "Diagnosis Summary",
+      "sectionType": "spider",
+      "spiderGraph": {
+        "labels": ["Resume & Experience Clarity", "Answer Structure", "Technical Readiness", "Role-Specific Technical", "Behavioural Story"],
+        "values": [3.6, 3, 3.6, 2.67, 3.2],
+        "maxValue": 5
+      },
+      "content": "**Primary Risk: The \"Detail-Aware Coordinator Without BA Authority\" Paradox — Communication & Confidence Risk (Compounded by Role-Specific BA Defense Gap).**\n\nSrivatsan, your diagnostic profile shows a strong analytical foundation held back by tentative live delivery. Your **Resume & Experience Clarity (3.6)** and **Technical Readiness (3.6)** reflect solid credentials: an **MSc in Information Systems** from University College Dublin, a **B.Tech in Computer Science and Business Systems**, a Microsoft Business Analysis Fundamentals certificate, healthcare clinic automation work at **Aspirerise Tech** (250+ monthly bookings, 400+ patients, €20,000 monthly payments across Google Sheets, Stripe, and n8n), and an end-to-end Python/Google Sheets UCD project. Your **Behavioural Story (3.2)** and **Answer Structure (3.0)** provide a workable base.\n\nHowever, your **Communication score of 2.5**, **Overall Readiness of 2.5**, and **Technical Readiness Score of 2.67** expose your core barrier. For a Business Analyst, **communication is not a soft extra—it is the primary tool of the role**. When an interviewer probes how you led requirements workshops, prioritized backlogs in Trello, wrote testable Acceptance Criteria, or presented Stripe/Google Sheets trade-offs to non-technical clinic owners, **2.5 Communication** shows up as soft tone, hedging qualifiers, and passive phrasing.\n\n**The Mapping Rule Analysis:**\n\nTwo specific CV tensions also trigger scrutiny: your summary calls Aspirerise Tech a `three-month healthcare automation project` while listing `Nov 2025 – Present`, and your **Sutherland Global** `Business Analyst Intern` bullets (`90+ customer interactions daily`) read like customer-support operations. Without confident, structured framing, hesitant delivery makes hiring managers view you as a junior support coordinator rather than an authoritative Business Analyst."
+    },
+    {
+      "title": "How This Risk Shows Up in Interviews",
+      "sectionType": "content",
+      "content": "**Scenario A: The Resume Walkthrough (15m)**\n\n**The Red Flag:** \"Srivatsan, your summary mentions a three-month healthcare automation project, yet Aspirerise Tech says `Nov 2025 – Present`—and your Sutherland Global BA internship describes handling 90+ daily customer interactions. Walk me through what you actually owned as a BA.\"\n\n**Justification:** With Communication at 2.5 and Structure at 3.0, you risk sounding apologetic or unclear when reconciling the 3-month project vs. `Nov 2025 – Present` dates and explaining how Sutherland's 90+ daily customer calls fed into BA issue categorization—instead of pitching a crisp, confident narrative.\n\n---\n\n**Scenario B: The Technical Case (45m)**\n\n**The Red Flag:** \"At Aspirerise Tech, you defined dashboard requirements for €20,000 in monthly payments and evaluated Google Sheets, Gmail, Stripe, and booking integrations. Write a sample User Story with Acceptance Criteria for Stripe payment reconciliation, and explain how you prioritized backlog items.\"\n\n**Justification:** While general Technical is 3.6, your **Technical Readiness Score of 2.67** shows vulnerability on role-specific BA execution. At 2.5 Communication, you may describe high-level tools (\"we used Trello and n8n\") instead of confidently walking through Given-When-Then Acceptance Criteria, MoSCoW prioritization, UAT edge cases (failed Stripe webhooks/refunds), and SQL/Excel data-mapping checks.\n\n---\n\n**Scenario C: The Behavioral Blend**\n\n**The Red Flag:** \"Tell me about a time a non-technical clinic stakeholder at Aspirerise Tech disagreed with your workflow recommendation or changed requirements mid-sprint.\"\n\n**Justification:** With Behavioural Story at 3.2 and Communication at 2.5, you have decent raw material from coordinating with 2–5 cross-functional teammates. However, tentative phrasing and passive delivery soften the conflict and make your stakeholder persuasion sound timid."
+    },
+    {
+      "title": "Priority Fix Order",
+      "sectionType": "stepper",
+      "steps": [
+        {
+          "week": "Week 1",
+          "title": "The \"BA Vocal Presence & Career Pitch\" Drill",
+          "content": "Tackle the 2.5 Communication bottleneck immediately. Record a daily 60-second pitch uniting your B.Tech CSBS, Sutherland customer-insight analysis, Aspirerise Tech clinic automation, and UCD MSc Information Systems. Speak at steady volume, pause cleanly after numbers (250+ bookings, 400+ patients, €20,000 payments), and cut all hedging qualifiers. **Score Target:** Communication 2.5 → 3.8"
+        },
+        {
+          "week": "Week 2",
+          "title": "Role-Specific BA Artifacts & Integration Defense",
+          "content": "Raise Role-Specific Technical (2.67 → 4.0) by drilling concrete BA deliverables: Given-When-Then User Stories & Acceptance Criteria, As-Is/To-Be clinic process mapping, MoSCoW prioritization, UAT test scenarios for Stripe/WhatsApp/Google Sheets integrations, and practical SQL/Excel revenue-reconciliation queries. **Score Target:** Role-Specific Technical 2.67 → 4.0"
+        },
+        {
+          "week": "Week 3",
+          "title": "STAR Stakeholder Stories & CV Alignment",
+          "content": "Standardize your email (`srivatsanirl@gmail.com` vs `srivatsancsv@gmail.com`), clarify the `three-month project` vs `Nov 2025 – Present` wording at Aspirerise Tech, and frame Sutherland honestly around root-cause categorization. Build 5 crisp 60-second STAR stories covering stakeholder disagreement, scope creep, and failed UAT. **Score Target:** Behavioural 3.2 → 4.1; Structure 3.0 → 4.0"
+        },
+        {
+          "week": "Week 4",
+          "title": "The Pressure Test",
+          "content": "Full-speed Business Analyst mock interviews featuring live requirements-elicitation roleplays, stakeholder pushback, and rapid BA artifact probing. **Score Target:** Overall Readiness 2.5 → 4.5"
+        }
+      ],
+      "content": "Complete each phase before moving to the next. Do not skip ahead."
+    },
+    {
+      "title": "Resume-Anchored Technical Prep",
+      "sectionType": "content",
+      "content": "**Project 1: Aspirerise Tech — Clinic Workflow Automation & Revenue Reporting (250+ Bookings, 400+ Patients, €20k/mo)**\n\n**Interviewer Probe:** \"Walk me through how you mapped the clinic's manual spreadsheet/ledger processes into automated booking, Stripe payment, and dashboard requirements—and what technical dependencies you surfaced across Google Sheets, Gmail, and Stripe.\"\n\n**Likely Struggle:** Mapping to Technical Readiness Score (2.67) and Communication (2.5), you may list the tools (`Google Sheets, Gmail, Stripe, n8n`) without explaining the data-mapping schema, edge cases (double-bookings, failed/refunded Stripe payments), or how you secured non-technical stakeholder sign-off.\n\n**Prep Drill:** Practice this crisp BA walkthrough aloud: \"The clinic was tracking 250+ monthly bookings and €20,000 in monthly payments across paper ledgers, spreadsheets, and phone calls—causing reconciliation gaps and missed reminders. I mapped the As-Is patient booking-to-payment flow, elicited requirements with clinic staff serving 400+ patients, and wrote User Stories with testable Acceptance Criteria in Trello. When evaluating Stripe, Gmail, and Google Sheets integrations via n8n, I flagged key dependencies—specifically webhook idempotency for failed/partial payments and patient-ID matching across booking and ledger sheets—and defined daily, weekly, and monthly revenue KPIs for non-technical stakeholders.\"\n\n---\n\n**Project 2: Papitha Xerox Print & eSeva Task Manager (Python, Google Sheets, WhatsApp, GDPR)**\n\n**Interviewer Probe:** \"In your UCD Information Systems project, how did you handle concurrency, authentication security, and GDPR compliance while storing job data in Google Sheets and sending WhatsApp notifications?\"\n\n**Likely Struggle:** Treating `GDPR considerations` as a buzzword rather than explaining concrete controls (data minimization, role-based login, consent for WhatsApp notifications, retention limits) and Google Sheets API rate/concurrency limits.\n\n**Prep Drill:** Keep it structured and grounded: \"Because this was a lightweight Python + Google Sheets workflow for print and eSeva job tracking, I implemented role-scoped login access, separated customer PII from operational job-status logs, and limited WhatsApp notifications to opt-in status updates without sensitive document payloads—while noting Google Sheets' concurrency limits as a scale boundary for production.\"\n\n---\n\n**Project 3: Sutherland Global — Customer Interaction Analysis (90+ Daily Interactions)**\n\n**Interviewer Probe:** \"Your Sutherland title is Business Analyst Intern, yet your bullets describe handling 90+ daily customer interactions. What actual BA analysis did you perform there?\"\n\n**Likely Struggle:** Sounding defensive or exaggerating customer support into formal systems analysis.\n\n**Prep Drill:** Frame it honestly and smartly: \"While my frontline responsibility involved resolving 90+ daily customer enquiries, I treated every ticket as structured voice-of-the-customer data—tagging recurring failure categories, quantifying escalation bottlenecks, and documenting root-cause patterns for internal ops teams to improve SLA resolution.\""
+    },
+    {
+      "title": "Interview Answer Construction Guidance",
+      "sectionType": "content",
+      "content": "**Project:** Gathering requirements and defining revenue-reporting dashboards (€20,000 monthly payments) at Aspirerise Tech.\n\n**Baseline Answer (Score 2.5 - Passive & Tool-Heavy):**\n\"At Aspirerise Tech, I worked as a Business Analyst. The clinic had manual processes with spreadsheets and ledgers for 250+ bookings and €20,000 in monthly payments. I gathered requirements with 2-5 teammates and evaluated Google Sheets, Gmail, and Stripe integrations, then presented proposed solutions to non-technical stakeholders.\"\n\n**Fixed Answer (Score 4.5+ - Authoritative, BA-Rigorous & Confident):**\n\"At Aspirerise Tech, a clinic serving 400+ patients was managing 250+ monthly bookings and €20,000 in monthly payments through disconnected spreadsheets, ledgers, and phone calls—leaving owners blind to daily cash-flow and cancellation trends. (Situation) My goal as Business Analyst was to map the end-to-end operational workflow, define clear integration requirements, and specify a reliable revenue-reporting dashboard for non-technical leadership. (Task) I conducted As-Is process mapping to isolate manual handoff bottlenecks, documented User Stories and Acceptance Criteria across booking, Stripe payment, and automated chatbot workflows with 2–5 cross-functional teammates, and mapped dependencies across Google Sheets, Gmail, and Stripe before presenting trade-offs to clinic stakeholders. (Action) This gave the engineering team validated, sprint-ready specifications and delivered clear daily, weekly, and monthly revenue-dashboard requirements aligned with clinic operations. (Result)\"\n\n**Justification:** Notice how the Fixed answer keeps your exact resume scope without inventing unverified metrics, while shifting your voice from passive coordinator to decisive Business Analyst—explicitly naming As-Is mapping, User Stories, Acceptance Criteria, dependency analysis, and stakeholder sign-off."
+    },
+    {
+      "title": "High-Risk Questions (The Landmines)",
+      "sectionType": "content",
+      "content": "\"Your summary calls Aspirerise Tech a `three-month healthcare automation project`, yet Work Experience lists `Nov 2025 – Present`, and your CV email (`srivatsancsv@gmail.com`) differs from `srivatsanirl@gmail.com`. Can you clarify?\" **(Risk: Resume Clarity 3.6 + Communication 2.5 — align email and clarify dates cleanly in 20 seconds)**\n\n\"Write a User Story and 3 testable Acceptance Criteria for a clinic patient booking and paying via Stripe.\" **(Risk: Role-Specific Technical Score 2.67 — must produce clean `As a / I want / So that` + `Given-When-Then` live)**\n\n\"Your Core Skills list `SQL` and `Python`, yet SQL doesn't appear in your work or project bullets. Write or talk me through a SQL query to reconcile €20,000 in monthly Stripe payments against booked appointments.\" **(Risk: Technical 3.6 vs. Role-Specific 2.67 — prepare `JOIN`, `GROUP BY`, and unmatched-record checks)**\n\n\"At Sutherland Global, you handled 90+ customer interactions daily. How was that a Business Analyst internship rather than customer support?\" **(Risk: Communication 2.5 — answer honestly without overclaiming or sounding defensive)**\n\n\"In your Aspirerise Tech integration evaluation, what happens when a Stripe payment succeeds but the n8n webhook to Google Sheets fails?\" **(Risk: Role-Specific Technical 2.67 — probes real dependency/exception thinking)**\n\n\"Tell me about a time a non-technical stakeholder insisted on a feature that broke scope or timeline. How did you push back?\" **(Risk: Behavioural 3.2 + Communication 2.5 — requires calm, firm persuasion)**\n\n\"You have an MSc in Information Systems and experience in Trello/n8n/Python. Are you aiming to be a Business Analyst, a Product Owner, or a Support Engineer?\" **(Risk: Communication 2.5 — deliver one crisp, committed BA positioning)**"
+    },
+    {
+      "title": "Mock Interview Plan (Mentor-Led)",
+      "sectionType": "mockGraphs",
+      "graphs": [
+        {
+          "title": "Mock Interview Timeline",
+          "type": "timeline",
+          "data": [
+            {
+              "timing": "Week 2, Day 1",
+              "label": "Session 1: BA Vocal Authority & Career Narrative Reset",
+              "duration": "45 minutes",
+              "objective": "Eliminate soft/hesitant delivery and lock in a confident 60-second BA story uniting B.Tech CSBS, Sutherland, Aspirerise Tech, and UCD MSc. Lift Communication from 2.5 toward 3.8."
+            },
+            {
+              "timing": "Week 2, Day 5",
+              "label": "Session 2: BA Artifacts, Integrations & SQL Deep-Dive",
+              "duration": "50 minutes",
+              "objective": "Drill live User Stories, Acceptance Criteria, MoSCoW prioritization, Stripe/n8n/Google Sheets failure modes, and SQL reconciliation queries to lift Role-Specific Technical from 2.67 toward 4.0."
+            },
+            {
+              "timing": "Week 3, Day 3",
+              "label": "Session 3: Stakeholder Workshop & Pushback Roleplays",
+              "duration": "45 minutes",
+              "objective": "Run live requirements-elicitation roleplays with a difficult non-technical clinic owner plus STAR conflict stories from Aspirerise Tech & Sutherland."
+            },
+            {
+              "timing": "Week 4, Day 2",
+              "label": "Session 4: The Final Pressure Test",
+              "duration": "60 minutes",
+              "objective": "Full-speed Business Analyst simulation combining live elicitation, SQL/data mapping, and rapid behavioral follow-ups. Validate Overall Readiness reaches 4.5."
+            }
+          ]
+        },
+        {
+          "title": "Focus Areas by Session",
+          "type": "bar",
+          "data": [
+            { "label": "Session 1: Communication & Confidence", "value": 10, "max": 10 },
+            { "label": "Session 2: BA Artifacts & Technical Depth", "value": 9, "max": 10 },
+            { "label": "Session 3: Stakeholder Pushback & STAR", "value": 9, "max": 10 },
+            { "label": "Session 4: Full Pressure Simulation", "value": 10, "max": 10 }
+          ]
+        }
+      ],
+      "content": "**Session 1: BA Vocal Authority & Career Narrative Reset**\n\n**Focus:** Pacing, vocal energy, and clarifying Aspirerise Tech (`3-month project` vs. `Nov 2025 – Present`) + Sutherland.\n\n**Mentor Push:** Stop Srivatsan whenever he speaks too softly, hedges, or glosses over the Sutherland support vs. BA distinction. Demand crisp 60-second delivery with clean pauses.\n\n---\n\n**Session 2: BA Artifacts, Integrations & SQL Deep-Dive**\n\n**Focus:** User Stories, Acceptance Criteria, As-Is/To-Be mapping, Stripe/n8n dependencies, GDPR, and SQL.\n\n**Mentor Push:** Make him write/speak a full `Given-When-Then` Acceptance Criterion and trace a failed Stripe webhook live. Probe where SQL was used in UCD coursework vs. work.\n\n---\n\n**Session 3: Stakeholder Workshop & Pushback Roleplays**\n\n**Focus:** Leading non-technical stakeholders and defending prioritization decisions.\n\n**Mentor Push:** Roleplay a busy clinic manager who keeps adding chatbot and dashboard requests mid-sprint. Test whether Srivatsan facilitates trade-offs calmly instead of saying \"yes\" to everything.\n\n---\n\n**Session 4: The Final Pressure Test**\n\n**Focus:** Full 60-minute Business Analyst final-round simulation.\n\n**Mentor Push:** Mix rapid requirements-case questions, SQL/data-mapping probes, and behavioral conflict stories. Verify Communication and Role-Specific Technical clear 4.0+ and Overall Readiness reaches 4.5."
+    },
+    {
+      "title": "Expected Outcome",
+      "sectionType": "expectedOutcome",
+      "currentScore": 2.5,
+      "targetScore": 4.5,
+      "maxScore": 5,
+      "metrics": [
+        { "label": "Resume walkthrough", "current": "3.6", "target": "4.5" },
+        { "label": "Answer Structure", "current": "3", "target": "4.5" },
+        { "label": "Role-Specific Technical", "current": "2.67", "target": "4.5" },
+        { "label": "Communication + Behavioural", "current": "2.5", "target": "4.5" }
+      ],
+      "content": "**Target Average Score: 4.5**\n\n**Measurable Change:**\n\n- Move from passive tool summaries (\"I evaluated Google Sheets, Gmail, and Stripe\") to authoritative BA walkthroughs covering As-Is process mapping, `Given-When-Then` Acceptance Criteria, webhook/reconciliation edge cases, and stakeholder sign-off.\n- Reconcile the Aspirerise Tech dates, Sutherland support-to-BA framing, and email discrepancy cleanly.\n- The \"After\" Persona: A \"Composed, Workshop-Ready Business & Systems Analyst\" whose vocal confidence and BA artifact rigor match his 3.6 resume and UCD Information Systems degree."
+    },
+    {
+      "title": "How to Use This Plan",
+      "sectionType": "howToUse",
+      "candidateSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Complete Week 1 Vocal Pitch Drill & align CV details before Session 1",
+          "content": "Standardize your email (`srivatsanirl@gmail.com` vs `srivatsancsv@gmail.com`), clarify the `three-month` vs `Nov 2025 – Present` wording at Aspirerise Tech, and record a daily 60-second BA pitch. Targets Communication (2.5 → 3.8)."
+        },
+        {
+          "icon": "FileText",
+          "title": "Build a BA Artifact & SQL Practice Sheet",
+          "content": "Write 3 full User Stories with `Given-When-Then` Acceptance Criteria for Aspirerise Tech and practice SQL reconciliation queries (`JOIN`, `GROUP BY`, `LEFT JOIN` unmatched rows)."
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Re-practice failed roleplays & answers within 24 hours",
+          "content": "Listen back to your stakeholder roleplays and re-record any moment where your voice softened or you conceded scope too easily."
+        },
+        {
+          "icon": "Target",
+          "title": "Do NOT proceed until previous session scores 4.0/5+",
+          "content": "Each session is a gate. Do not advance to Session 4 until Communication (2.5) and Role-Specific BA Technical (2.67) both clear 3.8+."
+        }
+      ],
+      "mentorSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Hold a high bar on workshop facilitation and vocal authority",
+          "content": "In BA interviews, hesitant delivery (2.5) signals the candidate can't lead skeptical stakeholders. Require calm, structured, advisor-level presence."
+        },
+        {
+          "icon": "AlertCircle",
+          "title": "Test live BA artifacts, not just tool names",
+          "content": "Verify he can write testable Acceptance Criteria, trace Stripe/n8n/Sheets failure modes, and separate UCD SQL/Python coursework from work experience."
+        },
+        {
+          "icon": "FileText",
+          "title": "Audit CV dates, email, and Sutherland framing",
+          "content": "Confirm the Aspirerise Tech duration wording and email mismatch are resolved before live BA applications go out."
+        },
+        {
+          "icon": "Ban",
+          "title": "Reset expectations",
+          "content": "Passing Session 4 validates interview readiness, not a guaranteed offer. Keep practicing live requirements-case walkthroughs before every interview."
+        }
+      ],
+      "content": "**Non-negotiable rule:**\nIf you fail Session 4 (score <4.5/5), repeat Sessions 1-3 in Week 5. Do not interview for competitive Business Analyst roles until your Communication and Role-Specific Technical clear 4.0+.\n\n**Timeline:**\n- Week 1: BA Vocal Presence & Career Pitch Drill\n- Week 2: Sessions 1-2 (Delivery Reset + BA Artifacts/SQL Deep-Dive)\n- Week 3: Session 3 (CV Alignment + Stakeholder Roleplays)\n- Week 4: Session 4 (Final Pressure Test)\n- Week 5: Buffer for repetition if needed\n\nStart Week 1 Vocal Pitch Drill today. Send your updated CV and your 60-second BA pitch recording to your mentor before Session 1."
+    }
+  ]
+}

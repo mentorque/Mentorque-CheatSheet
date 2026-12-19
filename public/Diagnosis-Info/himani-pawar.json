@@ -1,0 +1,174 @@
+{
+  "name": "Himani Pawar",
+  "email": "himanipawar43@gmail.com",
+  "targetRole": "B2B Tech Sales / SDR & Growth Marketing Specialist",
+  "sections": [
+    {
+      "title": "Diagnosis Summary",
+      "sectionType": "spider",
+      "spiderGraph": {
+        "labels": ["Resume & Experience Clarity", "Answer Structure", "Technical Readiness", "Role-Specific Technical", "Behavioural Story"],
+        "values": [4, 2.8, 3.2, 2.75, 3.4],
+        "maxValue": 5
+      },
+      "content": "**Primary Risk: The \"Well-Rounded CV, Soft Sales Delivery\" Paradox — Communication & Confidence Risk (Compounded by Answer Structure Gap).**\n\nHimani, your diagnostic profile shows a strong early-career paper foundation paired with a live-room delivery bottleneck. Your **Resume & Experience Clarity score of 4.0** reflects a compelling hybrid pedigree: a **B.Tech in Electronics & Telecommunication Engineering** combined with an **MSc in Marketing (GPA 3.5)** from UCD Smurfit School, B2B AI-security prospecting at **RakFort Limited** in Dublin (40–50 accounts mapped in Apollo.io, 8-week marketing plan, sales teaser), technical sales proposals at **Intrepid Control Systems** (3 enterprise clients, 30% fewer follow-up queries), HubSpot/GA4 certifications, and leading a 400-member **Rotaract Club** across 90+ events. Your **Behavioural Story (3.4)** and **Technical (3.2)** scores give you solid raw material.\n\nHowever, your **Communication score of 2.75**, **Overall Readiness of 2.75**, and **Answer Structure of 2.8** expose why interviews can stall before final rounds. In B2B Tech Sales and SDR roles, **vocal conviction, crisp pacing, and structured persuasion are the job**. At 2.75 Communication and 2.8 Structure, hesitant tone and meandering transitions dilute your engineering-meets-marketing edge.\n\n**The Mapping Rule Analysis:**\n\nWhen an interviewer probes *\"How many meetings did your 40–50 Apollo.io accounts at RakFort actually book?\"* or *\"How did you measure a 30% drop in follow-up queries across just 3 enterprise clients at Intrepid?\"*, a **2.75 Communication** score shows up as tentative qualifiers and rambling context instead of calm, quota-minded precision."
+    },
+    {
+      "title": "How This Risk Shows Up in Interviews",
+      "sectionType": "content",
+      "content": "**Scenario A: The Resume Walkthrough (15m)**\n\n**The Red Flag:** \"Himani, you did a B.Tech in Electronics & Telecom with a ResNet50 ML paper, then an MSc in Marketing at UCD, and now internships in technical sales and AI security outreach. Why B2B Sales / SDR instead of engineering or pure brand marketing?\"\n\n**Justification:** With Communication at 2.75 and Answer Structure at 2.8, you risk wandering chronologically through your degree, Rotaract, and UCD projects instead of delivering a punchy 60-second pitch: *my engineering background lets me understand technical B2B products fast, and my UCD Marketing + Apollo/HubSpot experience lets me translate that tech into buyer value.*\n\n---\n\n**Scenario B: The Technical Case (45m)**\n\n**The Red Flag:** \"At RakFort, you researched 40–50 B2B accounts in Apollo.io for AI security advisory outreach. Walk me through your ICP filters, outbound sequence, and conversion metrics—what actually turned into client conversations?\"\n\n**Justification:** Your Technical Readiness (3.2) means you know Apollo.io, HubSpot Inbound Sales, and GA4 concepts, but at 2.75 Communication and 2.8 Structure you risk describing generic outreach steps (\"I found decision-makers and sent follow-ups\") instead of cleanly laying out your persona targeting, cold-hook messaging, and reply/meeting-booked funnel.\n\n---\n\n**Scenario C: The Behavioral Blend**\n\n**The Red Flag:** \"Tell me about a time you had to persuade an engineering team or a skeptical prospect—at Intrepid Control Systems or as President of your 400-member Rotaract Club.\"\n\n**Justification:** With Behavioural Story at 3.4 and Structure at 2.8, you have strong leadership material (youngest president in the zone, 90+ events, cross-team proposal alignment). The risk is **Communication (2.75)**: softening your tone or burying your personal decision under group context so the interviewer misses your commercial grit."
+    },
+    {
+      "title": "Priority Fix Order",
+      "sectionType": "stepper",
+      "steps": [
+        {
+          "week": "Week 1",
+          "title": "The \"Vocal Conviction & 60-Second Pitch\" Drill",
+          "content": "Target the 2.75 Communication bottleneck first. Record a daily 60-second pitch uniting your B.Tech technical fluency, Intrepid technical proposals (-30% follow-up queries), UCD MSc Marketing, and RakFort Apollo.io AI-security outreach. Speak at steady volume, pause after numbers, and cut all hedging qualifiers. **Score Target:** Communication 2.75 → 3.8"
+        },
+        {
+          "week": "Week 2",
+          "title": "60-Second STAR Structure & Metric Defense",
+          "content": "Lift Answer Structure (2.8 → 4.0) by converting 5 key stories into strict STAR pitches: (1) RakFort 40–50 account Apollo.io outreach & teaser, (2) Intrepid 3 enterprise proposals & -30% follow-ups, (3) Tinder x Smurfit 6-segment/4-competitor strategy, (4) Fume & Fable zero-to-one launch, and (5) Rotaract 400-member sponsorship/funding win. **Score Target:** Answer Structure 2.8 → 4.0"
+        },
+        {
+          "week": "Week 3",
+          "title": "Live B2B Outbound, HubSpot & Roleplay Drills",
+          "content": "Build Role-Specific Sales fluency (2.75 → 4.0): practice live 60-second cold-call openers for RakFort's AI security advisory, objection handling (\"We have an internal team\", \"Send me an email\"), Apollo.io boolean/persona filtering, and HubSpot inbound/outbound lifecycle stages. **Score Target:** Role-Specific Technical 2.75 → 4.0"
+        },
+        {
+          "week": "Week 4",
+          "title": "The Pressure Test",
+          "content": "Full-speed SDR/BDR & Technical Sales mock interviews featuring live cold-call roleplays, skeptical metric probing, and rapid behavioral follow-ups. **Score Target:** Overall Readiness 2.75 → 4.5"
+        }
+      ],
+      "content": "Complete each phase before moving to the next. Do not skip ahead."
+    },
+    {
+      "title": "Resume-Anchored Technical Prep",
+      "sectionType": "content",
+      "content": "**Project 1: RakFort Limited — AI Security Advisory Outreach (40–50 Accounts in Apollo.io, 8-Week Plan)**\n\n**Interviewer Probe:** \"Walk me through how you selected those 40–50 B2B accounts in Apollo.io, which decision-maker titles you targeted for AI security advisory, and how your sales teaser and follow-ups performed.\"\n\n**Likely Struggle:** Mapping to Communication (2.75) and Structure (2.8), you may give a flat summary (\"I researched 40–50 accounts and sent follow-ups\") without articulating your Ideal Customer Profile (ICP) criteria, CISO/CTO/VP Engineering pain points, or multi-touch cadence.\n\n**Prep Drill:** Practice this crisp outbound walkthrough aloud: \"At RakFort, we needed targeted enterprise conversations for our AI security advisory offering rather than broad, low-relevance outreach. I defined an ICP around mid-to-enterprise firms adopting AI workflows, used Apollo.io to filter 40–50 accounts by headcount, tech stack, and compliance exposure, and mapped CISO, Head of Security, and CTO decision-makers. I paired an 8-week content/SEO plan with a concise sales teaser focused on AI governance and risk gaps, running structured follow-up touches to open discovery conversations.\"\n\n---\n\n**Project 2: Intrepid Control Systems — Technical Sales Proposals (3 Enterprise Clients, -30% Follow-Up Queries)**\n\n**Interviewer Probe:** \"How did you bridge engineering specs into client value propositions for those 3 enterprise accounts, and how did you calculate the 30% reduction in client follow-up queries?\"\n\n**Likely Struggle:** Getting caught off guard when challenged on how `30%` was measured across only 3 enterprise clients, or sounding purely administrative rather than consultative.\n\n**Prep Drill:** Own the math and method clearly: \"For 3 enterprise automotive/industrial accounts at Intrepid, earlier technical proposals triggered repeated back-and-forth emails from buyers unclear on ROI and integration scope. Leveraging my Electronics & Telecom background, I worked with engineering teams to translate raw hardware/software specs into structured cost-benefit comparisons and tailored automation use cases—cutting clarification emails by roughly 30% compared to prior proposal cycles while surfacing cross-sell opportunities.\"\n\n---\n\n**Project 3: UCD MSc Projects (Tinder x Smurfit, Fume & Fable) & Rotaract Leadership**\n\n**Interviewer Probe:** \"How do your Tinder x Smurfit partnership analysis (6 segments, 4 competitors) and Rotaract presidency prove you can handle B2B sales quota pressure?\"\n\n**Likely Struggle:** Sounding like you're talking about student clubs and classwork rather than commercial pitching, budget ownership, and measurable persuasion.\n\n**Prep Drill:** Frame both commercially: \"As Rotaract President leading 400 members across 90+ events, I pitched university and Rotary sponsors directly to secure funding—the exact cold-pitching and stakeholder negotiation muscles used in B2B sales. At UCD, analyzing 6 segments and 4 competitors for Tinder taught me how to structure data-backed partnership pitches and budget allocations.\""
+    },
+    {
+      "title": "Interview Answer Construction Guidance",
+      "sectionType": "content",
+      "content": "**Project:** Technical sales proposal optimization at Intrepid Control Systems (-30% client follow-up queries).\n\n**Baseline Answer (Score 2.75 - Tentative & Under-Structured):**\n\"At Intrepid Control Systems, I was a Technical Sales Representative Intern. I worked with 3 enterprise clients to understand their needs and worked with engineering teams to make technical sales proposals and presentations. That reduced client follow-up queries by 30% and helped find upselling opportunities.\"\n\n**Fixed Answer (Score 4.5+ - Commercial, Structured & Confident):**\n\"At Intrepid Control Systems, enterprise buyers were stalling after receiving initial proposals because overly dense engineering specifications left commercial stakeholders unclear on ROI and implementation fit, triggering repeated clarification loops. (Situation) As Technical Sales Intern across 3 enterprise accounts, my goal was to translate technical capabilities into clear, decision-ready business cases that accelerated buyer understanding. (Task) Using my Electronics & Telecom background, I ran structured needs assessments with each client, partnered with engineering and product teams to reframe technical specs into tailored cost-benefit comparisons, and embedded clear upsell/cross-sell options directly into the proposal deck. (Action) This cut client follow-up clarification queries by a reported 30% compared to previous proposal cycles and positioned the sales team for cleaner expansion conversations. (Result)\"\n\n**Justification:** The Fixed answer locks down Answer Structure (2.8 → 4.5) with a clear Situation–Task–Action–Result arc, removes passive phrasing, and explicitly connects your engineering degree to commercial sales translation—projecting the confidence needed to clear 2.75 Communication."
+    },
+    {
+      "title": "High-Risk Questions (The Landmines)",
+      "sectionType": "content",
+      "content": "\"At RakFort, you researched 40–50 accounts in Apollo.io. How many cold emails/calls did you send, what was your reply rate, and how many meetings did you book?\" **(Risk: Communication 2.75 + Role-Specific Sales — never exaggerate pipeline; explain outreach volume and learnings crisply)**\n\n\"You reported a 30% reduction in follow-up queries across just 3 enterprise clients at Intrepid. Walk me through the exact baseline and math.\" **(Risk: Answer Structure 2.8 — defend the comparison period cleanly without hedging)**\n\n\"You have a B.Tech in Electronics & Telecom and a ResNet50 paper with 99.8% accuracy. Why aren't you applying for ML or Embedded Engineering roles?\" **(Risk: Communication 2.75 — deliver a confident 25-second commercial-pivot answer)**\n\n\"Run a 60-second cold-call opener right now pitching RakFort's AI security advisory to me as a busy CTO.\" **(Risk: Communication & Confidence 2.75 — live roleplay tests pacing, hook, and composure)**\n\n\"What is the difference between B2B inbound lead qualification (HubSpot) and outbound prospecting (Apollo.io), and how do you prioritize your daily SDR block?\" **(Risk: Technical 3.2 vs. Structure 2.8 — structure your workflow step-by-step)**\n\n\"Tell me about a time a prospect or Rotaract sponsor said 'No' or pushed back hard on your budget/proposal.\" **(Risk: Behavioural Story 3.4 + Communication 2.75 — deliver with calm resilience)**\n\n\"Your CV shows Intrepid ending in June 2025, UCD MSc starting September 2025, and RakFort starting June 2026. Are you targeting full-time Tech Sales/SDR or Marketing roles after graduation?\" **(Risk: Communication 2.75 — commit decisively to one clear target track per interview)**"
+    },
+    {
+      "title": "Mock Interview Plan (Mentor-Led)",
+      "sectionType": "mockGraphs",
+      "graphs": [
+        {
+          "title": "Mock Interview Timeline",
+          "type": "timeline",
+          "data": [
+            {
+              "timing": "Week 2, Day 1",
+              "label": "Session 1: Vocal Authority & Engineering-to-Sales Pitch",
+              "duration": "45 minutes",
+              "objective": "Eliminate soft pacing and hedging, lock in a 60-second career story uniting B.Tech, Intrepid, UCD MSc, and RakFort. Lift Communication from 2.75 toward 3.8."
+            },
+            {
+              "timing": "Week 2, Day 5",
+              "label": "Session 2: Outbound Mechanics, Apollo.io & Metric Defense",
+              "duration": "50 minutes",
+              "objective": "Stress-test ICP targeting, Apollo.io outreach workflows, HubSpot CRM funnel stages, and the 30% Intrepid / 40–50 RakFort account metrics."
+            },
+            {
+              "timing": "Week 3, Day 3",
+              "label": "Session 3: Live Cold-Call & Objection-Handling Roleplay",
+              "duration": "45 minutes",
+              "objective": "Run 3 live 5-minute cold-call and discovery roleplays plus Rotaract & Intrepid STAR persuasion stories to build unshakeable sales poise."
+            },
+            {
+              "timing": "Week 4, Day 2",
+              "label": "Session 4: The Final Pressure Test",
+              "duration": "60 minutes",
+              "objective": "Full-speed Dublin B2B Tech Sales / SDR simulation with live objection pushback and rapid follow-ups. Validate Overall Readiness reaches 4.5."
+            }
+          ]
+        },
+        {
+          "title": "Focus Areas by Session",
+          "type": "bar",
+          "data": [
+            { "label": "Session 1: Communication & Pitch Conviction", "value": 10, "max": 10 },
+            { "label": "Session 2: B2B Funnel, Apollo & STAR Structure", "value": 9, "max": 10 },
+            { "label": "Session 3: Live Cold-Call & Objections", "value": 10, "max": 10 },
+            { "label": "Session 4: Full Pressure Simulation", "value": 10, "max": 10 }
+          ]
+        }
+      ],
+      "content": "**Session 1: Vocal Authority & Engineering-to-Sales Pitch**\n\n**Focus:** Speaking energy, pacing, and pitching the B.Tech + MSc Marketing combination as a technical-sales superpower.\n\n**Mentor Push:** Stop Himani whenever she sounds tentative or rambles past 75 seconds. Demand she state *why* she chose commercial tech sales over engineering in 25 confident seconds.\n\n---\n\n**Session 2: Outbound Mechanics, Apollo.io & Metric Defense**\n\n**Focus:** Apollo.io prospecting, HubSpot Inbound Sales, RakFort sales teaser, and Intrepid 30% proposal metric.\n\n**Mentor Push:** Probe the real numbers behind RakFort's 40–50 accounts and Intrepid's 3 enterprise clients. Train her to answer cleanly with exact scope and zero defensiveness.\n\n---\n\n**Session 3: Live Cold-Call & Objection-Handling Roleplay**\n\n**Focus:** Real-time sales composure under buyer resistance.\n\n**Mentor Push:** Roleplay a busy CISO at an Irish enterprise who says \"We already have an AI security vendor—send an email.\" Coach Himani to pause, ask a sharp discovery question, and hold the conversation.\n\n---\n\n**Session 4: The Final Pressure Test**\n\n**Focus:** Full 60-minute Tech Sales / SDR / Growth Marketing final-round simulation.\n\n**Mentor Push:** Mix tough career-focus questions, a live 3-minute cold-call opener, and structured STAR behavioral probes. Confirm Communication and Structure clear 4.0+ and Overall Readiness reaches 4.5."
+    },
+    {
+      "title": "Expected Outcome",
+      "sectionType": "expectedOutcome",
+      "currentScore": 2.75,
+      "targetScore": 4.5,
+      "maxScore": 5,
+      "metrics": [
+        { "label": "Resume walkthrough", "current": "4", "target": "4.5" },
+        { "label": "Answer Structure", "current": "2.8", "target": "4.5" },
+        { "label": "Technical Readiness", "current": "3.2", "target": "4.5" },
+        { "label": "Communication + Behavioural", "current": "2.75", "target": "4.5" }
+      ],
+      "content": "**Target Average Score: 4.5**\n\n**Measurable Change:**\n\n- Move from unstructured, modest summaries of internship tasks to crisp 60-second STAR pitches centered on ICP targeting, technical value translation, and commercial conversion.\n- Turn the Electronics & Telecom B.Tech + UCD MSc Marketing + Rotaract Presidency into an unmistakable B2B Tech Sales differentiator.\n- The \"After\" Persona: A \"Poised, Technically Fluent B2B Tech Sales & Growth Specialist\" whose vocal confidence and answer structure match her 4.0 resume."
+    },
+    {
+      "title": "How to Use This Plan",
+      "sectionType": "howToUse",
+      "candidateSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Complete Week 1 Vocal Pitch Drill before Session 1",
+          "content": "Record a daily 60-second pitch uniting your B.Tech, Intrepid, UCD MSc, and RakFort experience at steady, assertive energy. Targets Communication (2.75 → 3.8)."
+        },
+        {
+          "icon": "FileText",
+          "title": "Build a 5-story STAR sheet with exact metric baselines",
+          "content": "Write down the exact Situation, Task, Action, and Result for RakFort, Intrepid (30% math), UCD projects, and Rotaract so answers never exceed 75 seconds."
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Re-record weak roleplays and pitches within 24 hours",
+          "content": "Listen back to your cold-call roleplays and re-drill any moment where your voice softened or you rushed past an objection."
+        },
+        {
+          "icon": "Target",
+          "title": "Do NOT proceed until previous session scores 4.0/5+",
+          "content": "Each session is a gate. Do not advance to Session 4 until your Communication (2.75) and Structure (2.8) both clear 3.8+."
+        }
+      ],
+      "mentorSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Enforce 60–75 second STAR discipline and sales energy",
+          "content": "Cut off rambling background context and require bottom-line-up-front delivery with confident vocal projection."
+        },
+        {
+          "icon": "AlertCircle",
+          "title": "Run live cold-call & metric-defense stress tests",
+          "content": "Probe the 40–50 RakFort accounts and 30% Intrepid claim, plus run unscripted cold-call openers to test real-time poise."
+        },
+        {
+          "icon": "FileText",
+          "title": "Give specific feedback on tone, structure, and target-role clarity",
+          "content": "Ensure Himani commits cleanly to Tech Sales / SDR or Growth Marketing per interview rather than sounding split between both."
+        },
+        {
+          "icon": "Ban",
+          "title": "Reset expectations",
+          "content": "Passing Session 4 validates interview readiness, not a guaranteed offer. Keep doing 5-minute vocal and cold-call warm-ups before every live screen."
+        }
+      ],
+      "content": "**Non-negotiable rule:**\nIf you fail Session 4 (score <4.5/5), repeat Sessions 1 and 3 in Week 5. With a 4.0 Resume, sharpening Communication and Structure is the fastest unlock to Tech Sales offers.\n\n**Timeline:**\n- Week 1: Vocal Conviction & 60-Second Pitch Drill\n- Week 2: Sessions 1-2 (Delivery & Pitch + Outbound/Apollo/Metric Defense)\n- Week 3: Session 3 (Live Cold-Call & Objection Roleplays)\n- Week 4: Session 4 (Final Pressure Test)\n- Week 5: Buffer for repetition if needed\n\nStart Week 1 Vocal Pitch Drill today. Send your 60-second career pitch recording and 5 STAR outlines to your mentor before Session 1."
+    }
+  ]
+}

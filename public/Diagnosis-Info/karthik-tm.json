@@ -1,0 +1,174 @@
+{
+  "name": "Karthik T M",
+  "email": "karthiktm168@gmail.com",
+  "targetRole": "Cloud / Full-Stack Developer & IT Support Engineer",
+  "sections": [
+    {
+      "title": "Diagnosis Summary",
+      "sectionType": "spider",
+      "spiderGraph": {
+        "labels": ["Resume & Experience Clarity", "Answer Structure", "Technical Readiness", "Role-Specific Technical", "Behavioural Story"],
+        "values": [3.6, 2.4, 1.7, 2, 1.8],
+        "maxValue": 5
+      },
+      "content": "**Primary Risk: The \"CV-Rich, Interview-Stalled\" Paradox — Communication & Confidence Risk (Compounded by Severe Technical & Behavioural Defense Gaps).**\n\nKarthik, your diagnostic profile reveals one of the widest gaps between paper potential and live execution. Your **Resume & Experience Clarity score of 3.6** shows credible building blocks: an MSc in Software Design with Cloud Native Computing from TUS Athlone, **AWS Solutions Architect – Associate (SAA-C03)** and **Cloud Practitioner** certifications, 2+ years of Flask/Python CRM development at Vitra Facade Services (~30 internal staff), current IT Support at MrPRICE Branded Bargains (EPOS, MPOS ticketing, hardware/CCTV), and a Serverless Inference Benchmarking dissertation (AWS Lambda vs. Knative, Prometheus, Grafana, CloudWatch).\n\nHowever, every live-interview dimension collapses sharply: **Communication is 1.5**, **Overall Readiness is 1.5**, **Technical is 1.7** (Technical Readiness Score: **2.0**), **Behavioural Story is 1.8**, and **Answer Structure is 2.4**. When you enter an interview room, hesitant delivery, low vocal projection, and an inability to explain *how* your systems actually work make hiring managers doubt the depth behind your AWS and Full-Stack claims.\n\n**The Mapping Rule Analysis:**\n\nLook closely at the technical mismatch interviewers will probe: your skills section lists `React, Node.js, Spring Boot, PHP, Terraform, Kubernetes, DynamoDB, PostgreSQL`, yet your work bullets only show **Flask + HTML/CSS + AWS hosting** at Vitra and **100-request Minikube/Lambda benchmarks** in your dissertation. When asked to walk through a REST API, a Flask-to-DB query, or a Lambda cold-start trade-off, **1.5 Communication** and **1.7 Technical** leave you giving one-sentence answers and stalling under follow-ups."
+    },
+    {
+      "title": "How This Risk Shows Up in Interviews",
+      "sectionType": "content",
+      "content": "**Scenario A: The Resume Walkthrough (15m)**\n\n**The Red Flag:** \"Karthik, your resume shows Full-Stack work at Vitra Facade Services (`Apr 2022 – Aug 2024`) overlapping with your Engineering degree (`Jan 2021 – Sep 2023`), and now IT Support at MrPRICE. Are you targeting Software/Cloud Engineering or IT Support?\"\n\n**Justification:** With Communication at 1.5 and Answer Structure at 2.4, you risk sounding uncertain about your target role and rambling or trailing off when explaining how your Indian BE/Vitra timeline fits with your TUS MSc and MrPRICE IT Support work.\n\n---\n\n**Scenario B: The Technical Case (45m)**\n\n**The Red Flag:** \"Walk me through the Flask CRM and REST APIs you built for ~30 staff at Vitra Facade Services—and explain why your MSc dissertation only benchmarked 100 requests across AWS Lambda vs. Knative.\"\n\n**Justification:** Your Technical score (1.7) and Technical Readiness Score (2.0) show that while you know surface-level tool names, you freeze when probed on concrete implementation details: HTTP status codes, SQL/ORM schema design, AWS IAM/EC2/API Gateway setup, or why Prometheus/Grafana showed cold-start latency spikes on Lambda vs. Knative.\n\n---\n\n**Scenario C: The Behavioral Blend**\n\n**The Red Flag:** \"Tell me about a critical EPOS/network outage at MrPRICE or a production bug in your Vitra CRM that impacted users.\"\n\n**Justification:** With Behavioural Story at 1.8 and Communication at 1.5, your answers lack a clear conflict, personal action, and measurable outcome. Instead of walking through how you isolated an EPOS fault or fixed a broken API integration, you give brief generic statements (\"I checked the system and resolved the ticket\")."
+    },
+    {
+      "title": "Priority Fix Order",
+      "sectionType": "stepper",
+      "steps": [
+        {
+          "week": "Week 1",
+          "title": "The \"Vocal Presence & Crisp Intro\" Reset",
+          "content": "Fix the 1.5 Communication bottleneck before anything else. Record a daily 60-second pitch connecting your Vitra Flask/AWS work, TUS Cloud Native MSc, SAA-C03 certification, and MrPRICE IT Support. Speak at full volume, complete every sentence cleanly, and eliminate trailing pauses. **Score Target:** Communication 1.5 → 3.0"
+        },
+        {
+          "week": "Week 2",
+          "title": "Technical \"First Principles\" (Flask, REST APIs, AWS & EPOS Triage)",
+          "content": "Close the 1.7 Technical / 2.0 Role-Specific gap by mastering live explanations of what you *actually* built: Flask routing & DB queries, REST API auth/error handling, AWS EC2/S3/Lambda/IAM/CloudWatch (SAA-C03), Lambda vs. Knative cold-starts, and Layer-1-to-7 EPOS troubleshooting. Be honest about skills you only used in labs vs. production. **Score Target:** Technical 1.7 → 3.4"
+        },
+        {
+          "week": "Week 3",
+          "title": "STAR Storybank & CV Alignment",
+          "content": "Build 5 structured 60-second STAR stories (Structure 2.4 → 3.8; Behavioural 1.8 → 3.6): (1) Vitra REST API/CRM bug fix, (2) MrPRICE EPOS outage under peak retail pressure, (3) MSc Lambda vs. Knative latency finding, (4) stakeholder/user feedback on the call-booking feature, and (5) a technical mistake you fixed. Align your email (`karthiktm168@gmail.com` vs `karthiktm2468@gmail.com`). **Score Target:** Behavioural 1.8 → 3.6"
+        },
+        {
+          "week": "Week 4",
+          "title": "The Pressure Test",
+          "content": "Full-speed mock interviews tailored to your chosen target track (Cloud/Application Support or Junior Backend/DevOps) with live architectural probing and rapid behavioral follow-ups. **Score Target:** Overall Readiness 1.5 → 4.5"
+        }
+      ],
+      "content": "Complete each phase before moving to the next. Do not skip ahead."
+    },
+    {
+      "title": "Resume-Anchored Technical Prep",
+      "sectionType": "content",
+      "content": "**Project 1: Vitra Facade Services — Flask CRM, REST APIs & AWS Hosting (~30 Internal Staff)**\n\n**Interviewer Probe:** \"Walk me through the architecture of your Flask CRM website—how were customer reviews, estimates, and call bookings stored, how were the REST APIs integrated, and how did you host and debug it on AWS?\"\n\n**Likely Struggle:** Mapping to Technical (1.7) and Communication (1.5), you may say \"I used Python, Flask, and AWS\" without being able to explain the database tables, API endpoints (`GET`/`POST`), authentication, or AWS deployment stack (EC2 + Nginx/Gunicorn + RDS/S3 + CloudWatch logs).\n\n**Prep Drill:** Practice this crisp walkthrough aloud: \"At Vitra, ~30 internal staff needed one hub to track facade estimates, customer reviews, and call bookings. I built a Flask backend exposing RESTful endpoints (`POST /bookings`, `GET /estimates`) backed by a relational SQL database, handling form validation and status updates cleanly. On AWS, I deployed the app on EC2 behind a reverse proxy with IAM-scoped S3 static/media storage and CloudWatch logging—so whenever an integration or booking bug appeared, I could trace API HTTP status codes and server logs directly.\"\n\n---\n\n**Project 2: MSc Dissertation — Serverless Inference Benchmarking (AWS Lambda vs. Knative, 100 Requests)**\n\n**Interviewer Probe:** \"Why did you benchmark 100 requests on AWS Lambda vs. Minikube Knative, what cold- vs. warm-start latency difference did you observe, and how did Prometheus/Grafana/CloudWatch measure it?\"\n\n**Likely Struggle:** Sounding unsure about *why* 100 requests were chosen, what inference workload was running, or how container initialization in Knative differs from Lambda Firecracker microVMs.\n\n**Prep Drill:** Keep it concise and sharp: \"I compared managed serverless (AWS Lambda) against Kubernetes-native serverless (Knative on Minikube) across 100 controlled inference requests to measure cold-start vs. warm-start latency, concurrency scaling, and cost trade-offs. Using CloudWatch on AWS and Prometheus/Grafana on Minikube, I isolated container spin-up overhead from model execution time—demonstrating where Knative's scale-to-zero pod cold starts lag Lambda's Firecracker microVMs under bursty traffic.\"\n\n---\n\n**Project 3: MrPRICE Branded Bargains — EPOS, Stock Software, CCTV & MPOS Ticketing**\n\n**Interviewer Probe:** \"When an EPOS till or stock-management app fails during store hours, walk me through your exact troubleshooting sequence and how you log it in MPOS.\"\n\n**Likely Struggle:** Giving a 1-sentence answer instead of showing structured Layer-1-to-7 diagnostics and clear ticket escalation.\n\n**Prep Drill:** State the sequence cleanly: \"When an EPOS till or stock app drops, I verify physical cabling/power first, check local LAN/DHCP connectivity and gateway reachability, test whether the fault is single-till or store-wide, and check local service logs/CCTV feeds—logging exact symptoms, timestamps, and steps already tested in MPOS before escalating to head office or vendors.\""
+    },
+    {
+      "title": "Interview Answer Construction Guidance",
+      "sectionType": "content",
+      "content": "**Project:** Building and integrating the Flask CRM and REST APIs for ~30 internal staff at Vitra Facade Services.\n\n**Baseline Answer (Score 1.5 - Short, Tentative & Unstructured):**\n\"At Vitra Facade Services, I was a Full-Stack Developer. I built a Flask website with Python, HTML, and CSS. I added customer review and call-booking features and integrated REST APIs and databases for about 30 staff, and deployed it on AWS.\"\n\n**Fixed Answer (Score 4.5+ - Confident, Technical & Structured):**\n\"At Vitra Facade Services, our ~30-person operations and sales team was managing customer estimates, reviews, and call-booking requests across disconnected spreadsheets, causing slow follow-ups. (Situation) My goal was to build a centralized, reliable CRM web application on AWS that unified client requests and internal data workflows. (Task) I developed a Flask-based web app in Python with structured SQL database models for estimates, reviews, and bookings, integrated internal REST APIs with proper request validation and error handling, and deployed the stack on AWS while monitoring application issues via logs. (Action) This gave ~30 internal staff a single, reliable CRM workflow to manage client bookings and service requests smoothly, reducing manual handoff errors across teams. (Result)\"\n\n**Justification:** Notice how the Fixed answer keeps your exact resume facts without inventing metrics, while replacing a flat duty list with a clear business bottleneck, specific engineering actions (SQL models, REST validation, AWS logs), and confident STAR pacing—fixing Communication (1.5), Technical (1.7), and Structure (2.4) together."
+    },
+    {
+      "title": "High-Risk Questions (The Landmines)",
+      "sectionType": "content",
+      "content": "\"Your skills list `React`, `Node.js`, `Spring Boot`, `PHP`, `Terraform`, and `DynamoDB`, yet your work bullets only mention Python/Flask and HTML/CSS. Which of those have you used in production vs. coursework?\" **(Risk: Technical 1.7 — be 100% honest and never bluff)**\n\n\"Your CV has `karthiktm2468@gmail.com` while our assessment record has `karthiktm168@gmail.com`, and Vitra (`Apr 2022 – Aug 2024`) overlaps with your BE degree (`Jan 2021 – Sep 2023`). Can you explain both?\" **(Risk: Resume Clarity 3.6 + Communication 1.5 — fix email and prepare a 20-second timeline answer)**\n\n\"Walk me through what happens technically during an AWS Lambda cold start—and how you designed the IAM permissions and API Gateway for it.\" **(Risk: Technical Readiness Score 2.0 + SAA-C03 — must back up your AWS cert live)**\n\n\"Write or talk me through a SQL query or Python Flask route that handles a failed REST API call cleanly.\" **(Risk: Technical 1.7 — cannot hide behind tool names under live coding/design probes)**\n\n\"In your MSc dissertation, what were ADAMANT and CADMANT, and how did they connect to your 100-request serverless benchmark?\" **(Risk: Communication 1.5 — don't freeze when asked about dissertation literature)**\n\n\"Tell me about a time an EPOS outage or broken AWS deployment caused real stress with a manager or store team. What did you do?\" **(Risk: Behavioural Story 1.8 — needs a specific incident and personal ownership)**\n\n\"Are you applying for Software Developer, Cloud/DevOps, or IT Support roles? You cannot pitch all three in one interview.\" **(Risk: Answer Structure 2.4 + Communication 1.5 — pick one primary track per application)**"
+    },
+    {
+      "title": "Mock Interview Plan (Mentor-Led)",
+      "sectionType": "mockGraphs",
+      "graphs": [
+        {
+          "title": "Mock Interview Timeline",
+          "type": "timeline",
+          "data": [
+            {
+              "timing": "Week 2, Day 1",
+              "label": "Session 1: Vocal Delivery & Target-Role Positioning",
+              "duration": "45 minutes",
+              "objective": "Eliminate quiet/hesitant delivery, align his target role (Cloud/App Support vs. Backend Dev), and deliver a clean 60-second career story. Lift Communication from 1.5 toward 3.0."
+            },
+            {
+              "timing": "Week 2, Day 5",
+              "label": "Session 2: Technical Fundamentals (Flask, SQL, REST & AWS)",
+              "duration": "50 minutes",
+              "objective": "Rebuild core technical defense around Vitra Flask/REST APIs, AWS SAA-C03 services, Lambda vs. Knative dissertation, and EPOS/network triage to move Technical from 1.7 toward 3.4."
+            },
+            {
+              "timing": "Week 3, Day 3",
+              "label": "Session 3: Structured STAR Stories & Incident Ownership",
+              "duration": "45 minutes",
+              "objective": "Drill 5 crisp STAR incidents (MrPRICE EPOS outage, Vitra API bug, MSc troubleshooting, stakeholder request, mistake) to lift Behavioural from 1.8 toward 3.6."
+            },
+            {
+              "timing": "Week 4, Day 2",
+              "label": "Session 4: The Final Pressure Test",
+              "duration": "60 minutes",
+              "objective": "Full-length mock tailored to his chosen role with live troubleshooting, AWS architecture probes, and rapid follow-ups. Validate Overall Readiness reaches 4.5."
+            }
+          ]
+        },
+        {
+          "title": "Focus Areas by Session",
+          "type": "bar",
+          "data": [
+            { "label": "Session 1: Communication & Confidence", "value": 10, "max": 10 },
+            { "label": "Session 2: Technical & AWS/API Depth", "value": 10, "max": 10 },
+            { "label": "Session 3: STAR Structure & Behavioural", "value": 9, "max": 10 },
+            { "label": "Session 4: Full Pressure Simulation", "value": 10, "max": 10 }
+          ]
+        }
+      ],
+      "content": "**Session 1: Vocal Delivery & Target-Role Positioning**\n\n**Focus:** Speaking volume, sentence completion, and resolving the Developer vs. IT Support identity.\n\n**Mentor Push:** Stop Karthik every time he trails off or gives a sub-30-second answer. Force him to state his exact target role upfront and explain the Vitra/BE overlap in 20 confident seconds.\n\n---\n\n**Session 2: Technical Fundamentals (Flask, SQL, REST & AWS)**\n\n**Focus:** Practical architecture behind Vitra, AWS SAA-C03, Lambda vs. Knative, and EPOS networking.\n\n**Mentor Push:** Audit his CV skills list honestly. Ask: \"Show me how a Flask POST endpoint validates input and writes to SQL,\" and \"What happens inside an AWS Lambda cold start?\" Do not accept buzzwords.\n\n---\n\n**Session 3: Structured STAR Stories & Incident Ownership**\n\n**Focus:** Moving Structure (2.4) and Behavioural (1.8) into crisp, ownership-led stories.\n\n**Mentor Push:** Interrupt if he says \"we fixed it\" or skips the conflict. Demand: \"What broke, what did *you* test first, and how did the store or team recover?\"\n\n---\n\n**Session 4: The Final Pressure Test**\n\n**Focus:** Full 60-minute role-specific simulation.\n\n**Mentor Push:** Run live scenarios (\"An EC2-hosted Flask API returns 502 Bad Gateway—walk me through your first 10 minutes\" or \"A store's EPOS tills lose head-office sync\"). Verify Communication and Technical clear 3.8+ and Overall Readiness reaches 4.5."
+    },
+    {
+      "title": "Expected Outcome",
+      "sectionType": "expectedOutcome",
+      "currentScore": 1.5,
+      "targetScore": 4.5,
+      "maxScore": 5,
+      "metrics": [
+        { "label": "Resume walkthrough", "current": "3.6", "target": "4.5" },
+        { "label": "Answer Structure", "current": "2.4", "target": "4.5" },
+        { "label": "Technical Readiness", "current": "1.7", "target": "4.5" },
+        { "label": "Communication + Behavioural", "current": "1.5", "target": "4.5" }
+      ],
+      "content": "**Target Average Score: 4.5**\n\n**Measurable Change:**\n\n- Move from hesitant 1-sentence recaps (\"I built a Flask CRM and deployed it on AWS\") to confident, structured walkthroughs explaining REST endpoints, SQL data flows, AWS CloudWatch debugging, and Layer-1-to-7 EPOS triage.\n- Separate production skills (Python/Flask, AWS hosting, EPOS/MPOS support) cleanly from lab/coursework skills (Knative, Terraform, React/Spring Boot) so technical credibility holds under probing.\n- The \"After\" Persona: A \"Composed, Technically Grounded Cloud Support & Application Engineer\" whose live communication and technical defense finally match his 3.6 resume and AWS SAA-C03 credentials."
+    },
+    {
+      "title": "How to Use This Plan",
+      "sectionType": "howToUse",
+      "candidateSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Complete Week 1 Voice Drill & align CV email before Session 1",
+          "content": "Standardize your email (`karthiktm168@gmail.com` vs `karthiktm2468@gmail.com`) and record a daily 60-second pitch at full vocal volume without trailing off. Targets Communication (1.5 → 3.0)."
+        },
+        {
+          "icon": "FileText",
+          "title": "Document every technical gap exposed in mocks",
+          "content": "After each session, write down every Flask, SQL, AWS, or networking question where you went blank or couldn't explain the mechanism."
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Re-practice failed answers aloud within 24 hours",
+          "content": "Don't just read docs—speak the corrected technical and STAR explanations aloud three times until pacing stays steady."
+        },
+        {
+          "icon": "Target",
+          "title": "Do NOT proceed until previous session scores 4.0/5+",
+          "content": "Each session is a strict gate. With Communication (1.5), Technical (1.7), and Behavioural (1.8) all below 2.0, do not skip ahead to Pressure Testing early."
+        }
+      ],
+      "mentorSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Hold strict standards on both delivery and technical honesty",
+          "content": "At 1.5 Communication and 1.7 Technical, polite passes hurt him in real interviews. Require full sentences and honest production vs. lab distinctions."
+        },
+        {
+          "icon": "AlertCircle",
+          "title": "Probe past tool lists on the CV",
+          "content": "Test what he actually wrote in Flask/SQL at Vitra, what he knows from SAA-C03, and how he triages EPOS incidents at MrPRICE."
+        },
+        {
+          "icon": "FileText",
+          "title": "Separate delivery coaching from technical remediation",
+          "content": "After each mock, mark whether a weak answer was caused by vocal hesitation (Communication 1.5), missing STAR flow (Structure 2.4), or missing fundamentals (Technical 1.7)."
+        },
+        {
+          "icon": "Ban",
+          "title": "Reset expectations",
+          "content": "Passing Session 4 validates interview readiness, not a guaranteed offer. Lock in one target role (Application/Cloud Support or Junior Developer) before applying broadly."
+        }
+      ],
+      "content": "**Non-negotiable rule:**\nIf you fail Session 4 (score <4.5/5), repeat Sessions 1-3 in Week 5. Do not apply to competitive Cloud, Developer, or Tier-2 IT Support roles until you pass Session 4.\n\n**Timeline:**\n- Week 1: Vocal Presence & Crisp Intro Reset\n- Week 2: Sessions 1-2 (Delivery & Positioning + Flask/AWS/EPOS Technicals)\n- Week 3: Session 3 (STAR Storybank & CV Alignment)\n- Week 4: Session 4 (Final Pressure Test)\n- Week 5: Buffer for repetition if needed\n\nStart Week 1 Voice Drill today. Send your standardized CV and your first 60-second recorded introduction to your mentor before Session 1."
+    }
+  ]
+}

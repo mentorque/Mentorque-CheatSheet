@@ -1,0 +1,174 @@
+{
+  "name": "Sriram Rajendran",
+  "email": "sriram011stn@gmail.com",
+  "targetRole": "DevOps & Cloud Engineer (Frontend-to-DevOps Transition)",
+  "sections": [
+    {
+      "title": "Diagnosis Summary",
+      "sectionType": "spider",
+      "spiderGraph": {
+        "labels": ["Resume & Experience Clarity", "Answer Structure", "Technical Readiness", "Role-Specific Technical", "Behavioural Story"],
+        "values": [3.6, 1.8, 2.1, 2.57, 3.2],
+        "maxValue": 5
+      },
+      "content": "**Primary Risk: The \"Tentative Transitioner Without Structural Spine\" Paradox — Communication & Confidence Risk (Compounded by Severe Structuring & DevOps Depth Gaps).**\n\nSriram, your diagnostic profile reveals why you are getting filtered out early despite having 3 years of software experience and an MSc in Computing & DevOps from Atlantic Technological University. On paper, your **Resume & Experience Clarity (3.6)** and **Behavioural Story (3.2)** show legitimate engineering work: React.js Wi-Fi health dashboards and Elasticsearch inventory at **C3 Spectra**, Firebase Auth + Stripe integrations for 1,500 users at **Average People**, Kafka/Flutter/React work at **GOVE**, and an MSc prototype using **Terraform, Tetragon, and eBPF** (<1% CPU, 2% memory overhead).\n\nHowever, your **Communication score of 1.5**, **Overall Readiness of 1.5**, **Answer Structure of 1.8**, and **Technical of 2.1** (Technical Readiness Score: **2.57**) expose a critical live-room collapse.\n\n**The Mapping Rule Analysis:**\n\nTwo compounding issues drive this: first, **1.5 Communication** paired with **1.8 Structure** means your answers come out hesitant, quiet, and disorganized—jumping between React dashboards, Flutter, and Minikube without a clear Situation–Task–Action–Result frame. Second, all 3 years of your paid experience are **Frontend/Mobile**, while your only Kubernetes/Terraform/eBPF work is a **single-workload Minikube/VirtualBox prototype**, leaving a gap since graduating in **August 2025**. When DevOps interviewers probe production Terraform state, Kubernetes networking, or CI/CD pipelines, **2.1 Technical** and **1.5 Communication** leave you sounding unsure and unprepared."
+    },
+    {
+      "title": "How This Risk Shows Up in Interviews",
+      "sectionType": "content",
+      "content": "**Scenario A: The Resume Walkthrough (15m)**\n\n**The Red Flag:** \"Sriram, you have 3 years of React.js and Flutter development, an MSc in DevOps that finished in August 2025, and only a single-workload Minikube prototype in Kubernetes. Why should we hire you as a DevOps Engineer—and what have you been doing since August 2025?\"\n\n**Justification:** With Communication at 1.5 and Answer Structure at 1.8, you risk sounding apologetic, rambling through React/Flutter project details, and stumbling over the 16-month post-MSc gap—rather than pitching a crisp, confident narrative connecting frontend production debugging, Kafka/Stripe integrations, and DevOps infrastructure automation.\n\n---\n\n**Scenario B: The Technical Case (45m)**\n\n**The Red Flag:** \"Walk me through your Immutable Kubernetes Deployment prototype—how did Terraform provision the cluster, how did Tetragon/eBPF detect configuration drift, and how would you scale this from Minikube to production AWS EKS/AKS?\"\n\n**Justification:** Your Technical score (2.1) and Technical Readiness Score (2.57) show that while you ran a local Minikube + VirtualBox lab, you struggle under live DevOps probing: Terraform remote state/locking, Kubernetes Ingress/CNI/RBAC, Docker multi-stage builds, Linux systemd/process debugging, and cloud IAM/VPC architecture.\n\n---\n\n**Scenario C: The Behavioral Blend**\n\n**The Red Flag:** \"Tell me about a production bug in React.js at C3 Spectra or a Stripe/Firebase outage at Average People that affected your 1,500 users.\"\n\n**Justification:** At **3.2 Behavioural Story**, you have real production incidents to tell. However, **1.8 Structure** and **1.5 Communication** bury the tension and your personal troubleshooting sequence—leaving interviewers unclear on what broke, what you traced, and how you prevented recurrence."
+    },
+    {
+      "title": "Priority Fix Order",
+      "sectionType": "stepper",
+      "steps": [
+        {
+          "week": "Week 1",
+          "title": "The \"Vocal Presence & 60-Second Transition Pitch\" Drill",
+          "content": "Fix the 1.5 Communication bottleneck first. Record a daily 60-second pitch uniting your 3 years of production web/API/Kafka debugging, ATU MSc in DevOps, and Terraform/eBPF security work—plus a confident 20-second answer for your post-Aug 2025 activity. Speak at full volume and finish every sentence cleanly. **Score Target:** Communication 1.5 → 3.2"
+        },
+        {
+          "week": "Week 2",
+          "title": "60-Second STAR Structure & 1-Page CV Tighten",
+          "content": "Lift Answer Structure (1.8 → 3.6) by converting your top 5 bullets (C3 Spectra production fix, Average People Stripe/Firebase 1,500-user integration, GOVE Kafka vs. SQS/SNS, and Terraform/eBPF <1% CPU test) into strict 10s-10s-25s-15s STAR pitches. Standardize your email (`sriram011stn@gmail.com` vs `sriramrjn99@gmail.com`) and tighten your 2-page CV to 1 crisp page. **Score Target:** Structure 1.8 → 3.6"
+        },
+        {
+          "week": "Week 3",
+          "title": "Production DevOps & Cloud \"First Principles\" Upgrade",
+          "content": "Close the 2.1 Technical / 2.57 Role-Specific gap by mastering production DevOps concepts beyond Minikube: Terraform state/modules, Kubernetes Pods/Services/Ingress/RBAC, CI/CD pipelines (GitHub Actions), Linux troubleshooting (`ss`, `journalctl`, `top`, `strace`), Docker optimization, and translating Tetragon/eBPF syscalls clearly. **Score Target:** Technical 2.1 → 3.6"
+        },
+        {
+          "week": "Week 4",
+          "title": "The Pressure Test",
+          "content": "Full-speed Junior DevOps / Platform / Full-Stack Cloud mock interviews combining live Linux/Kubernetes troubleshooting, Terraform design, and confident STAR delivery. **Score Target:** Overall Readiness 1.5 → 4.5"
+        }
+      ],
+      "content": "Complete each phase before moving to the next. Do not skip ahead."
+    },
+    {
+      "title": "Resume-Anchored Technical Prep",
+      "sectionType": "content",
+      "content": "**Project 1: MSc Project — Immutable Kubernetes Deployment (Terraform, Tetragon, eBPF on Minikube/VirtualBox)**\n\n**Interviewer Probe:** \"Walk me through how Tetragon and eBPF detected unauthorised runtime changes with <1% CPU and 2% memory overhead—and what happens when you move from Minikube to a multi-node cloud cluster?\"\n\n**Likely Struggle:** Mapping to Technical (2.1) and Structure (1.8), you may recite the metrics (`<1% CPU, 2% memory`) without explaining *what* kernel events Tetragon hooked (e.g., `execve`, file writes, privilege escalation via TracingPolicy CRDs) or how Terraform provisioned the environment reproducibly.\n\n**Prep Drill:** Practice this crisp walkthrough aloud: \"To catch runtime configuration drift that static image scans miss, I provisioned a repeatable Kubernetes environment on VirtualBox/Minikube using Terraform and deployed Cilium Tetragon. Tetragon attaches eBPF probes directly in the Linux kernel to monitor process execution (`execve`) and unexpected file/socket access via TracingPolicies—flagging unauthorised shell spawns or container modifications immediately with <1% CPU and 2% memory overhead. In production EKS/AKS, the same Terraform modules and Tetragon DaemonSet pattern scale across worker nodes, shipping alerts to centralized SIEM/observability.\"\n\n---\n\n**Project 2: Average People Ltd — Firebase SSO & Stripe Subscriptions (1,500 Paying Users, +20% Access Speed)**\n\n**Interviewer Probe:** \"How did Stripe subscription payments improve post-payment access time by 20% for 1,500 users, and how did you debug webhook/authentication edge cases?\"\n\n**Likely Struggle:** Mixing up Firebase Auth token claims with Stripe webhook handling under pressure, or failing to state the baseline before the 20% improvement.\n\n**Prep Drill:** Keep it structured and technical: \"For 1,500 web/mobile users, subscription activation previously lagged due to manual/polling status checks after Stripe checkout. I implemented Stripe webhook listeners verifying event signatures (`checkout.session.completed`, `invoice.paid`) to update Firestore entitlements and Firebase Auth state immediately—cutting post-payment access latency by ~20% while resolving token-refresh and payment-sync edge cases.\"\n\n---\n\n**Project 3: C3 Spectra & GOVE — Elasticsearch (150 Devices), Production React Fixes & Apache Kafka**\n\n**Interviewer Probe:** \"At GOVE, why did you implement Apache Kafka as an alternative to AWS SQS/SNS, and at C3 Spectra how did you trace production React defects without breaking related modules?\"\n\n**Likely Struggle:** Listing `Kafka vs. SQS/SNS` without explaining pub-sub log retention, consumer groups, or replayability.\n\n**Prep Drill:** State both crisply: \"At GOVE, we needed durable event replay and multi-consumer log streaming across services, where Kafka's partitioned log model fit better than ephemeral SQS queues. At C3 Spectra, I isolated production React defects using browser DevTools network/state inspection and regression tests across our 150-device Elasticsearch inventory before shipping targeted fixes.\""
+    },
+    {
+      "title": "Interview Answer Construction Guidance",
+      "sectionType": "content",
+      "content": "**Project:** Building the Immutable Kubernetes Deployment prototype with Terraform, Tetragon, and eBPF.\n\n**Baseline Answer (Score 1.5 - Hesitant & Unstructured):**\n\"In my MSc project, I worked on Immutable Kubernetes Deployment. I used Terraform to provision Kubernetes on Minikube and Oracle VirtualBox. I used Tetragon and eBPF to monitor a single workload for configuration drift and unauthorised changes, and got less than 1% CPU and 2% memory overhead.\"\n\n**Fixed Answer (Score 4.5+ - Confident, Technical & Structured):**\n\"Traditional container security scans images before deployment, but they miss runtime configuration drift or unauthorised shell execution once a pod is live. (Situation) My goal was to build a repeatable, low-overhead Kubernetes deployment that detected runtime tampering automatically. (Task) I automated cluster and workload provisioning with Terraform on Minikube/VirtualBox to eliminate manual setup drift, and deployed Cilium Tetragon to attach kernel-level eBPF hooks via TracingPolicies monitoring process execution and sensitive file changes—testing unauthorised runtime modifications under load. (Action) The prototype detected unauthorised changes in real time while adding less than 1% CPU and 2% memory overhead, proving viable lightweight runtime observability. (Result)\"\n\n**Justification:** Notice how the Fixed answer fixes Structure (1.8 → 4.5) by opening with the security problem (*why* runtime monitoring matters), adds real technical depth (TracingPolicies, kernel-level eBPF hooks, process execution), and delivers the <1% CPU / 2% memory result with calm authority."
+    },
+    {
+      "title": "High-Risk Questions (The Landmines)",
+      "sectionType": "content",
+      "content": "\"Your last job ended in May 2024 and your MSc finished in August 2025—what have you been building or doing for the past 16 months, and why is your email `sriramrjn99@gmail.com` on the CV vs `sriram011stn@gmail.com` here?\" **(Risk: Communication 1.5 + Resume Clarity 3.6 — fix email and prepare a crisp 25-second answer)**\n\n\"All 3 years of your work experience are Frontend/Mobile (React.js, Flutter), and your only Kubernetes/Terraform work is a 1-workload Minikube lab. Why shouldn't we hire someone with production AWS/K8s experience?\" **(Risk: Communication 1.5 + Technical 2.1 — pivot confidently around 3 years of production debugging, API/Kafka/Stripe reliability, and hands-on DevOps labs)**\n\n\"In Terraform, what happens if two engineers run `terraform apply` at the same time without remote state locking, and how do you fix state drift?\" **(Risk: Technical Readiness Score 2.57 — foundational DevOps interview gate)**\n\n\"Walk me through how Kubernetes routes traffic from an external Ingress request down to a Pod—and how you debug a Pod stuck in `CrashLoopBackOff`.\" **(Risk: Technical 2.1 — must know `kubectl describe`, `logs --previous`, probes, and CNI/Service endpoints cold)**\n\n\"Your ATU coursework lists `DataDog` and `NewRelic`, yet neither appears in your projects. Have you actually configured APM/monitoring with them?\" **(Risk: Technical 2.1 — distinguish coursework exposure from hands-on Tetragon/ECharts monitoring honestly)**\n\n\"Tell me about a time a production deployment or Stripe/Firebase integration broke for your 1,500 users. What did you do first?\" **(Risk: Structure 1.8 + Behavioural 3.2 — deliver in strict 60-second STAR order)**\n\n\"Are you applying for DevOps/Cloud roles or Full-Stack/Frontend roles?\" **(Risk: Communication 1.5 — target DevOps/Platform or Cloud-adjacent Full-Stack cleanly per role, never sound undecided)**"
+    },
+    {
+      "title": "Mock Interview Plan (Mentor-Led)",
+      "sectionType": "mockGraphs",
+      "graphs": [
+        {
+          "title": "Mock Interview Timeline",
+          "type": "timeline",
+          "data": [
+            {
+              "timing": "Week 2, Day 1",
+              "label": "Session 1: Vocal Presence & Transition Narrative Reset",
+              "duration": "45 minutes",
+              "objective": "Fix soft/hesitant delivery and lock in a confident 60-second Frontend-to-DevOps pitch plus a clean post-Aug 2025 bridge. Lift Communication from 1.5 toward 3.2."
+            },
+            {
+              "timing": "Week 2, Day 5",
+              "label": "Session 2: 60-Second STAR Structure & Production Incident Drill",
+              "duration": "45 minutes",
+              "objective": "Enforce strict 60-second STAR sequencing on C3 Spectra, Average People (1,500 users), and GOVE (Kafka) to lift Answer Structure from 1.8 toward 3.6."
+            },
+            {
+              "timing": "Week 3, Day 3",
+              "label": "Session 3: DevOps Technical Deep-Dive (K8s, Terraform, Linux & CI/CD)",
+              "duration": "50 minutes",
+              "objective": "Stress-test Terraform state, Kubernetes debugging (`CrashLoopBackOff`, Ingress/Services), Tetragon/eBPF TracingPolicies, and Linux triage to lift Technical from 2.1 toward 3.6."
+            },
+            {
+              "timing": "Week 4, Day 2",
+              "label": "Session 4: The Final Pressure Test",
+              "duration": "60 minutes",
+              "objective": "Full-speed Junior DevOps / Cloud Engineer simulation with live outage triage and rapid follow-ups. Validate Overall Readiness reaches 4.5."
+            }
+          ]
+        },
+        {
+          "title": "Focus Areas by Session",
+          "type": "bar",
+          "data": [
+            { "label": "Session 1: Communication & Confidence", "value": 10, "max": 10 },
+            { "label": "Session 2: 60-Second STAR Structure", "value": 10, "max": 10 },
+            { "label": "Session 3: DevOps, K8s & Terraform Depth", "value": 9, "max": 10 },
+            { "label": "Session 4: Full Pressure Simulation", "value": 10, "max": 10 }
+          ]
+        }
+      ],
+      "content": "**Session 1: Vocal Presence & Transition Narrative Reset**\n\n**Focus:** Speaking volume, sentence completion, and pitching the Frontend → DevOps pivot + post-Aug 2025 timeline.\n\n**Mentor Push:** Stop Sriram whenever he trails off or sounds apologetic about lacking production Kubernetes years. Demand he frame his 3 years of React/Stripe/Kafka/Elasticsearch work as production reliability and integration experience.\n\n---\n\n**Session 2: 60-Second STAR Structure & Production Incident Drill**\n\n**Focus:** Fixing the 1.8 Structure bottleneck using a stopwatch.\n\n**Mentor Push:** Cut him off at 75 seconds on every story. Require a crisp 10-second problem statement before he mentions React, Firebase, or Kafka.\n\n---\n\n**Session 3: DevOps Technical Deep-Dive (K8s, Terraform, Linux & CI/CD)**\n\n**Focus:** Bridging Minikube/eBPF lab concepts to production cloud DevOps.\n\n**Mentor Push:** Drill foundational questions cold: Terraform state locking, `CrashLoopBackOff` debugging, Docker multi-stage builds, and exact eBPF/Tetragon mechanics. Do not let him hide behind `DataDog`/`NewRelic` coursework tags.\n\n---\n\n**Session 4: The Final Pressure Test**\n\n**Focus:** Full 60-minute Junior DevOps / Platform Engineer simulation.\n\n**Mentor Push:** Throw live scenarios (\"Your CI/CD pipeline deployed a broken container to Kubernetes and Stripe webhooks are failing—walk me through your first 10 minutes\"). Verify Communication and Structure clear 3.8+ and Overall Readiness reaches 4.5."
+    },
+    {
+      "title": "Expected Outcome",
+      "sectionType": "expectedOutcome",
+      "currentScore": 1.5,
+      "targetScore": 4.5,
+      "maxScore": 5,
+      "metrics": [
+        { "label": "Resume walkthrough", "current": "3.6", "target": "4.5" },
+        { "label": "Answer Structure", "current": "1.8", "target": "4.5" },
+        { "label": "Technical Readiness", "current": "2.1", "target": "4.5" },
+        { "label": "Communication + Behavioural", "current": "1.5", "target": "4.5" }
+      ],
+      "content": "**Target Average Score: 4.5**\n\n**Measurable Change:**\n\n- Move from quiet, disorganized recaps of React dashboards and Minikube labs to confident, headline-first 60-second STAR walkthroughs.\n- Defend Terraform state, Kubernetes pod/network debugging, eBPF/Tetragon syscall monitoring, and Stripe/Kafka reliability cleanly under technical probing.\n- The \"After\" Persona: A \"Composure-Ready Junior DevOps & Cloud Platform Engineer\" who pairs 3 years of production web/API debugging with structured infrastructure-as-code and runtime observability skills."
+    },
+    {
+      "title": "How to Use This Plan",
+      "sectionType": "howToUse",
+      "candidateSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Complete Week 1 Voice Drill & unify CV email before Session 1",
+          "content": "Align your email (`sriram011stn@gmail.com` vs `sriramrjn99@gmail.com`), condense your 2-page CV to 1 crisp page, and record a daily 60-second pitch at full vocal volume. Targets Communication (1.5 → 3.2)."
+        },
+        {
+          "icon": "FileText",
+          "title": "Write 5 timed STAR stories + a DevOps fundamentals sheet",
+          "content": "Script 60-second STAR outlines for C3 Spectra, Average People, GOVE, and Terraform/eBPF, plus 3-sentence explanations of Terraform state, K8s Ingress/CrashLoopBackOff, and Linux logs."
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Re-practice failed answers aloud within 24 hours",
+          "content": "Record yourself speaking corrected technical and STAR answers three times until pacing stays steady and under 75 seconds."
+        },
+        {
+          "icon": "Target",
+          "title": "Do NOT proceed until previous session scores 4.0/5+",
+          "content": "Each session is a strict gate. With Communication (1.5) and Structure (1.8) both below 2.0, do not jump to Session 4 until delivery and STAR flow are solid."
+        }
+      ],
+      "mentorSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Enforce both vocal confidence and strict 60-second timers",
+          "content": "At 1.5 Communication and 1.8 Structure, polite passes fail him in real interviews. Require full sentences, clear volume, and clean STAR order."
+        },
+        {
+          "icon": "AlertCircle",
+          "title": "Probe beyond Minikube into production DevOps fundamentals",
+          "content": "Test Terraform state/modules, Kubernetes troubleshooting, and Linux debugging so he builds real DevOps readiness rather than reciting his dissertation metrics."
+        },
+        {
+          "icon": "FileText",
+          "title": "Separate delivery/structure fixes from technical gaps",
+          "content": "After each mock, specify whether a weak answer was caused by hesitant tone (1.5), scrambled sequence (1.8), or missing DevOps knowledge (2.1)."
+        },
+        {
+          "icon": "Ban",
+          "title": "Reset expectations",
+          "content": "Passing Session 4 validates interview readiness, not a guaranteed offer. Also consider Cloud-adjacent Full-Stack/Platform Support roles alongside Junior DevOps."
+        }
+      ],
+      "content": "**Non-negotiable rule:**\nIf you fail Session 4 (score <4.5/5), repeat Sessions 1-3 in Week 5. Do not apply to competitive DevOps Engineer roles until your Communication, Structure, and Technical scores all clear 3.8+.\n\n**Timeline:**\n- Week 1: Vocal Presence & Transition Pitch Drill\n- Week 2: Sessions 1-2 (Delivery Reset + 60-Second STAR Structure)\n- Week 3: Session 3 (1-Page CV Cleanup + DevOps/K8s/Terraform Deep-Dive)\n- Week 4: Session 4 (Final Pressure Test)\n- Week 5: Buffer for repetition if needed\n\nStart Week 1 Voice Drill today. Send your unified CV and your first 60-second recorded transition pitch to your mentor before Session 1."
+    }
+  ]
+}

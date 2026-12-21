@@ -1,0 +1,174 @@
+{
+  "name": "Sabarna Jeyasaravanan",
+  "email": "jeyasaravanansabarna@gmail.com",
+  "targetRole": "Biopharmaceutical Manufacturing / Quality Control & GMP Operations Specialist",
+  "sections": [
+    {
+      "title": "Diagnosis Summary",
+      "sectionType": "spider",
+      "spiderGraph": {
+        "labels": ["Resume & Experience Clarity", "Answer Structure", "Technical Readiness", "Role-Specific Technical", "Behavioural Story"],
+        "values": [3.6, 3.2, 3.9, 4, 4.2],
+        "maxValue": 5
+      },
+      "content": "**Primary Risk: The \"High-Caliber Specialist Who Over-Details Sequence\" — Structuring Risk.**\n\nSabarna, your diagnostic profile is already performing at a strong **4.0 Overall Readiness** level. With **Behavioural Story at 4.2**, **Communication at 4.0**, **Technical Readiness at 3.9**, and **Resume & Experience Clarity at 3.6**, you bring genuine interview poise and deep biopharma/GMP credentials: an **MEngSc in Biopharmaceutical Engineering** from UCD, **NIBRT Bioreactor Operations**, **GCP & HACCP** certifications, cleanroom manufacturing at **Jabil** (50+ medical devices/shift at 100% inspection coverage under ISO 13485 & ISO 14644), CHO cell-line engineering at UCD (1.14% RMCE efficiency, 15% re-test reduction across 20 batches via ALCOA checks), and a peer-reviewed IJPER publication.\n\nYour single lowest dimension—and the sole reason you are not yet at **4.5+**—is **Answer Structure (3.2)**, flagged as **Structuring Risk**.\n\n**The Mapping Rule Analysis:**\n\nWhen you have rich wet-lab, cleanroom, and compliance depth, a **3.2 Structure** score shows up as **procedural front-loading**: instead of opening with the business/quality problem and cleanly separating Situation, Task, Action, and Result, you tend to dive straight into experimental steps (RMCE protocols, media prep, flow cytometry, ISO clauses) and circle back to the outcome late in the answer. In fast-paced Irish biopharma interviews (Pfizer, WuXi, MSD, Eli Lilly, Takeda), tightening your STAR sequencing—plus cleaning up your email mismatch and the `Sep 2025 – Nov 2026` transition narrative—will immediately elevate you from a strong 4.0 candidate to a top-band 4.5+ offer-winner."
+    },
+    {
+      "title": "How This Risk Shows Up in Interviews",
+      "sectionType": "content",
+      "content": "**Scenario A: The Resume Walkthrough (15m)**\n\n**The Red Flag:** \"Sabarna, you finished your UCD MEngSc in August/September 2025, then started as Manufacturing Operator II at Jabil in November 2026. Walk me through how Jabil medical-device assembly connects to biopharmaceutical GMP manufacturing—and what filled the gap in between.\"\n\n**Justification:** With Answer Structure at 3.2, you risk listing UCD assays, NIBRT training, and Jabil shift duties in chronological order without a crisp, 1-sentence headline unifying them: *aseptic/cleanroom discipline, ALCOA/GDP batch-record integrity, and real-time deviation escalation across ISO 13485/14644 and cGMP.*\n\n---\n\n**Scenario B: The Technical Case (45m)**\n\n**The Red Flag:** \"At UCD you reduced re-tests by 15% across 20 experimental batches using root cause analysis and ALCOA-aligned record checks. Walk me through one specific deviation you investigated and how you prevented recurrence.\"\n\n**Justification:** Your Technical Readiness (3.9) means you know ALCOA+, RMCE, and flow cytometry cleaning validation. However, at 3.2 Structure, you may start by explaining how CHO cell culture or plate readers work before ever stating what caused the re-tests, what your root-cause hypothesis was, and how the ALCOA check eliminated the 15% waste.\n\n---\n\n**Scenario C: The Behavioral Blend**\n\n**The Red Flag:** \"Tell me about a time you spotted a non-conformance or equipment fault on the 11–15 member cleanroom line at Jabil and had to escalate it under pressure.\"\n\n**Justification:** At **4.2 Behavioural Story** and **4.0 Communication**, your actual stories and delivery are strengths. The only risk is **Structure (3.2)**: spending 45 seconds describing cleanroom packaging and SOP numbers before getting to the exact moment you segregated the non-conforming units and escalated the deviation."
+    },
+    {
+      "title": "Priority Fix Order",
+      "sectionType": "stepper",
+      "steps": [
+        {
+          "week": "Week 1",
+          "title": "The \"Headline-First STAR\" Drill",
+          "content": "Lift Answer Structure from 3.2 to 4.2 by enforcing a strict 60-second formula on your top 5 bullets: 10s Problem/Goal (Situation/Task) → 35s Specific Technical/QA Action → 15s Quantified Result. Cut any procedural lab backstory that doesn't directly explain *why* the result happened. **Score Target:** Answer Structure 3.2 → 4.2"
+        },
+        {
+          "week": "Week 2",
+          "title": "Biopharma Transition & CV Housekeeping",
+          "content": "Standardize your email (`jeyasaravanansabarna@gmail.com` vs `sabarnajeyasaravanan@gmail.com` on CV) and script a tight 25-second bridge covering `Sep 2025 – Nov 2026` (including your Aug '26 LifeArc simulation) and linking Jabil ISO 13485/14644 cleanroom rigor directly to biopharma cGMP/NIBRT. **Score Target:** Resume Clarity 3.6 → 4.4"
+        },
+        {
+          "week": "Week 3",
+          "title": "Structured Technical & Quality Defense",
+          "content": "Refine 60-second structured walkthroughs of your highest-value biopharma topics: CHO RMCE (1.14% integration efficiency), ALCOA+ data integrity & 15% re-test RCA, NIBRT bioreactor operations, flow-cytometry cleaning validation, and Jabil deviation escalation. **Score Target:** Technical 3.9 → 4.5"
+        },
+        {
+          "week": "Week 4",
+          "title": "The Pressure Test",
+          "content": "Full-speed Biopharma Manufacturing / QC / QA mock interviews with strict 75-second timers to lock in structural discipline while preserving your 4.2 Behavioural warmth and 4.0 Communication polish. **Score Target:** Overall Readiness 4.0 → 4.5"
+        }
+      ],
+      "content": "Complete each phase before moving to the next. Do not skip ahead."
+    },
+    {
+      "title": "Resume-Anchored Technical Prep",
+      "sectionType": "content",
+      "content": "**Project 1: Jabil — Cleanroom Inspection, Batch Records & Deviation Escalation (50+ Devices/Shift, 500+ Units)**\n\n**Interviewer Probe:** \"Walk me through how you manage 100% visual inspection of 50+ medical devices per shift and quick-screen 500+ units without missing defects—and what happens step-by-step when you segregate a non-conforming unit.\"\n\n**Likely Struggle:** Mapping to Answer Structure (3.2), you may mix line-automation troubleshooting, packaging, and EHS controls into one long description instead of giving a clean 4-step quality sequence (Inspect → Segregate → GDP Document → Escalate).\n\n**Prep Drill:** Practice this crisp structured walkthrough aloud: \"On our 11–15 member ISO 13485/14644 cleanroom line at Jabil, I execute 100% visual inspection across 50+ medical devices per shift and quick-screen 500+ units against defect criteria. Whenever a unit fails or an automation fault occurs, I immediately segregate and tag the non-conforming product before release, complete real-time GDP batch-record entries, and escalate the deviation under SOP and EHS controls—ensuring zero unverified units move downstream.\"\n\n---\n\n**Project 2: University College Dublin — CHO Cell-Line Engineering & ALCOA Re-Test Reduction (1.14% RMCE, -15% Re-Tests)**\n\n**Interviewer Probe:** \"Explain what 1.14% RMCE integration efficiency means in CHO cell-line engineering, and how your ALCOA-aligned checks cut re-tests by 15% across 20 batches.\"\n\n**Likely Struggle:** Diving deep into molecular biology mechanisms before clarifying *what caused the re-tests* and *which ALCOA principles* (Attributable, Legible, Contemporaneous, Original, Accurate) fixed them.\n\n**Prep Drill:** Lead with the quality impact first: \"Across 20 experimental CHO batches at UCD, repeat assays were wasting media and instrument time due to inconsistent documentation and calibration drift. I ran root-cause checks aligned to ALCOA data-integrity standards, tightened ELN logging, and maintained 100% on-schedule calibration across 3 instruments—cutting re-tests by 15% while executing RMCE workflows that achieved 1.14% site-specific integration efficiency under controlled baselines.\"\n\n---\n\n**Project 3: VJ Biotech, ICAR & IJPER Publication — PCR Error Reduction (-20%) & GC-MS/FTIR**\n\n**Interviewer Probe:** \"How did you cut PCR error rates by 20% across 10 samples at VJ Biotech, and how does your GC-MS/FTIR pomegranate seed research translate to QC analytical labs?\"\n\n**Likely Struggle:** Spending too long on botanical details of pomegranate extract (`gallic acid`, `beta-sitosterol`) instead of focusing on analytical method rigor (instrument prep, contamination control, peak identification, GLP traceability).\n\n**Prep Drill:** Keep it concise and QC-focused: \"At VJ Biotech, standardizing master-mix prep, pipetting controls, and calibration logs eliminated cross-contamination and cut PCR error rates by 20% across 10 samples with zero reagent stockouts. Similarly, my IJPER publication trained me in analytical method execution—running FTIR and GC-MS compound identification under disciplined sample-prep and documentation controls.\""
+    },
+    {
+      "title": "Interview Answer Construction Guidance",
+      "sectionType": "content",
+      "content": "**Project:** Reducing experimental re-tests by 15% across 20 CHO cell-line batches at University College Dublin.\n\n**Baseline Answer (Score 3.2 - Well-Spoken but Front-Loaded & Unstructured):**\n\"At UCD I was a Research Student in Cell Line Engineering from Feb to Sep 2025. I prepared culture media, did filtration, protein purification, and flow-cytometry cleaning validation, and ran RMCE workflows in CHO cells getting 1.14% integration efficiency. I also maintained 3 instruments and ELN records and checked ALCOA records, which reduced re-tests by 15% across 20 batches.\"\n\n**Fixed Answer (Score 4.5+ - Headline-First, Crisp STAR Sequence):**\n\"During my MEngSc research on CHO cell-line engineering at UCD, repeat assay runs across experimental batches were slowing throughput and consuming media due to inconsistent raw data logging and minor calibration drift. (Situation) My goal was to stabilize experimental reproducibility across 20 batches while executing RMCE workflows and flow-cytometry cleaning validation. (Task) I performed root-cause analysis on recurring assay failures, implemented ALCOA-aligned ELN and GMP-style record checks at each step—from media prep through UV-Vis and plate-reader runs—and enforced 100% on-schedule calibration across three core instruments. (Action) As a result, I reduced re-tests by 15% across 20 batches and achieved a verified 1.14% site-specific RMCE integration efficiency under documented controls. (Result)\"\n\n**Justification:** Notice the transformation: the Baseline answer lists 7 lab tasks before ever mentioning a problem or result. The Fixed version opens immediately with the operational problem (repeat assays wasting throughput), groups the lab techniques cleanly inside the Action, and lands the 15% re-test reduction and 1.14% efficiency clearly at the end."
+    },
+    {
+      "title": "High-Risk Questions (The Landmines)",
+      "sectionType": "content",
+      "content": "\"Your CV shows `sabarnajeyasaravanan@gmail.com` while our assessment record has `jeyasaravanansabarna@gmail.com`, and there is a 14-month gap between UCD (`Sep 2025`) and Jabil (`Nov 2026`). Can you clarify both cleanly?\" **(Risk: Resume Clarity 3.6 + Structure 3.2 — standardize email and answer the gap in 20 structured seconds)**\n\n\"Give me the 60-second STAR version of your most impactful quality improvement—without listing more than three lab instruments.\" **(Risk: Answer Structure 3.2 — forces outcome-first storytelling over procedural listing)**\n\n\"At Jabil, you work with ISO 13485 and ISO 14644 in medical devices. What specifically changes when moving into EU cGMP biopharmaceutical manufacturing (Annex 1 / aseptic bioprocessing)?\" **(Risk: Technical 3.9 vs. Structure 3.2 — structure the comparison cleanly around contamination control, environmental monitoring, and batch release)**\n\n\"Explain what ALCOA+ stands for and give one real example from UCD or Jabil where a record failed one of those criteria.\" **(Risk: Role-Specific Technical 4.0 — keep the example sharp and sequential)**\n\n\"At VJ Biotech, 20% across 10 samples is 2 samples. Walk me through what failed in those 2 samples and how you proved your fix worked.\" **(Risk: Answer Structure 3.2 — avoid overclaiming small-n percentages; explain the exact prep/pipetting fix cleanly)**\n\n\"You have NIBRT Bioreactor Operations, QC assays (PCR, ELISA, HPLC fundamentals), and Jabil Manufacturing Operator experience. Are you targeting Bioprocess Manufacturing, QC Lab, or QA Compliance?\" **(Risk: Structure 3.2 — commit decisively to the target role of each application)**\n\n\"Tell me about a time a batch or experiment failed completely and you had to report the deviation to a supervisor.\" **(Risk: Structure 3.2 — protect your 4.2 Behavioural strength by keeping the timeline crisp)**"
+    },
+    {
+      "title": "Mock Interview Plan (Mentor-Led)",
+      "sectionType": "mockGraphs",
+      "graphs": [
+        {
+          "title": "Mock Interview Timeline",
+          "type": "timeline",
+          "data": [
+            {
+              "timing": "Week 2, Day 1",
+              "label": "Session 1: The 60-Second STAR Structure Cut",
+              "duration": "45 minutes",
+              "objective": "Eliminate procedural front-loading and enforce crisp Situation-Task-Action-Result boundaries on UCD, Jabil, and timeline-gap answers. Lift Structure from 3.2 toward 4.2."
+            },
+            {
+              "timing": "Week 2, Day 5",
+              "label": "Session 2: Biopharma GMP, NIBRT & Technical Deep-Dive",
+              "duration": "50 minutes",
+              "objective": "Test structured 60-second defenses of CHO RMCE, ALCOA+, ISO 13485 vs. cGMP Annex 1, NIBRT bioreactors, and flow-cytometry cleaning validation."
+            },
+            {
+              "timing": "Week 3, Day 3",
+              "label": "Session 3: Cleanroom Deviations & Stakeholder Escalation",
+              "duration": "45 minutes",
+              "objective": "Keep her 4.2 Behavioural strength razor-sharp under tight 60–75 second timeboxes across Jabil cleanroom escalations and UCD root-cause investigations."
+            },
+            {
+              "timing": "Week 4, Day 2",
+              "label": "Session 4: The Final Pressure Test",
+              "duration": "60 minutes",
+              "objective": "Full-speed Biopharma Manufacturing / QC / QA simulation with mid-answer time checks and rapid technical follow-ups. Validate Overall Readiness reaches 4.5."
+            }
+          ]
+        },
+        {
+          "title": "Focus Areas by Session",
+          "type": "bar",
+          "data": [
+            { "label": "Session 1: Answer Structure & Conciseness", "value": 10, "max": 10 },
+            { "label": "Session 2: Structured GMP & Technical Defense", "value": 8, "max": 10 },
+            { "label": "Session 3: Timeboxed Behavioural Stories", "value": 7, "max": 10 },
+            { "label": "Session 4: Full Pressure Simulation", "value": 10, "max": 10 }
+          ]
+        }
+      ],
+      "content": "**Session 1: The 60-Second STAR Structure Cut**\n\n**Focus:** Stopping procedural front-loading and tightening the `Sep 2025 – Nov 2026` transition.\n\n**Mentor Push:** Use a 60-second timer. Interrupt Sabarna if she starts listing lab equipment before stating the problem and goal. Drill the Jabil-to-Biopharma bridge until it lands in 30 crisp seconds.\n\n---\n\n**Session 2: Biopharma GMP, NIBRT & Technical Deep-Dive**\n\n**Focus:** ALCOA+, ISO 13485/14644 vs. cGMP, CHO RMCE, NIBRT bioreactor operations, and HPLC/PCR/GC-MS.\n\n**Mentor Push:** Her Technical (3.9) and Communication (4.0) are already strong—the push is *structural sequencing*: \"Give me the 3-step root-cause method first, then the lab details.\"\n\n---\n\n**Session 3: Cleanroom Deviations & Stakeholder Escalation**\n\n**Focus:** Maintaining her 4.2 Behavioural quality inside clean 60–75 second STAR frames.\n\n**Mentor Push:** Probe Jabil deviation escalations and UCD batch failures. Ensure the conflict, personal decision, and GMP documentation action sit cleanly in the middle without rambling.\n\n---\n\n**Session 4: The Final Pressure Test**\n\n**Focus:** Full 60-minute Irish Biopharma Manufacturing / QC / QA interview simulation.\n\n**Mentor Push:** Ask rapid scenario questions (\"You find an out-of-calibration instrument before a critical batch—walk me through your steps in 60 seconds\"). Verify Structure clears 4.2+ and Overall Readiness reaches 4.5."
+    },
+    {
+      "title": "Expected Outcome",
+      "sectionType": "expectedOutcome",
+      "currentScore": 4.0,
+      "targetScore": 4.5,
+      "maxScore": 5,
+      "metrics": [
+        { "label": "Resume walkthrough", "current": "3.6", "target": "4.5" },
+        { "label": "Answer Structure", "current": "3.2", "target": "4.5" },
+        { "label": "Technical Readiness", "current": "3.9", "target": "4.5" },
+        { "label": "Behavioural + Communication", "current": "4.2", "target": "4.5" }
+      ],
+      "content": "**Target Average Score: 4.5**\n\n**Measurable Change:**\n\n- Move from front-loading lab/equipment lists to headline-first 60-second STAR answers that state the quality risk, root-cause action, and GMP/ALCOA outcome cleanly.\n- Bridge Jabil ISO 13485/14644 cleanroom manufacturing, NIBRT bioreactor training, and UCD CHO cell-line research into one seamless biopharma readiness narrative.\n- The \"After\" Persona: A \"Structured, Offer-Ready Biopharmaceutical Manufacturing & Quality Specialist\" whose narrative precision finally matches her 4.2 storytelling and 4.0 communication."
+    },
+    {
+      "title": "How to Use This Plan",
+      "sectionType": "howToUse",
+      "candidateSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Complete Week 1 Headline-First STAR Drill before Session 1",
+          "content": "Write and time 60-second STAR pitches for Jabil, UCD (-15% re-tests), ICAR, and VJ Biotech, leading every answer with the problem—not the equipment list. Targets Structure (3.2 → 4.2)."
+        },
+        {
+          "icon": "FileText",
+          "title": "Unify your CV email & script the 2025–2026 bridge",
+          "content": "Align your email (`jeyasaravanansabarna@gmail.com` vs `sabarnajeyasaravanan@gmail.com`) and prepare a crisp 20-second explanation for `Sep 2025 – Nov 2026`."
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Trim any answer exceeding 75 seconds within 24 hours",
+          "content": "Time your practice answers; if you spend more than 15 seconds on background setup, rewrite the opening two sentences and re-record."
+        },
+        {
+          "icon": "Target",
+          "title": "Do NOT proceed until previous session scores 4.5/5+",
+          "content": "Because your Communication (4.0) and Behavioural (4.2) are already high, your gate is purely structural precision. Do not advance until Structure clears 4.2+."
+        }
+      ],
+      "mentorSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Use a strict 60–75 second timer on every answer",
+          "content": "Sabarna already communicates well (4.0)—don't let fluent delivery disguise structural rambling (3.2). Stop her whenever setup runs too long."
+        },
+        {
+          "icon": "AlertCircle",
+          "title": "Demand the business/quality problem before lab details",
+          "content": "Require her to state *what went wrong* and *what her goal was* in the first 15 seconds before mentioning RMCE, PCR, or ISO clauses."
+        },
+        {
+          "icon": "FileText",
+          "title": "Verify CV email & biopharma target-role alignment",
+          "content": "Confirm the email mismatch is fixed and that she tailors her pitch cleanly to Bioprocess Manufacturing vs. QC/QA per application."
+        },
+        {
+          "icon": "Ban",
+          "title": "Reset expectations",
+          "content": "Passing Session 4 validates interview readiness, not a guaranteed offer. Keep using the 15s-35s-15s STAR pacing in every live biopharma round."
+        }
+      ],
+      "content": "**Non-negotiable rule:**\nIf you fail Session 4 (score <4.5/5), repeat Session 1 and Session 2 in Week 5. At 4.0 Overall Readiness, tightening Answer Structure is the final step to converting biopharma offers.\n\n**Timeline:**\n- Week 1: Headline-First STAR Drill\n- Week 2: Sessions 1-2 (STAR Structure Cut + GMP/NIBRT Defense)\n- Week 3: Session 3 (Timeboxed Deviation Stories)\n- Week 4: Session 4 (Final Pressure Test)\n- Week 5: Buffer for repetition if needed\n\nStart Week 1 Headline-First STAR Drill today. Send your 5 timed 60-second pitches and unified CV email to your mentor before Session 1."
+    }
+  ]
+}

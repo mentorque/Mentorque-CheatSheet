@@ -1,0 +1,174 @@
+{
+  "name": "Utkarsh Satpute",
+  "email": "utkarshsatpute2577@gmail.com",
+  "targetRole": "Junior Data Analyst / Business Intelligence Analyst",
+  "sections": [
+    {
+      "title": "Diagnosis Summary",
+      "sectionType": "spider",
+      "spiderGraph": {
+        "labels": ["Resume & Experience Clarity", "Answer Structure", "Technical Readiness", "Role-Specific Technical", "Behavioural Story"],
+        "values": [3.4, 2.4, 1.6, 1.67, 1.6],
+        "maxValue": 5
+      },
+      "content": "**Primary Risk: The \"Honest CV, Silent Room\" Paradox — Communication & Confidence Risk (Compounded by Severe Technical & Behavioural Foundations Gaps).**\n\nUtkarsh, your diagnostic assessment reveals a critical live-interview breakdown. On paper, your **Resume & Experience Clarity (3.4)** is clear and honest—you hold an **MSc in Data Analytics** from the National College of Ireland, a **BBA & BCA**, current retail inventory reconciliation work at **TakeStock** (SuperValu and Centra stock valuations and Excel discrepancy checks), a 3-month data science internship at **Ai Variant** (9,425 energy records, PostgreSQL CTEs/window functions), and academic projects across Power BI, Salesforce SOQL, TF-IDF/SVM sentiment analysis (71,497 reviews), and Linear Regression.\n\nHowever, every live-interview dimension sits in the red zone: **Communication is 1.0**, **Overall Readiness is 1.0**, **Technical is 1.6** (Technical Readiness Score: **1.67**), **Behavioural Story is 1.6**, and **Answer Structure is 2.4**. When you enter an interview, minimal verbal output, low vocal confidence, and an inability to explain *why* your models or SQL queries worked cause immediate rejection.\n\n**The Mapping Rule Analysis:**\n\nNotice the traps interviewers immediately spot on your CV: at **TakeStock**, you explicitly state that downstream reports/dashboards were *prepared by other teams*, leaving you to defend how your Excel reconciliation counts as analytics. At **Ai Variant**, your bullet claims `Random Forest and Logistic Regression` for `energy-production forecasting` (a continuous problem—which interviewers will immediately challenge). And in your **Weather** project, a `97.1% R²` screams potential target leakage or trivial correlation. At **1.0 Communication** and **1.6 Technical**, you freeze when those exact questions land."
+    },
+    {
+      "title": "How This Risk Shows Up in Interviews",
+      "sectionType": "content",
+      "content": "**Scenario A: The Resume Walkthrough (15m)**\n\n**The Red Flag:** \"Utkarsh, at TakeStock you use handheld barcode scanners and submit data for other teams to build dashboards, and your Ai Variant internship was 3 months back in 2022. Walk me through why you're ready for a Data Analyst role.\"\n\n**Justification:** With Communication at 1.0 and Structure at 2.4, you are likely to give a quiet, one- or two-sentence reply (\"I collect stock data and reconcile it in Excel, and I did Python and Power BI projects at NCI\") and wait silently—making interviewers view you as an operational stock-counter rather than an analyst.\n\n---\n\n**Scenario B: The Technical Case (45m)**\n\n**The Red Flag:** \"At Ai Variant, why did you use Logistic Regression (a classifier) for energy-production forecasting, and how did you write PostgreSQL CTEs and window functions? Also, why is your Weather Linear Regression R² 97.1%?\"\n\n**Justification:** Your Technical score (1.6) and Technical Readiness Score (1.67) expose severe vulnerability under live technical probing. At 1.0 Communication, you cannot defend basic SQL (`ROW_NUMBER`, `LAG`, `GROUP BY`), TF-IDF + SVM overfitting checks, or Power BI DAX measures without trailing off.\n\n---\n\n**Scenario C: The Behavioral Blend**\n\n**The Red Flag:** \"Tell me about a time you spotted a major stock valuation discrepancy at TakeStock or disagreed with a teammate during your Pharmacy-To-You project.\"\n\n**Justification:** With Behavioural Story at 1.6 and Communication at 1.0, your answers lack any specific incident, tension, personal decision, or outcome—coming across as generic textbook statements rather than real workplace ownership."
+    },
+    {
+      "title": "Priority Fix Order",
+      "sectionType": "stepper",
+      "steps": [
+        {
+          "week": "Week 1",
+          "title": "The \"Voice, Sentence Completion & Confidence\" Foundation",
+          "content": "Solve the 1.0 Communication crisis before anything else. Record a daily 60-second spoken walkthrough of TakeStock and your PTU Power BI project—speaking at full volume, maintaining steady pacing, and completing every sentence cleanly without stopping after 15 seconds. **Score Target:** Communication 1.0 → 2.6"
+        },
+        {
+          "week": "Week 2",
+          "title": "Technical \"First Principles\" (Excel, SQL, Power BI & ML Sanity Checks)",
+          "content": "Rebuild Technical (1.6 → 3.2) around core Junior Data Analyst fundamentals: Excel (`XLOOKUP`, `INDEX/MATCH`, PivotTables for TakeStock reconciliation), PostgreSQL CTEs & window functions (`RANK`, `LAG`, moving averages), Power BI star schema & basic DAX (`CALCULATE`, `DIVIDE`), plus fixing your ML explanations (why Logistic Regression was classification vs. regression, and checking leakage on 97.1% R²). **Score Target:** Technical 1.6 → 3.2"
+        },
+        {
+          "week": "Week 3",
+          "title": "60-Second STAR Structure & Behavioural Storybank",
+          "content": "Lift Structure (2.4 → 3.6) and Behavioural (1.6 → 3.4) by scripting 5 real 60-second STAR stories: (1) catching a stock discrepancy at TakeStock across SuperValu/Centra, (2) cleaning messy data on the 9,425-row Ai Variant pipeline, (3) building the 4 PTU Power BI dashboards, (4) resolving a team challenge, and (5) fixing a mistake. **Score Target:** Behavioural 1.6 → 3.4"
+        },
+        {
+          "week": "Week 4",
+          "title": "The Pressure Test",
+          "content": "Full-speed Junior Data Analyst mock interviews combining live SQL/Excel problem-solving, project defense, and confident 60-second STAR storytelling. **Score Target:** Overall Readiness 1.0 → 4.5"
+        }
+      ],
+      "content": "Complete each phase before moving to the next. Do not skip ahead."
+    },
+    {
+      "title": "Resume-Anchored Technical Prep",
+      "sectionType": "content",
+      "content": "**Project 1: TakeStock — Retail Stock Valuation & Excel Reconciliation (SuperValu & Centra)**\n\n**Interviewer Probe:** \"Walk me through how you reconcile stock categories in Excel for SuperValu and Centra—what exact formulas or checks catch a valuation discrepancy before you hand the file to managers?\"\n\n**Likely Struggle:** Mapping to Communication (1.0) and Technical (1.6), you may say \"I scan barcodes and put it in Excel\" instead of explaining variance formulas, `XLOOKUP`/`VLOOKUP` matching between expected vs. counted stock, and shrinkage/category outlier checks.\n\n**Prep Drill:** Practice this crisp 60-second walkthrough aloud: \"At TakeStock, barcode scans across SuperValu and Centra stores often expose mismatches between POS book stock and physical shelf counts—due to unlogged wastage, mis-scanned SKUs, or supplier short-deliveries. I export raw scan logs into Excel, use `XLOOKUP` and PivotTables to reconcile physical quantities and unit costs against expected category totals, flag high-variance SKUs exceeding tolerance thresholds, and summarize root-cause discrepancies cleanly for store managers and downstream BI teams.\"\n\n---\n\n**Project 2: PTU (Pharmacy-To-You) & Ai Variant — Power BI (4 Dashboards) & PostgreSQL CTEs**\n\n**Interviewer Probe:** \"In Pharmacy-To-You, how did you calculate the 70% non-purchase rate in Power BI DAX? And at Ai Variant, why did you evaluate Logistic Regression for energy-production forecasting?\"\n\n**Likely Struggle:** Freezing when asked for the exact DAX formula or realizing mid-answer that Logistic Regression is a classifier, not a continuous forecaster.\n\n**Prep Drill:** Be precise and technically sound: \"In PTU, I modeled simulated pharmacy, visitor, and supplier tables in a Power BI star schema and wrote DAX measures (`DIVIDE(Non_Purchase_Visits, Total_Visits)`) across 4 dashboards, uncovering a 70% non-purchase rate among hospital visitors. At Ai Variant, we framed energy output into high/low demand bands (classification via Logistic Regression & Random Forest) alongside continuous error tracking—and used PostgreSQL CTEs and window functions (`AVG() OVER` rolling windows) to inspect cohort trends across 9,425 records.\"\n\n---\n\n**Project 3: Amazon Sentiment (71,497 Reviews, SVM 87.32%) & Weather Prediction (R² 97.1%)**\n\n**Interviewer Probe:** \"How did you prevent data leakage when fitting TF-IDF + SVM on 71,497 Amazon reviews—and why is your Weather Linear Regression R² 97.1%?\"\n\n**Likely Struggle:** Fitting TF-IDF on the full 71,497 dataset before the 14,300 test split (leakage), or failing to check collinearity/time-of-day leakage in the weather dataset.\n\n**Prep Drill:** State the rigor clearly: \"On the Amazon dataset, TF-IDF vectorization must be fit strictly on the training split (~57k reviews) and only `.transform()` applied to the 14,300 test reviews to avoid vocabulary leakage before training the SVM (87.32% accuracy). On the 39,789-row Weather dataset, an R² of 97.1% (MSE 1.92) requires verifying residual plots, VIF for multicollinearity among humidity/pressure/wind, and ensuring no time-adjacent leakage across splits.\""
+    },
+    {
+      "title": "Interview Answer Construction Guidance",
+      "sectionType": "content",
+      "content": "**Project:** Reconciling retail stock valuations and discrepancies in Excel for SuperValu and Centra at TakeStock.\n\n**Baseline Answer (Score 1.0 - Short, Passive & Non-Analytical):**\n\"At TakeStock, I collect inventory data for SuperValu and Centra using barcode scanners. Then I do stock valuations in Excel and check for discrepancies, and submit the data to managers for their reports.\"\n\n**Fixed Answer (Score 4.5+ - Confident, Analytical & Structured):**\n\"At TakeStock, SuperValu and Centra stores rely on accurate physical stock counts to protect retail margins, but raw handheld barcode scans frequently show mismatches against expected book inventory due to unrecorded damage, mis-scans, or pricing updates. (Situation) My role as Data Analyst was to turn those raw scans into clean, reconciled category valuations and flag genuine discrepancies before downstream reporting. (Task) I structured the raw scan exports in Excel using `XLOOKUP`, PivotTables, and variance-threshold rules to compare counted quantities and unit values across retail categories, isolated abnormal variances for re-checks, and packaged clean exception summaries for store managers and reporting teams. (Action) This improved valuation accuracy across store reviews and gave managers reliable category-level numbers for timely operational decisions. (Result)\"\n\n**Justification:** Notice how the Fixed answer keeps your exact TakeStock responsibilities without exaggerating them, while turning passive scanning into a credible analytical workflow (variance thresholds, `XLOOKUP`, PivotTables, root-cause isolation)—directly lifting Communication (1.0), Technical (1.6), and Structure (2.4)."
+    },
+    {
+      "title": "High-Risk Questions (The Landmines)",
+      "sectionType": "content",
+      "content": "\"At TakeStock, your CV says other teams prepare the reports and dashboards. What analytical skills do *you* actually use daily?\" **(Risk: Communication 1.0 — never sound defensive; highlight Excel reconciliation, variance logic, and data quality)**\n\n\"Write or talk me through a PostgreSQL query using a CTE and a window function (`ROW_NUMBER` or `LAG`) like you listed under Ai Variant.\" **(Risk: Technical Readiness Score 1.67 — must be able to speak through `WITH cte AS (...)` cleanly)**\n\n\"Why did you use Logistic Regression for energy-production forecasting at Ai Variant when Logistic Regression outputs probabilities for categories?\" **(Risk: Technical 1.6 — explain binary/threshold framing or acknowledge continuous vs. classification clearly)**\n\n\"Your Skills list `Apache Airflow`, `MongoDB`, `Tableau`, `R`, and `XGBoost`, yet none of them appear in any work or project bullet. Have you actually built anything with them?\" **(Risk: Technical 1.6 — distinguish coursework exposure from project mastery honestly)**\n\n\"In your Amazon Sentiment project, how did you handle class imbalance between positive, neutral, and negative reviews—and did you fit TF-IDF before or after splitting the 14,300 test reviews?\" **(Risk: Technical 1.6 — tests real ML hygiene beyond 87.32% accuracy)**\n\n\"Tell me about a time you made a mistake in a stock valuation or data cleaning script and how you caught and fixed it.\" **(Risk: Behavioural 1.6 + Communication 1.0 — requires a real, confident 60-second STAR story)**\n\n\"In your PTU project, everything was `simulated` data. How would your Power BI model change with messy real-world pharmacy POS data?\" **(Risk: Answer Structure 2.4 + Technical 1.6 — discuss nulls, duplicate patient/product IDs, and incremental refresh)**"
+    },
+    {
+      "title": "Mock Interview Plan (Mentor-Led)",
+      "sectionType": "mockGraphs",
+      "graphs": [
+        {
+          "title": "Mock Interview Timeline",
+          "type": "timeline",
+          "data": [
+            {
+              "timing": "Week 2, Day 1",
+              "label": "Session 1: Vocal Presence & TakeStock Narrative Reset",
+              "duration": "45 minutes",
+              "objective": "Eliminate 15-second stop-start answers and soft volume; establish a confident 60-second pitch uniting TakeStock, Ai Variant, and NCI MSc. Lift Communication from 1.0 toward 2.6."
+            },
+            {
+              "timing": "Week 2, Day 5",
+              "label": "Session 2: Junior Analyst Technical Rebuild (SQL, Excel & Power BI)",
+              "duration": "50 minutes",
+              "objective": "Drill live PostgreSQL CTEs/window functions, Excel `XLOOKUP`/Pivot reconciliation, Power BI star schemas/DAX, and ML sanity checks to lift Technical from 1.6 toward 3.2."
+            },
+            {
+              "timing": "Week 3, Day 3",
+              "label": "Session 3: 60-Second STAR Stories & Incident Ownership",
+              "duration": "45 minutes",
+              "objective": "Practice 5 crisp STAR stories (TakeStock discrepancy, Ai Variant cleaning, PTU dashboard trade-off, teamwork, mistake) to lift Structure (2.4) and Behavioural (1.6) toward 3.4+."
+            },
+            {
+              "timing": "Week 4, Day 2",
+              "label": "Session 4: The Final Pressure Test",
+              "duration": "60 minutes",
+              "objective": "Full-speed Junior Data Analyst simulation with live SQL/Excel queries and project defense. Validate Overall Readiness reaches 4.5."
+            }
+          ]
+        },
+        {
+          "title": "Focus Areas by Session",
+          "type": "bar",
+          "data": [
+            { "label": "Session 1: Communication & Confidence", "value": 10, "max": 10 },
+            { "label": "Session 2: SQL, Excel, BI & ML Basics", "value": 10, "max": 10 },
+            { "label": "Session 3: STAR Structure & Behavioural", "value": 9, "max": 10 },
+            { "label": "Session 4: Full Pressure Simulation", "value": 10, "max": 10 }
+          ]
+        }
+      ],
+      "content": "**Session 1: Vocal Presence & TakeStock Narrative Reset**\n\n**Focus:** Speaking volume, sentence completion, and framing TakeStock + NCI MSc confidently.\n\n**Mentor Push:** Time every answer. If Utkarsh stops under 30 seconds or trails off quietly, pause and make him repeat the full thought at steady volume. Do not let him apologize for TakeStock.\n\n---\n\n**Session 2: Junior Analyst Technical Rebuild (SQL, Excel & Power BI)**\n\n**Focus:** Core analytics mechanics behind his CV.\n\n**Mentor Push:** Ask him to talk through a PostgreSQL CTE + `ROW_NUMBER()`, explain why Logistic Regression isn't standard continuous forecasting, and verify whether TF-IDF had train/test leakage. Audit `Airflow`/`MongoDB`/`XGBoost` honesty.\n\n---\n\n**Session 3: 60-Second STAR Stories & Incident Ownership**\n\n**Focus:** Building Behavioural (1.6) and Structure (2.4) from scratch.\n\n**Mentor Push:** Refuse generic answers (\"I analyzed the data and helped the team\"). Demand exact Situation, Task, Action, and Result for a real TakeStock discrepancy and a real project challenge.\n\n---\n\n**Session 4: The Final Pressure Test**\n\n**Focus:** Full 60-minute Junior Data Analyst simulation.\n\n**Mentor Push:** Mix live SQL/Excel troubleshooting with rapid project probes. Confirm Communication, Technical, and Behavioural all clear 3.5+ and Overall Readiness approaches 4.5."
+    },
+    {
+      "title": "Expected Outcome",
+      "sectionType": "expectedOutcome",
+      "currentScore": 1.0,
+      "targetScore": 4.5,
+      "maxScore": 5,
+      "metrics": [
+        { "label": "Resume walkthrough", "current": "3.4", "target": "4.5" },
+        { "label": "Answer Structure", "current": "2.4", "target": "4.5" },
+        { "label": "Technical Readiness", "current": "1.6", "target": "4.5" },
+        { "label": "Communication + Behavioural", "current": "1.0", "target": "4.5" }
+      ],
+      "content": "**Target Average Score: 4.5**\n\n**Measurable Change:**\n\n- Move from silent, 1-sentence replies to confident 60-second STAR walkthroughs detailing Excel variance reconciliation, Power BI star schemas/DAX, PostgreSQL CTEs, and honest ML validation.\n- Reframe TakeStock from \"barcode scanning\" into hands-on retail data quality and inventory discrepancy analysis.\n- The \"After\" Persona: A \"Vocal, Technically Grounded Junior Data & BI Analyst\" who explains core SQL, Excel, and Power BI workflows with clarity and composure."
+    },
+    {
+      "title": "How to Use This Plan",
+      "sectionType": "howToUse",
+      "candidateSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Complete Week 1 Voice Drill before Session 1",
+          "content": "Record a daily 60-second pitch for TakeStock and PTU Power BI at full vocal volume, making sure every answer lasts at least 45–60 seconds with clean endings. Targets Communication (1.0 → 2.6)."
+        },
+        {
+          "icon": "FileText",
+          "title": "Write a 1-page SQL, Excel, Power BI & ML cheat-sheet",
+          "content": "After each mock, document every SQL CTE, DAX measure, or ML assumption you couldn't explain cleanly."
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Re-practice failed questions aloud within 24 hours",
+          "content": "Don't just read notes silently—speak the corrected answer aloud three times and record yourself to check confidence and pacing."
+        },
+        {
+          "icon": "Target",
+          "title": "Do NOT proceed until previous session scores 4.0/5+",
+          "content": "Each session is a strict gate. With Communication (1.0), Technical (1.6), and Behavioural (1.6) all critical, repeat fundamentals until you pass each gate."
+        }
+      ],
+      "mentorSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Do not accept 15-second answers or soft passes",
+          "content": "At 1.0 Communication, waiting in silence for Utkarsh to expand his answer is essential training—never rescue him early."
+        },
+        {
+          "icon": "AlertCircle",
+          "title": "Test core SQL/Excel/BI mechanics and ML honesty",
+          "content": "Probe PostgreSQL CTEs, Excel reconciliation, Power BI DAX, and the Logistic Regression / 97.1% R² red flags so he fixes them before live interviews."
+        },
+        {
+          "icon": "FileText",
+          "title": "Separate vocal hesitation from missing fundamentals",
+          "content": "After each session, clearly tag whether a failed question was a delivery freeze (1.0), missing STAR flow (2.4), or a technical gap (1.6)."
+        },
+        {
+          "icon": "Ban",
+          "title": "Reset expectations",
+          "content": "Passing Session 4 validates interview readiness, not a guaranteed offer. Target Junior Data/Reporting Analyst roles matching his SQL/Excel/Power BI strengths."
+        }
+      ],
+      "content": "**Non-negotiable rule:**\nIf you fail Session 4 (score <4.5/5), repeat Sessions 1-3 in Week 5. Do not apply to competitive Data Analyst roles until your Communication, Technical, and Behavioural scores all clear 3.5+.\n\n**Timeline:**\n- Week 1: Voice, Sentence Completion & Confidence Foundation\n- Week 2: Sessions 1-2 (Vocal Reset + SQL/Excel/BI/ML Rebuild)\n- Week 3: Session 3 (60-Second STAR & Behavioural Storybank)\n- Week 4: Session 4 (Final Pressure Test)\n- Week 5: Buffer for repetition if needed\n\nStart Week 1 Voice Drill today. Record your 60-second TakeStock and PTU Power BI pitches and send them to your mentor before Session 1."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "name": "Amey Bharam",
+  "email": "ameybharam7@gmail.com",
+  "targetRole": "Business & Data Analyst / AI Governance & BI Reporting Specialist",
+  "sections": [
+    {
+      "title": "Diagnosis Summary",
+      "sectionType": "spider",
+      "spiderGraph": {
+        "labels": ["Resume & Experience Clarity", "Answer Structure", "Technical Readiness", "Role-Specific Technical", "Behavioural Story"],
+        "values": [2.8, 3, 2.5, 2.5, 3.6],
+        "maxValue": 5
+      },
+      "content": "**Primary Risk: The \"Credible Stories, Vulnerable Delivery & CV Polish\" Paradox — Communication & Confidence Risk (Compounded by Technical Defense & Resume Clarity Gaps).**\n\nAmey, your diagnostic profile shows a clear gap between your stakeholder instincts and your live technical/communication execution. Your **Behavioural Story (3.6)** and **Answer Structure (3.0)** give you a solid narrative base—backed by real hands-on roles: **CS Teaching Assistant** at Maynooth University (guiding 100+ students in SQL/Python), **AI Governance & Business Systems Analyst** at RAIMS by Orcawise (evaluating 15,000+ records against a 200-point EU AI Act matrix, 12 control gaps, 3 Power BI scorecards), and two stints at **Inox Dairytech Industries** (migrating 50+ legacy reports to Power BI, cutting prep from 3 hours to 15 minutes across 10 entities at 99.5% accuracy), alongside **PL-300** and **dbt Fundamentals** certifications.\n\nHowever, your **Communication score of 2.25**, **Overall Readiness of 2.25**, **Technical of 2.5** (Technical Readiness Score: **2.5**), and **Resume Clarity of 2.8** expose why interviews stall before offer stage.\n\n**The Mapping Rule Analysis:**\n\nTwo issues immediately hurt credibility in live screens: first, **2.25 Communication** makes your delivery sound tentative and under-assertive when defending your numbers (*\"99.5% accuracy\"*, *\"1.5x throughput\"*, *\"35% latency reduction\"*). Second, your **Resume Clarity (2.8)** has a glaring copy-paste error on Page 2—`Transaction Anomaly Detection` and `Credit Card Fraud Detection` are near-identical duplicate projects both claiming `98.2% precision` with `XGBoost, SQL, Docker`—plus listed skills (`RAG, LangChain, Ollama, DuckDB, dbt, FastAPI`) with zero project evidence. When interviewers probe those gaps, **2.5 Technical** and **2.25 Communication** leave you sounding defensive."
+    },
+    {
+      "title": "How This Risk Shows Up in Interviews",
+      "sectionType": "content",
+      "content": "**Scenario A: The Resume Walkthrough (15m)**\n\n**The Red Flag:** \"Amey, your two ML projects on Page 2 both use Docker, SQL, and XGBoost and both report 98.2% precision—and your Inox Business Analyst role (`Nov 2023 – Oct 2024`) overlaps with your BE in Pune and your MSc at Maynooth. Walk me through your actual timeline and work.\"\n\n**Justification:** With Communication at 2.25 and Resume Clarity at 2.8, getting caught off guard by a duplicate project or timeline overlap causes hesitant, rambling explanations instead of calm ownership.\n\n---\n\n**Scenario B: The Technical Case (45m)**\n\n**The Red Flag:** \"At Inox, you achieved 99.5% record accuracy across 10 regional databases, and in your Fraud Detection project you hit 98.2% precision. Why report precision alone on imbalanced fraud data without recall/PR-AUC, and how did your SQL exception checks actually define that 99.5% accuracy?\"\n\n**Justification:** Your Technical score (2.5) and Technical Readiness Score (2.5) indicate surface-level defense when interviewers move past headline numbers. At 2.25 Communication, you may repeat \"I used Python, SQL, and XGBoost\" rather than explaining class imbalance, threshold calibration, or SQL referential-integrity validation rules.\n\n---\n\n**Scenario C: The Behavioral Blend**\n\n**The Red Flag:** \"Tell me about a time a regional lead at Inox or a cross-functional team at RAIMS pushed back on one of your 12 EU AI Act control gaps or KPI definitions.\"\n\n**Justification:** At **3.6 Behavioural Story** and **3.0 Structure**, you have real stakeholder material (10–15 Inox leads, 8–12 RAIMS stakeholders). The risk is **Communication (2.25)**: soft vocal tone and hedging phrases weaken the persuasive punch of your stakeholder alignment."
+    },
+    {
+      "title": "Priority Fix Order",
+      "sectionType": "stepper",
+      "steps": [
+        {
+          "week": "Week 1",
+          "title": "CV Deduplication & Vocal Confidence Reset",
+          "content": "Fix Resume Clarity (2.8 → 4.0) immediately: remove the duplicate `Transaction Anomaly Detection` / `Credit Card Fraud Detection` overlap on Page 2, trim unbacked buzzwords (`Ollama`, `LangChain`, `FastAPI`) unless you add real proof, and tighten your pitch. Record a daily 60-second intro at steady, confident volume with clean pauses after numbers. **Score Target:** Communication 2.25 → 3.6"
+        },
+        {
+          "week": "Week 2",
+          "title": "Technical \"First Principles\" (SQL, Power BI, Fraud Metrics & AI Governance)",
+          "content": "Raise Technical (2.5 → 4.0) by mastering live explanations of: SQL Server warehouse consolidation & exception queries, Power BI DAX/incremental refresh behind the 3-hr → 15-min win, precision vs. recall/F1/PR-AUC on imbalanced fraud data, and how your Python + Power Automate pipeline checked the 200-point EU AI Act matrix at RAIMS. **Score Target:** Technical 2.5 → 4.0"
+        },
+        {
+          "week": "Week 3",
+          "title": "60-Second STAR Polish & Timeline Framing",
+          "content": "Sharpen your 3.6 Behavioural stories and 3.0 Structure around 5 high-impact STAR answers (RAIMS 12 control gaps, Inox 40% discrepancy drop, Inox 3-hr → 15-min BI migration, Maynooth TA troubleshooting, and a stakeholder pushback), plus a crisp 20-second timeline explanation. **Score Target:** Structure 3.0 → 4.2"
+        },
+        {
+          "week": "Week 4",
+          "title": "The Pressure Test",
+          "content": "Full-speed Business & Data Analyst / AI Governance mock interviews combining live SQL/Power BI/ML probing with confident stakeholder delivery. **Score Target:** Overall Readiness 2.25 → 4.5"
+        }
+      ],
+      "content": "Complete each phase before moving to the next. Do not skip ahead."
+    },
+    {
+      "title": "Resume-Anchored Technical Prep",
+      "sectionType": "content",
+      "content": "**Project 1: RAIMS by Orcawise — EU AI Act Matrix & Validation Pipelines (15,000+ Records, 12 Control Gaps)**\n\n**Interviewer Probe:** \"Walk me through how your Python and Power Automate pipelines processed 15,000+ system and AI model records against a 200-point EU AI Act matrix—and how you measured `35% latency reduction` and `1.5x throughput`.\"\n\n**Likely Struggle:** Mapping to Technical (2.5) and Communication (2.25), you may recite the metrics without explaining what Python handled (rule/schema evaluation, batch scoring) vs. what Power Automate handled (orchestration, Jira ticket routing), or naming concrete EU AI Act obligations (risk classification, logging, human oversight).\n\n**Prep Drill:** Practice this crisp technical walkthrough aloud: \"At RAIMS, manual spreadsheet reviews of 15,000+ AI system and model records against our 200-point EU AI Act matrix were creating evaluation bottlenecks. I built Python validation scripts to automate completeness, risk-tier, and control-mapping checks, connected to Power Automate workflows that triggered Jira remediation tickets for non-compliant items—cutting processing latency by 35% and lifting throughput 1.5x. That surfaced 12 concrete control gaps, which I tracked across 3 Power BI compliance scorecards for 8–12 stakeholders.\"\n\n---\n\n**Project 2: Inox Dairytech Industries — SQL Warehouse & Power BI Automation (3 hrs → 15 mins, 99.5% Accuracy)**\n\n**Interviewer Probe:** \"How did you consolidate 10 regional databases into SQL Server, what exception-detection checks cut recurring discrepancies by 40%, and how did you migrate 50+ legacy reports from 3 hours down to 15 minutes?\"\n\n**Likely Struggle:** Describing \"I built Power BI dashboards\" instead of explaining schema normalization across 10 regional entities, incremental refresh/Power Query M transformations, and exact SQL referential-integrity rules.\n\n**Prep Drill:** Keep it structured and concrete: \"Across 10 regional databases, each entity used inconsistent SKU/entity keys and manual Excel VLOOKUPs, causing 3-hour reporting cycles and reconciliation errors. I consolidated 10,000+ records into a unified SQL Server star schema with Python/SQL exception checks—flagging orphan foreign keys, duplicate invoices, and negative quantities—cutting recurring discrepancies by 40% and lifting record accuracy to 99.5%. Replacing 50+ manual spreadsheets with automated Power Query and PL-300-grade Power BI dashboards reduced report prep from 3 hours to 15 minutes.\"\n\n---\n\n**Project 3: Credit Card Fraud Detection (XGBoost, 98.2% Precision) & Conjoint Analysis (R)**\n\n**Interviewer Probe:** \"Why did your XGBoost fraud model report 98.2% precision—what was your recall, class imbalance ratio, and how did you calibrate decision thresholds?\"\n\n**Likely Struggle:** Freezing when an interviewer points out that high precision at a high threshold can hide terrible recall (missed fraud).\n\n**Prep Drill:** Answer proactively: \"Because fraud datasets are heavily imbalanced, raw accuracy is useless. I used XGBoost with class weighting/SMOTE validation, tuned the probability threshold along the precision-recall curve to balance false-positive analyst review load against missed fraud, and documented both threshold assumptions and diagnostic feature summaries (SHAP/feature importance).\""
+    },
+    {
+      "title": "Interview Answer Construction Guidance",
+      "sectionType": "content",
+      "content": "**Project:** Migrating 50+ legacy reports to Power BI and cutting turnaround from 3 hours to 15 minutes at Inox Dairytech Industries.\n\n**Baseline Answer (Score 2.25 - Tentative & Under-Detailed):**\n\"At Inox Dairytech, I was a Data and Reporting Analyst. They had 50+ legacy reports across 10 regional entities that took 3 hours to prepare. I migrated them to Power BI dashboards and partnered with leads to standardize KPIs, which reduced report time to 15 minutes and got 99.5% accuracy.\"\n\n**Fixed Answer (Score 4.5+ - Confident, Technical & Structured):**\n\"At Inox Dairytech Industries, finance and operations leads across 10 regional entities were spending up to 3 hours per cycle reconciling 50+ fragmented Excel reports with conflicting KPI definitions. (Situation) My mandate was to automate reporting turnaround and establish a single, audit-ready source of truth for 10–15 regional stakeholders. (Task) Building on the SQL Server warehouse I had consolidated, I standardized KPI definitions with regional leads, engineered reusable Power Query transformations and DAX measures in Power BI, and automated exception flags across 10,000+ commercial records to enforce referential integrity before refresh. (Action) This cut report preparation from 3 hours to 15 minutes across 50+ reporting suites and sustained 99.5% record accuracy across all 10 entities. (Result)\"\n\n**Justification:** Notice how the Fixed answer leverages your solid 3.0 Structure and 3.6 Behavioural base while injecting technical precision (SQL Server warehouse, Power Query, DAX measures, referential integrity) and confident pacing—directly addressing Communication (2.25) and Technical (2.5)."
+    },
+    {
+      "title": "High-Risk Questions (The Landmines)",
+      "sectionType": "content",
+      "content": "\"On Page 2 of your CV, `Transaction Anomaly Detection` and `Credit Card Fraud Detection` both say `Docker-containerised`, `XGBoost`, `SQL`, and `98.2% precision`. Are these the same project listed twice?\" **(Risk: Resume Clarity 2.8 — remove the duplicate entry on your CV before sending another application)**\n\n\"Your skills list `RAG Pipelines`, `LangChain`, `Ollama`, `DuckDB`, and `FastAPI`, yet none appear in your work or projects. Which have you used in real builds vs. tutorials?\" **(Risk: Technical 2.5 — never list unbacked buzzwords without a concrete walkthrough)**\n\n\"Your Inox Business Analyst role (`Nov 2023 – Oct 2024`) overlaps with both your BE in Pune (`until May 2024`) and your MSc in Maynooth (`from Sep 2024`). Walk me through how you managed full-time work and study.\" **(Risk: Resume Clarity 2.8 + Communication 2.25 — prepare a calm 20-second explanation)**\n\n\"Write or talk me through a SQL Server query to detect duplicate invoices or orphan keys across 10 regional tables.\" **(Risk: Technical Readiness Score 2.5 — must explain `GROUP BY HAVING COUNT(*) > 1` and `LEFT JOIN ... WHERE IS NULL` cleanly)**\n\n\"At RAIMS, what were two of the 12 EU AI Act control gaps you found, and how did you convince teams to fix them in Jira?\" **(Risk: Communication 2.25 + Technical 2.5 — connect governance policy to practical remediation)**\n\n\"In your Credit Card Fraud project, if precision is 98.2%, what happened to recall and false-negative cost?\" **(Risk: Technical 2.5 — probes real ML judgment beyond a single headline metric)**\n\n\"Tell me about a time a Maynooth lab student or Inox finance stakeholder challenged your data or feedback.\" **(Risk: Communication 2.25 — protect your 3.6 Behavioural strength with steady, assertive delivery)**"
+    },
+    {
+      "title": "Mock Interview Plan (Mentor-Led)",
+      "sectionType": "mockGraphs",
+      "graphs": [
+        {
+          "title": "Mock Interview Timeline",
+          "type": "timeline",
+          "data": [
+            {
+              "timing": "Week 2, Day 1",
+              "label": "Session 1: Vocal Authority & Cleaned-CV Walkthrough",
+              "duration": "45 minutes",
+              "objective": "Verify duplicate Page-2 project is removed, fix tentative pacing, and deliver a confident 60-second pitch across Inox, RAIMS, and Maynooth TA. Lift Communication from 2.25 toward 3.6."
+            },
+            {
+              "timing": "Week 2, Day 5",
+              "label": "Session 2: SQL, Power BI, Fraud Metrics & AI Act Deep-Dive",
+              "duration": "50 minutes",
+              "objective": "Drill SQL exception queries, DAX/Power Query optimization, precision-recall trade-offs, dbt fundamentals, and RAIMS EU AI Act workflows to lift Technical from 2.5 toward 4.0."
+            },
+            {
+              "timing": "Week 3, Day 3",
+              "label": "Session 3: Stakeholder Persuasion & 60-Second STAR Polish",
+              "duration": "45 minutes",
+              "objective": "Tighten his 3.6 Behavioural stories (RAIMS 12 control gaps, Inox KPI standardization) into crisp 60-second STAR responses with executive presence."
+            },
+            {
+              "timing": "Week 4, Day 2",
+              "label": "Session 4: The Final Pressure Test",
+              "duration": "60 minutes",
+              "objective": "Full-speed Data Analyst / AI Governance simulation with live SQL/BI probing and skeptical timeline questions. Validate Overall Readiness reaches 4.5."
+            }
+          ]
+        },
+        {
+          "title": "Focus Areas by Session",
+          "type": "bar",
+          "data": [
+            { "label": "Session 1: Communication & CV Cleanup", "value": 10, "max": 10 },
+            { "label": "Session 2: SQL, BI, ML & AI Act Defense", "value": 10, "max": 10 },
+            { "label": "Session 3: STAR Polish & Stakeholder Authority", "value": 8, "max": 10 },
+            { "label": "Session 4: Full Pressure Simulation", "value": 10, "max": 10 }
+          ]
+        }
+      ],
+      "content": "**Session 1: Vocal Authority & Cleaned-CV Walkthrough**\n\n**Focus:** Speaking volume, pacing, and explaining the Inox/Maynooth/RAIMS timeline cleanly.\n\n**Mentor Push:** Stop Amey whenever he hedges (\"kind of\", \"basically\", \"around\") or rushes past numbers. Confirm the duplicate ML project on Page 2 has been replaced or removed.\n\n---\n\n**Session 2: SQL, Power BI, Fraud Metrics & AI Act Deep-Dive**\n\n**Focus:** Closing the 2.5 Technical gap across SQL Server, PL-300 DAX, XGBoost precision/recall, dbt, and EU AI Act.\n\n**Mentor Push:** Ask live technical questions: \"Write the SQL check that caught the 40% discrepancies at Inox,\" \"Why was recall missing from your 98.2% precision slide?\" and \"What have you actually built with LangChain/RAG/DuckDB?\"\n\n---\n\n**Session 3: Stakeholder Persuasion & 60-Second STAR Polish**\n\n**Focus:** Retaining his 3.6 Behavioural strength while sharpening Structure (3.0 → 4.2) and authority.\n\n**Mentor Push:** Roleplay a resistant regional finance lead at Inox who refuses to give up their local Excel tracker. Test whether Amey persuades calmly with data and governance logic.\n\n---\n\n**Session 4: The Final Pressure Test**\n\n**Focus:** Full 60-minute Business & Data Analyst / AI Governance simulation.\n\n**Mentor Push:** Combine rapid SQL/DAX probes, EU AI Act scenario questions, and timeline checks. Verify Communication and Technical clear 4.0+ and Overall Readiness reaches 4.5."
+    },
+    {
+      "title": "Expected Outcome",
+      "sectionType": "expectedOutcome",
+      "currentScore": 2.25,
+      "targetScore": 4.5,
+      "maxScore": 5,
+      "metrics": [
+        { "label": "Resume walkthrough", "current": "2.8", "target": "4.5" },
+        { "label": "Answer Structure", "current": "3", "target": "4.5" },
+        { "label": "Role-Specific Technical", "current": "2.5", "target": "4.5" },
+        { "label": "Communication + Behavioural", "current": "2.25", "target": "4.5" }
+      ],
+      "content": "**Target Average Score: 4.5**\n\n**Measurable Change:**\n\n- Move from tentative, tool-listing summaries to authoritative walkthroughs explaining SQL Server exception rules, PL-300 Power BI automation (3 hrs → 15 mins), precision-recall trade-offs, and Python/Power Automate EU AI Act pipelines.\n- Eliminate the Page-2 duplicate project error and tighten unbacked AI/data skills so the CV is 100% defensible.\n- The \"After\" Persona: A \"Composure-Ready Business, Data & AI Governance Analyst\" whose spoken authority and technical defense match his 3.6 stakeholder instincts and PL-300/dbt certifications."
+    },
+    {
+      "title": "How to Use This Plan",
+      "sectionType": "howToUse",
+      "candidateSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Fix Page-2 duplicate project & complete Week 1 Voice Drill before Session 1",
+          "content": "Remove the duplicate `Transaction Anomaly Detection` / `Credit Card Fraud Detection` overlap, audit unbacked buzzwords (`LangChain`, `Ollama`, `DuckDB`), and record a daily 60-second pitch. Targets Communication (2.25 → 3.6)."
+        },
+        {
+          "icon": "FileText",
+          "title": "Build a SQL, DAX, Fraud-Metrics & EU AI Act defense sheet",
+          "content": "Write down exact SQL exception queries, Power BI modeling choices, precision vs. recall/PR-AUC math, and 2 concrete EU AI Act control gaps from RAIMS."
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Re-practice failed technical & delivery answers within 24 hours",
+          "content": "Record yourself speaking corrected answers aloud three times until pacing stays calm, steady, and free of hedging words."
+        },
+        {
+          "icon": "Target",
+          "title": "Do NOT proceed until previous session scores 4.0/5+",
+          "content": "Each session is a gate. Do not move to Session 4 until Communication (2.25) and Technical (2.5) both clear 3.6+."
+        }
+      ],
+      "mentorSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Audit CV cleanup before running technical mocks",
+          "content": "Verify the duplicate ML project on Page 2 is fixed and that every remaining tool (`dbt`, `RAG`, `XGBoost`) has an honest, defensible story."
+        },
+        {
+          "icon": "AlertCircle",
+          "title": "Probe past headline metrics (98.2%, 99.5%, 35%)",
+          "content": "Test how accuracy, precision/recall, and latency were actually measured—and require calm, non-defensive vocal delivery."
+        },
+        {
+          "icon": "FileText",
+          "title": "Separate delivery hesitation from technical depth gaps",
+          "content": "After each session, note whether a weak answer stemmed from soft pacing (2.25) or missing SQL/ML/governance specifics (2.5)."
+        },
+        {
+          "icon": "Ban",
+          "title": "Reset expectations",
+          "content": "Passing Session 4 validates interview readiness, not a guaranteed offer. Keep practicing concise SQL and Power BI explanations before every live interview."
+        }
+      ],
+      "content": "**Non-negotiable rule:**\nIf you fail Session 4 (score <4.5/5), repeat Sessions 1-3 in Week 5. Do not send out applications with the duplicate Page-2 project or enter live Data/AI Governance interviews until you pass Session 4.\n\n**Timeline:**\n- Week 1: CV Deduplication & Vocal Confidence Drill\n- Week 2: Sessions 1-2 (Delivery Reset + SQL/BI/ML/AI Act Deep-Dive)\n- Week 3: Session 3 (Stakeholder Persuasion & STAR Polish)\n- Week 4: Session 4 (Final Pressure Test)\n- Week 5: Buffer for repetition if needed\n\nStart Week 1 CV fix and Voice Drill today. Send your updated CV and your 60-second recorded career pitch to your mentor before Session 1."
+    }
+  ]
+}

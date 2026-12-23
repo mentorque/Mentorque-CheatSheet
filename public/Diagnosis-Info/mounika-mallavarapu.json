@@ -1,0 +1,174 @@
+{
+  "name": "Mounika Mallavarapu",
+  "email": "mounikamallavarapu59@gmail.com",
+  "targetRole": "Digital Marketing & Campaign Analytics Specialist",
+  "sections": [
+    {
+      "title": "Diagnosis Summary",
+      "sectionType": "spider",
+      "spiderGraph": {
+        "labels": ["Resume & Experience Clarity", "Answer Structure", "Technical Readiness", "Role-Specific Technical", "Behavioural Story"],
+        "values": [3.4, 3.4, 3, 1, 3],
+        "maxValue": 5
+      },
+      "content": "**Primary Risk: The \"Silent Marketer With Reach-Only Metrics\" Paradox — Communication & Confidence Risk (Compounded by Role-Specific Digital Marketing Depth Gap).**\n\nMounika, your diagnostic profile exposes a critical gap between your paper background and your live interview presence. On paper, your **Resume & Experience Clarity (3.4)**, **Answer Structure (3.4)**, **Technical (3.0)**, and **Behavioural (3.0)** show a credible foundation: an **MSc in Marketing** from the National College of Ireland, 2 years as Digital Marketing & Account Executive at **3DM Digital Marketing Agency** (promotions reaching ~30,000 customers, competitor research & Power BI/Excel reporting for 7 brands), an internship at **Tech Mahindra** (8 campaigns, 10,000 reach), and current operations coordination at **MCR Group** in Dublin.\n\nHowever, your **Communication score of 1.25**, **Overall Readiness of 1.25**, and **Technical Readiness Score of 1.0** reveal why interviews break down immediately. In Digital Marketing and Account Management, **persuasive verbal communication is non-negotiable**. At 1.25 Communication, soft, hesitant delivery and short, unfinished answers make hiring managers doubt you can present to clients or stakeholders.\n\n**The Mapping Rule Analysis:**\n\nTwo specific gaps drive your **1.0 Technical Readiness Score**: first, your CV lists `Google Ads`, `Meta Ads Manager`, `GA4`, and `Power BI`, yet your bullets only cite top-of-funnel reach (`30,000 customers`, `10,000 users`) with **zero conversion, CTR, CPA, ROAS, or email metrics**. Second, since March 2025 your role at MCR Group has been *Corporate Security & Admin* (`ACT Enterprise CRM` is physical access control, not marketing automation), plus your CV has lowercase-`i` heading typos (`CORE SKiLLS`, `EXPERiENCE`, `EDUCATiON`) and an email mismatch. Without rebuilding vocal confidence and hands-on GA4/Ads/BI defense, interviewers will filter you out in the first 5 minutes."
+    },
+    {
+      "title": "How This Risk Shows Up in Interviews",
+      "sectionType": "content",
+      "content": "**Scenario A: The Resume Walkthrough (15m)**\n\n**The Red Flag:** \"Mounika, your current role since March 2025 at MCR Group is Corporate Security, Administrative & Operations Coordinator, and your last digital marketing role ended in February 2024. Why should we hire you back into Digital Marketing now?\"\n\n**Justification:** With Communication at 1.25, you risk sounding apologetic or trailing off when asked about MCR Group—instead of calmly framing your NCI MSc Marketing (`Sep 2024 – Dec 2025`) + MCR Excel dashboards (50 employees) + internal Canva/AI comms alongside your 2+ years of agency campaign work at 3DM and Tech Mahindra.\n\n---\n\n**Scenario B: The Technical Case (45m)**\n\n**The Red Flag:** \"At 3DM, your promotions reached ~30,000 customers and you built Power BI reports for 7 brands. Walk me through one Meta or Google Ads campaign—what was your CTR, CPC, conversion rate, and how did you optimize underperforming ad sets in GA4?\"\n\n**Justification:** Your **Technical Readiness Score of 1.0** shows a severe gap when moving from general marketing concepts (3.0) to live performance-marketing execution. At 1.25 Communication, you may freeze or say \"We posted content and checked insights\" without explaining campaign objectives, audience targeting, funnel metrics, or Power BI KPIs.\n\n---\n\n**Scenario C: The Behavioral Blend**\n\n**The Red Flag:** \"Tell me about a time a client among your 7 brands at 3DM wasn't happy with campaign performance, or a stakeholder at NPHDB/MCR pushed back on your communication.\"\n\n**Justification:** With Behavioural Story at 3.0 and Communication at 1.25, even a decent underlying incident loses all impact if delivered too quietly or cut short before explaining how you diagnosed the issue and persuaded the client."
+    },
+    {
+      "title": "Priority Fix Order",
+      "sectionType": "stepper",
+      "steps": [
+        {
+          "week": "Week 1",
+          "title": "The \"Vocal Presence & Marketing Pitch\" Reset",
+          "content": "Fix the 1.25 Communication crisis first. Record a daily 60-second pitch uniting your 3DM agency campaigns (7 brands, 30,000 reach), NCI MSc Marketing, and MCR internal comms/Excel reporting—speaking at full volume, steady pacing, and finishing every sentence cleanly without trailing off. **Score Target:** Communication 1.25 → 2.8"
+        },
+        {
+          "week": "Week 2",
+          "title": "Performance Marketing & Analytics Rebuild (GA4, Ads & Power BI)",
+          "content": "Close the 1.0 Technical Readiness Score gap by mastering concrete marketing math and workflows: Meta Ads Manager & Google Ads campaign structures (Awareness vs. Conversion), CTR/CPC/CPA/ROAS formulas, A/B creative testing, GA4 UTM tracking & conversion events, email open/click benchmarks, and what KPIs sat inside your 3DM Power BI client reports. **Score Target:** Role-Specific Technical 1.0 → 3.4"
+        },
+        {
+          "week": "Week 3",
+          "title": "CV Cleanup & 60-Second STAR Stories",
+          "content": "Fix CV typos (`CORE SKiLLS` → `CORE SKILLS`, `EXPERiENCE`, `EDUCATiON`), unify your email (`mounikamallavarapu59@gmail.com` vs `mounikamallavarapu2127@gmail.com`), and add a recent NCI/personal GA4 or campaign portfolio project to bridge 2025–2026. Drill 5 crisp STAR stories around client reviews, optimizing engagement, and MCR cross-functional coordination. **Score Target:** Behavioural 3.0 → 3.8"
+        },
+        {
+          "week": "Week 4",
+          "title": "The Pressure Test",
+          "content": "Full-speed Digital Marketing / Campaign Analyst mock interviews combining live campaign-optimization cases, GA4/Power BI probing, and confident vocal delivery. **Score Target:** Overall Readiness 1.25 → 4.5"
+        }
+      ],
+      "content": "Complete each phase before moving to the next. Do not skip ahead."
+    },
+    {
+      "title": "Resume-Anchored Technical Prep",
+      "sectionType": "content",
+      "content": "**Project 1: 3DM Digital Marketing Agency — Multi-Channel Campaigns & Power BI Client Reporting (7 Brands, 30,000 Reach)**\n\n**Interviewer Probe:** \"Walk me through one specific campaign among those 30,000-reach promotions at 3DM—how did you optimize targeting and engagement, and what metrics went into your weekly/monthly Power BI reports for the 7 brands?\"\n\n**Likely Struggle:** Mapping to Technical Readiness Score (1.0) and Communication (1.25), you may describe posting calendars and Canva creatives instead of funnel KPIs (impressions → CTR → landing-page bounce rate in GA4 → leads/conversions), audience segmentation, and Power BI client visualizations.\n\n**Prep Drill:** Practice this crisp walkthrough aloud: \"At 3DM, a client campaign reaching ~30,000 users was initially getting views without meaningful downstream clicks. I audited audience insights across Meta Business Suite and GA4, identified which age/interest segments drove the highest click-through and engagement rates, and shifted budget and content formats (short-form reels vs. static posts) toward top-performing cohorts. In our weekly and monthly Power BI reports across 7 brands, I tracked reach, engagement rate, CTR, CPC, and competitor benchmarks so clients saw clear ROI before next-month planning.\"\n\n---\n\n**Project 2: Tech Mahindra Business Services — Social Media Analytics & 8 Campaigns (10,000 Reach)**\n\n**Interviewer Probe:** \"Across those 3 client accounts and 8 campaigns at Tech Mahindra, give me one concrete example of how engagement-trend data changed your content plan.\"\n\n**Likely Struggle:** Saying \"I analyzed metrics and planned future content\" without naming what changed (posting time, hook format, reel vs. carousel, CTA placement).\n\n**Prep Drill:** Keep it concrete and structured: \"Across 3 client accounts and 8 campaigns reaching 10,000 users, my performance reports showed static promotional posters had flat engagement while short-form Canva reels generated noticeably higher saves and shares. I shifted our content mix toward problem-led reels with clear CTAs, improving engagement consistency across subsequent campaigns.\"\n\n---\n\n**Project 3: MCR Group (NPHDB) — Internal Comms, 50-Employee Excel Dashboards & ACT Enterprise CRM**\n\n**Interviewer Probe:** \"How does managing `ACT Enterprise CRM` ID cards and reception coverage at MCR Group relate to Digital Marketing—and what did your 50-employee Excel dashboard track?\"\n\n**Likely Struggle:** Getting flustered or over-claiming `ACT Enterprise CRM` as a marketing CRM (when it is a physical security/access system).\n\n**Prep Drill:** Be transparent and smart: \"While studying my MSc in Marketing at NCI, MCR Group gave me Irish workplace experience at NPHDB—building Excel operational dashboards for 50 staff, designing internal staff-engagement communications with Canva and AI tools, and maintaining accurate records in ACT Enterprise CRM. That kept my stakeholder coordination and reporting sharp while I completed my MSc.\""
+    },
+    {
+      "title": "Interview Answer Construction Guidance",
+      "sectionType": "content",
+      "content": "**Project:** Optimizing campaign targeting and client reporting across 7 brands at 3DM Digital Marketing Agency.\n\n**Baseline Answer (Score 1.25 - Short, Tentative & Reach-Only):**\n\"At 3DM Digital Marketing Agency, I worked as a Digital Marketing and Account Executive. I executed social media, email, and influencer campaigns, monitored insights for 30,000 customers, and made Excel and Power BI reports for 7 brands.\"\n\n**Fixed Answer (Score 4.5+ - Confident, Analytical & Structured):**\n\"At 3DM Digital Marketing Agency, several of our 7 brand clients were investing in social and email promotions without clear visibility into which audience segments or competitor trends were actually driving engagement. (Situation) My goal was to optimize campaign targeting across promotions reaching ~30,000 customers and standardize performance reporting for client review meetings. (Task) I tracked campaign performance across Meta insights and Google Analytics 4, benchmarked competitor positioning across all 7 brands, reallocated content calendars toward higher-performing audience segments, and built weekly and monthly Excel and Power BI reports translating metrics into clear next-step recommendations. (Action) This kept clients aligned on campaign ROI during monthly reviews and consistently improved audience engagement across our active promotions. (Result)\"\n\n**Justification:** Notice how the Fixed answer leverages your solid 3.4 Structure while fixing Communication (1.25) and Technical Readiness (1.0): it opens with a clear client problem, ties GA4 + competitor benchmarking + Power BI into a logical workflow, and ends decisively without inventing fake ROAS numbers."
+    },
+    {
+      "title": "High-Risk Questions (The Landmines)",
+      "sectionType": "content",
+      "content": "\"Your CV has lowercase `i` typos in headings (`CORE SKiLLS`, `EXPERiENCE`, `EDUCATiON`), a different email (`mounikamallavarapu2127@gmail.com` vs `mounikamallavarapu59@gmail.com`), and zero marketing work since Feb 2024. Why?\" **(Risk: Communication 1.25 + Resume Clarity 3.4 — fix typos/email immediately and prepare a calm 25-second answer)**\n\n\"You list `Google Ads` and `Meta Ads Manager` under skills, yet none of your bullets show CTR, CPC, CPA, or ROAS. Walk me through how you set up a conversion campaign from scratch.\" **(Risk: Technical Readiness Score 1.0 — must know campaign → ad set → ad, pixel/GA4 conversion tracking, and bidding basics cold)**\n\n\"At MCR Group, you list `ACT Enterprise CRM`. Is that a marketing automation CRM like HubSpot, or physical security access software?\" **(Risk: Technical Readiness Score 1.0 — never bluff; explain accurately as physical access/admin CRM)**\n\n\"In Google Analytics 4, what is the difference between a Session, an Engaged Session, and a Key Event (Conversion)—and how do UTMs help?\" **(Risk: Technical Readiness Score 1.0 — core GA4 interview question)**\n\n\"Walk me through what charts and DAX/KPIs you put in your Power BI reports for the 7 brands at 3DM.\" **(Risk: Technical 3.0 vs. 1.0 — describe actual marketing visuals clearly)**\n\n\"Tell me about a campaign at 3DM or Tech Mahindra that underperformed, and what you changed to fix it.\" **(Risk: Communication 1.25 + Behavioural 3.0 — speak clearly and own the learning)**\n\n\"What did you learn in your NCI MSc Marketing (`Sep 2024 – Dec 2025`) that you haven't yet applied in a job—and why not build a live portfolio project since Dec 2025?\" **(Risk: Communication 1.25 — build and pitch one fresh GA4/Ads/SEO portfolio case)**"
+    },
+    {
+      "title": "Mock Interview Plan (Mentor-Led)",
+      "sectionType": "mockGraphs",
+      "graphs": [
+        {
+          "title": "Mock Interview Timeline",
+          "type": "timeline",
+          "data": [
+            {
+              "timing": "Week 2, Day 1",
+              "label": "Session 1: Vocal Presence & Career Narrative Reset",
+              "duration": "45 minutes",
+              "objective": "Break the 1.25 Communication freeze; practice full-volume, 60-second pitches connecting 3DM, NCI MSc, and MCR Group without sounding apologetic. Lift Communication from 1.25 toward 2.8."
+            },
+            {
+              "timing": "Week 2, Day 5",
+              "label": "Session 2: Performance Marketing, GA4 & Power BI Rebuild",
+              "duration": "50 minutes",
+              "objective": "Drill Google Ads / Meta Ads funnel math (CTR, CPC, CPA, ROAS), GA4 events & UTMs, and 3DM Power BI reporting to lift Role-Specific Technical from 1.0 toward 3.4."
+            },
+            {
+              "timing": "Week 3, Day 3",
+              "label": "Session 3: Client Account Management & Stakeholder Stories",
+              "duration": "45 minutes",
+              "objective": "Develop confident 60-second STAR stories on handling 7-brand client feedback at 3DM, Tech Mahindra optimizations, and MCR coordination to lift Behavioural from 3.0 toward 3.8."
+            },
+            {
+              "timing": "Week 4, Day 2",
+              "label": "Session 4: The Final Pressure Test",
+              "duration": "60 minutes",
+              "objective": "Full-speed Digital Marketing / Campaign Analyst simulation with live campaign-diagnosis cases and rapid follow-ups. Validate Overall Readiness reaches 4.5."
+            }
+          ]
+        },
+        {
+          "title": "Focus Areas by Session",
+          "type": "bar",
+          "data": [
+            { "label": "Session 1: Communication & Vocal Confidence", "value": 10, "max": 10 },
+            { "label": "Session 2: GA4, Paid Ads & BI Fundamentals", "value": 10, "max": 10 },
+            { "label": "Session 3: Client Stories & CV Polish", "value": 8, "max": 10 },
+            { "label": "Session 4: Full Pressure Simulation", "value": 10, "max": 10 }
+          ]
+        }
+      ],
+      "content": "**Session 1: Vocal Presence & Career Narrative Reset**\n\n**Focus:** Speaking volume, sentence completion, and explaining the MCR Group Corporate Security role confidently.\n\n**Mentor Push:** Time every response. If Mounika stops under 30 seconds or drops her voice, pause silently and have her repeat the full answer clearly at conversational volume.\n\n---\n\n**Session 2: Performance Marketing, GA4 & Power BI Rebuild**\n\n**Focus:** Closing the 1.0 Technical Readiness Score gap on real digital marketing execution.\n\n**Mentor Push:** Ask practical campaign questions: \"Your Meta ad has high impressions (30,000) but a 0.3% CTR—what do you diagnose first?\" and \"Explain UTM parameters and GA4 Key Events.\" Do not accept vague social-media generalities.\n\n---\n\n**Session 3: Client Account Management & Stakeholder Stories**\n\n**Focus:** Lifting Behavioural (3.0 → 3.8) and verifying CV typo/email fixes.\n\n**Mentor Push:** Roleplay a demanding 3DM brand client asking why their competitor is outperforming them. Test whether Mounika stays calm and walks through her competitor-research findings.\n\n---\n\n**Session 4: The Final Pressure Test**\n\n**Focus:** Full 60-minute Digital Marketing & Analytics simulation.\n\n**Mentor Push:** Combine live campaign troubleshooting, GA4/Power BI questions, and \"Why hire you after 2 years out of marketing?\" Verify Communication and Role-Specific Technical clear 3.8+ and Overall Readiness reaches 4.5."
+    },
+    {
+      "title": "Expected Outcome",
+      "sectionType": "expectedOutcome",
+      "currentScore": 1.25,
+      "targetScore": 4.5,
+      "maxScore": 5,
+      "metrics": [
+        { "label": "Resume walkthrough", "current": "3.4", "target": "4.5" },
+        { "label": "Answer Structure", "current": "3.4", "target": "4.5" },
+        { "label": "Role-Specific Technical", "current": "1", "target": "4.5" },
+        { "label": "Communication + Behavioural", "current": "1.25", "target": "4.5" }
+      ],
+      "content": "**Target Average Score: 4.5**\n\n**Measurable Change:**\n\n- Move from silent, reach-only summaries (\"I posted content reaching 30,000 users\") to confident, structured walkthroughs covering audience segmentation, GA4/UTM tracking, Power BI client KPIs, and campaign optimization logic.\n- Clean up CV heading typos (`CORE SKiLLS` → `CORE SKILLS`), unify the contact email, and bridge the MCR Group admin role cleanly into Irish Digital Marketing roles.\n- The \"After\" Persona: A \"Vocal, Metrics-Fluent Digital Marketing & Campaign Analyst\" who pitches campaign insights with client-ready confidence."
+    },
+    {
+      "title": "How to Use This Plan",
+      "sectionType": "howToUse",
+      "candidateSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Fix CV typos & complete Week 1 Voice Drill before Session 1",
+          "content": "Fix `CORE SKiLLS` / `EXPERiENCE` / `EDUCATiON`, unify your email (`mounikamallavarapu59@gmail.com` vs `mounikamallavarapu2127@gmail.com`), and record a daily 60-second pitch at full volume. Targets Communication (1.25 → 2.8)."
+        },
+        {
+          "icon": "FileText",
+          "title": "Build a 1-page GA4, Paid Ads & Marketing Math sheet",
+          "content": "Write down crisp explanations and formulas for CTR, CPC, CPA, ROAS, UTM tagging, GA4 Key Events, and what your 3DM Power BI reports showed."
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Re-practice failed answers aloud within 24 hours",
+          "content": "Don't just read notes—speak corrected marketing explanations aloud three times and listen back to check vocal energy and completeness."
+        },
+        {
+          "icon": "Target",
+          "title": "Do NOT proceed until previous session scores 4.0/5+",
+          "content": "Each session is a strict gate. With Communication (1.25) and Role-Specific Technical (1.0) both critical, do not jump ahead until delivery and campaign basics are solid."
+        }
+      ],
+      "mentorSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Refuse 15-second answers or quiet delivery",
+          "content": "At 1.25 Communication, waiting silently for Mounika to finish and expand her answers is essential—never rescue her with leading prompts."
+        },
+        {
+          "icon": "AlertCircle",
+          "title": "Drill performance-marketing mechanics past reach numbers",
+          "content": "Push her on CTR, CPA, GA4 UTMs, and Power BI visuals so her 1.0 Technical Readiness Score rises to match her 3.4 CV."
+        },
+        {
+          "icon": "FileText",
+          "title": "Verify CV typos and portfolio bridge before job applications",
+          "content": "Confirm heading typos and email mismatch are fixed, and encourage one fresh NCI/personal GA4 or Meta Ads case study to bridge 2025–2026."
+        },
+        {
+          "icon": "Ban",
+          "title": "Reset expectations",
+          "content": "Passing Session 4 validates interview readiness, not a guaranteed offer. Target Digital Marketing Executive, Content & Campaign Coordinator, and Marketing Analyst roles."
+        }
+      ],
+      "content": "**Non-negotiable rule:**\nIf you fail Session 4 (score <4.5/5), repeat Sessions 1-3 in Week 5. Do not apply to competitive Digital Marketing roles until your Communication and Role-Specific Technical both clear 3.5+.\n\n**Timeline:**\n- Week 1: Vocal Presence & Marketing Pitch Reset + CV Typo Fix\n- Week 2: Sessions 1-2 (Voice Reset + GA4/Ads/Power BI Rebuild)\n- Week 3: Session 3 (Client Account Management & STAR Stories)\n- Week 4: Session 4 (Final Pressure Test)\n- Week 5: Buffer for repetition if needed\n\nStart Week 1 CV fix and Voice Drill today. Send your corrected CV and your first 60-second recorded 3DM + MCR pitch to your mentor before Session 1."
+    }
+  ]
+}

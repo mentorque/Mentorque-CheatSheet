@@ -1,0 +1,174 @@
+{
+  "name": "Harshiv Patel",
+  "email": "harshivpatel1008@gmail.com",
+  "targetRole": "Graduate Software Developer (Backend & Systems Engineering)",
+  "sections": [
+    {
+      "title": "Diagnosis Summary",
+      "sectionType": "spider",
+      "spiderGraph": {
+        "labels": ["Resume & Experience Clarity", "Answer Structure", "Technical Readiness", "Role-Specific Technical", "Behavioural Story"],
+        "values": [4, 3.6, 3, 3.14, 3],
+        "maxValue": 5
+      },
+      "content": "**Primary Risk: The \"Impressive Builder Who Sounds Unsure Without Industry Title\" Paradox — Communication & Confidence Risk.**\n\nHarshiv, your diagnostic profile shows a classic graduate-engineering paradox. On paper, your **Resume & Experience Clarity score of 4.0** and **Answer Structure of 3.6** are strong—and your technical projects are far above average for a Computing Science graduate: **Phanix** (a 64-bit `no_std` Rust x86_64 OS kernel with four-level paging, custom heap allocator, IDT, and cooperative async executor), **ShareBox** (FastAPI + Google App Engine + Firebase Auth + Firestore hierarchical storage + GitHub Actions CI/CD), and an **AES-256-GCM File Encryption Tool** with pytest and cross-platform CI.\n\nHowever, your **Communication score of 2.5** and **Overall Readiness of 2.5**—alongside **Technical (3.0 / 3.14)** and **Behavioural (3.0)**—reveal why you risk losing graduate offers. Because your paid work history is retail (**SPAR Ireland** and **AppleGreen**) and you graduated in May 2026 without a formal software internship, you enter technical screens sounding apologetic instead of proud of the engineering depth in *Phanix* and *ShareBox*.\n\n**The Mapping Rule Analysis:**\n\nWhen an interviewer asks *\"Walk me through how four-level paging or your custom heap allocator works in Phanix\"* or probes *\"You list Spring Boot, Java, Angular, MySQL, and Distributed Systems, yet your projects only use Python, FastAPI, and Rust—where did you use those?\"*, **2.5 Communication** shows up as soft tone, hedging qualifiers, and rushed transitions instead of calm, confident engineering ownership."
+    },
+    {
+      "title": "How This Risk Shows Up in Interviews",
+      "sectionType": "content",
+      "content": "**Scenario A: The Resume Walkthrough (15m)**\n\n**The Red Flag:** \"Harshiv, you graduated from Griffith College in May 2026, your work experience is SPAR and AppleGreen retail, and you're starting an AWS cert in Nov 2026. Why haven't you had a software internship, and what have you built since graduating?\"\n\n**Justification:** With Communication at 2.5, you risk sounding defensive or defeated about working retail to fund your degree in Cork, rather than confidently framing SPAR (10–12 team coordination, 320 customers/day, +10% display-driven sales) as teamwork resilience while pivoting straight into your *ShareBox* and *Phanix* engineering builds.\n\n---\n\n**Scenario B: The Technical Case (45m)**\n\n**The Red Flag:** \"Walk me through *ShareBox*—how does Firebase Auth JWT verification protect Firestore and Google Cloud Storage routes in FastAPI, and what happens if two users upload to the same path?\"\n\n**Justification:** Your Technical score (3.0) and Technical Readiness Score (3.14) mean you built the app, but at 2.5 Communication you may give brief surface summaries (\"FastAPI checks the Firebase token and saves to Cloud Storage\") instead of confidently explaining bearer-token middleware, signed URLs vs. proxied uploads, and Firestore transaction/concurrency rules.\n\n---\n\n**Scenario C: The Behavioral Blend**\n\n**The Red Flag:** \"Tell me about a tough debugging bug you hit in *Phanix* or *File Encryption Tool*, or a high-pressure conflict on your 10–12 member SPAR team.\"\n\n**Justification:** With Behavioural Story at 3.0 and Communication at 2.5, your answers stay organized (3.6 Structure) but lack vocal punch and engineering drama—missing the chance to showcase how you diagnosed Debian Linux CI conflicts or QEMU kernel triple-faults."
+    },
+    {
+      "title": "Priority Fix Order",
+      "sectionType": "stepper",
+      "steps": [
+        {
+          "week": "Week 1",
+          "title": "The \"Vocal Conviction & Graduate Pitch\" Drill",
+          "content": "Fix the 2.5 Communication bottleneck first. Drop any apologetic tone about SPAR/AppleGreen retail. Record a daily 60-second graduate pitch leading with *ShareBox* (FastAPI/GCP), *Phanix* (Rust OS kernel), and *AES-256-GCM* encryption—speaking at steady volume, pausing after key technical terms, and finishing every sentence decisively. **Score Target:** Communication 2.5 → 3.8"
+        },
+        {
+          "week": "Week 2",
+          "title": "Project Architecture & Coursework Skill Defense",
+          "content": "Raise Technical (3.0 → 4.2) by drilling crisp 60-second defenses of: (1) *ShareBox* FastAPI + Firebase JWT + GCS signed-URL/Firestore hierarchy, (2) *Phanix* four-level paging, IDT interrupts & cooperative async executor, (3) AES-256-GCM authenticated encryption (nonce/tag), and (4) honest boundaries for coursework skills (`Java/Spring Boot`, `MySQL`, `C#`, `AWS SAA`). **Score Target:** Technical 3.0 → 4.2"
+        },
+        {
+          "week": "Week 3",
+          "title": "Debugging & Teamwork STAR Storybank",
+          "content": "Elevate Behavioural (3.0 → 4.0) with 5 crisp STAR stories: (1) resolving Debian Linux dependency conflicts in CI for *File Encryption Tool*, (2) debugging a QEMU triple-fault/paging bug in *Phanix*, (3) solving a Firestore root-provisioning edge case in *ShareBox*, (4) SPAR 10–12 team coordination & +10% display result, and (5) handling a rushed AppleGreen customer dispute. **Score Target:** Behavioural 3.0 → 4.0"
+        },
+        {
+          "week": "Week 4",
+          "title": "The Pressure Test",
+          "content": "Full-speed Graduate Software Developer mock interviews combining live backend API/data-structure probing, systems deep-dives, and confident delivery. **Score Target:** Overall Readiness 2.5 → 4.5"
+        }
+      ],
+      "content": "Complete each phase before moving to the next. Do not skip ahead."
+    },
+    {
+      "title": "Resume-Anchored Technical Prep",
+      "sectionType": "content",
+      "content": "**Project 1: ShareBox — Cloud Storage Web App (FastAPI, App Engine, Firebase Auth, Firestore, GCS)**\n\n**Interviewer Probe:** \"Walk me through what happens end-to-end when a user logs into *ShareBox* for the first time, creates a nested folder, and uploads a file—how do you enforce authorization so User A can't read User B's GCS objects?\"\n\n**Likely Struggle:** Mapping to Communication (2.5) and Technical (3.0), you may say \"Firebase handles login and Firestore stores folders\" without explaining server-side ID-token verification in FastAPI, idempotent root-folder creation on first login, or GCS object-prefix ACLs / signed URLs.\n\n**Prep Drill:** Practice this crisp walkthrough aloud: \"In *ShareBox*, the client authenticates via Firebase Auth and sends a JWT ID token in the `Authorization` header to FastAPI on Google App Engine. A FastAPI dependency verifies the token signature via Firebase Admin SDK, extracts the `uid`, and idempotently provisions a root Firestore metadata document on first login. Hierarchical folders live as parent-referenced Firestore documents, while binary files go to Google Cloud Storage scoped under `users/{uid}/...` with server-validated path ownership—deployed automatically via GCP CLI and GitHub Actions.\"\n\n---\n\n**Project 2: Phanix — 64-bit Rust (`no_std`) OS Kernel (Paging, Heap Allocator, IDT, Async Executor)**\n\n**Interviewer Probe:** \"Most graduates don't build an x86_64 kernel in Rust. Why did you implement four-level paging and a cooperative async executor, and what was the hardest bug you hit in QEMU?\"\n\n**Likely Struggle:** Diving straight into register names without first framing *why* each subsystem exists, or sounding hesitant when explaining cooperative vs. preemptive multitasking.\n\n**Prep Drill:** Deliver it with pride and clarity: \"I built *Phanix* in `no_std` Rust to master OS internals from bare metal up. Because `no_std` has no OS runtime, I wrote a custom entry point, Interrupt Descriptor Table for hardware/PS2 keyboard interrupts, four-level page-table mapping for virtual-to-physical memory isolation, and a custom heap allocator so dynamic structures could run. On top of that, I built a cooperative async executor (`Future` polling queue) so the shell and background tasks could yield cleanly without full preemptive context-switching overhead.\"\n\n---\n\n**Project 3: File Encryption Tool (Python, AES-256-GCM, pytest, Debian Linux CI)**\n\n**Interviewer Probe:** \"Why choose AES-256-GCM over AES-CBC, how do you manage keys and nonces safely during batch encryption, and what Debian Linux CI conflict did you solve?\"\n\n**Likely Struggle:** Forgetting why GCM's authentication tag matters (tamper detection / AEAD) or that reusing a 96-bit nonce with the same key breaks GCM security.\n\n**Prep Drill:** Keep it sharp: \"I chose AES-256-GCM because it provides Authenticated Encryption with Associated Data (AEAD)—guaranteeing both confidentiality and integrity verification without needing a separate HMAC. Each encrypted file uses a fresh random 96-bit nonce derived via CSPRNG alongside key-derivation (PBKDF2/Argon2), verified across cross-platform `pytest` suites in CI after resolving `cryptography`/wheel build mismatches on Debian Linux.\""
+    },
+    {
+      "title": "Interview Answer Construction Guidance",
+      "sectionType": "content",
+      "content": "**Project:** Building *ShareBox* with secure authentication, automatic root provisioning, and CI/CD deployment.\n\n**Baseline Answer (Score 2.5 - Tentative & Surface-Level):**\n\"For my ShareBox project, I built a cloud storage web app using FastAPI, Google App Engine, Firebase Authentication, Firestore, and Google Cloud Storage. I added hierarchical directories and automatic root provisioning on first login, and set up deployment using GCP CLI and GitHub Actions.\"\n\n**Fixed Answer (Score 4.5+ - Confident, Architectural & Graduate-Standout):**\n\"I wanted to build a multi-user cloud storage backend that enforced strict per-user isolation and zero-touch onboarding rather than relying on static bucket access. (Situation) My goal in *ShareBox* was to design a secure FastAPI service on Google App Engine that authenticated users, provisioned isolated folder trees automatically, and shipped reliably via CI/CD. (Task) I integrated Firebase Auth JWT verification into FastAPI request dependencies to gate every endpoint by verified `uid`, modeled hierarchical directories in Firestore with idempotent root-folder provisioning on first login, stored encrypted/scoped objects in Google Cloud Storage, and automated testing and App Engine rollouts with GitHub Actions and the GCP CLI. (Action) The result was a clean, reproducible cloud storage service with strict tenant isolation and automated deployments. (Result)\"\n\n**Justification:** Notice how the Fixed answer keeps your exact project facts without inventing metrics, while replacing a flat list of GCP tools with clear architectural intent (per-user isolation, idempotent onboarding, JWT verification) and confident pacing—directly lifting Communication (2.5) and Technical defense (3.0)."
+    },
+    {
+      "title": "High-Risk Questions (The Landmines)",
+      "sectionType": "content",
+      "content": "\"Your skills list `Java`, `Spring Boot`, `Angular`, `C#`, `MySQL`, `MongoDB`, and `Microservices`, yet none of your 3 projects use them. Which did you only touch in Griffith College coursework?\" **(Risk: Technical 3.0 — be 100% honest about coursework vs. deep project mastery in Python/Rust)**\n\n\"You graduated in May 2026 and are still working at SPAR while starting an AWS cert in Nov 2026. Why haven't you landed a developer role yet, and what are you building right now?\" **(Risk: Communication 2.5 — answer calmly in 25 seconds without sounding defeated)**\n\n\"In *Phanix*, what happens on x86_64 when a page fault occurs, and how does your custom heap allocator prevent fragmentation or double-free?\" **(Risk: Technical Readiness Score 3.14 — if you put an OS kernel on your CV, know its memory/interrupt mechanics cold)**\n\n\"In your *File Encryption Tool*, what happens if you accidentally encrypt two files with the same AES-GCM key and nonce?\" **(Risk: Technical 3.0 — must know XOR keystream reuse destroys confidentiality & auth key)**\n\n\"Tell me about a time you made a mistake at SPAR or AppleGreen—or broke something in Git/CI—and how you handled it.\" **(Risk: Behavioural 3.0 + Communication 2.5 — deliver with ownership and steady pacing)**\n\n\"At SPAR, you say organising merchandise displays contributed to a 10% increase in sales. How did you actually measure that 10%?\" **(Risk: Structure 3.6 — explain the store/category comparison cleanly without exaggerating)**\n\n\"Walk me through how you would design a simple REST API with rate limiting and database transactions in FastAPI or Spring Boot.\" **(Risk: Role-Specific Technical 3.14 — practice live backend design calmly)**"
+    },
+    {
+      "title": "Mock Interview Plan (Mentor-Led)",
+      "sectionType": "mockGraphs",
+      "graphs": [
+        {
+          "title": "Mock Interview Timeline",
+          "type": "timeline",
+          "data": [
+            {
+              "timing": "Week 2, Day 1",
+              "label": "Session 1: Vocal Authority & Graduate Confidence Reset",
+              "duration": "45 minutes",
+              "objective": "Eliminate apologetic tone around SPAR/AppleGreen retail and lock in a proud 60-second graduate pitch leading with *ShareBox*, *Phanix*, and *File Encryption Tool*. Lift Communication from 2.5 toward 3.8."
+            },
+            {
+              "timing": "Week 2, Day 5",
+              "label": "Session 2: Backend, Cloud & Systems Technical Deep-Dive",
+              "duration": "50 minutes",
+              "objective": "Drill FastAPI/Firebase JWT/GCS architecture, Rust *Phanix* paging/heap/IDT, AES-256-GCM security, and honest boundaries on Java/Spring Boot/MySQL coursework to lift Technical from 3.0 toward 4.2."
+            },
+            {
+              "timing": "Week 3, Day 3",
+              "label": "Session 3: Debugging & Retail-Teamwork STAR Stories",
+              "duration": "45 minutes",
+              "objective": "Build 5 crisp 60-second STAR stories on Linux CI debugging, QEMU kernel faults, Firestore edge cases, and SPAR 10–12 team leadership to lift Behavioural from 3.0 toward 4.0."
+            },
+            {
+              "timing": "Week 4, Day 2",
+              "label": "Session 4: The Final Pressure Test",
+              "duration": "60 minutes",
+              "objective": "Full-speed Graduate Software Developer simulation combining live API design, DSA/debugging probes, and rapid follow-ups. Validate Overall Readiness reaches 4.5."
+            }
+          ]
+        },
+        {
+          "title": "Focus Areas by Session",
+          "type": "bar",
+          "data": [
+            { "label": "Session 1: Communication & Confidence", "value": 10, "max": 10 },
+            { "label": "Session 2: ShareBox, Phanix & Backend Depth", "value": 9, "max": 10 },
+            { "label": "Session 3: Debugging & Teamwork STAR", "value": 8, "max": 10 },
+            { "label": "Session 4: Full Pressure Simulation", "value": 10, "max": 10 }
+          ]
+        }
+      ],
+      "content": "**Session 1: Vocal Authority & Graduate Confidence Reset**\n\n**Focus:** Speaking volume, pacing, and owning his retail-funded degree without apology.\n\n**Mentor Push:** Stop Harshiv whenever he downplays his projects or sounds hesitant about SPAR/AppleGreen. Remind him: very few graduates build a 64-bit Rust kernel—teach him to pitch it with calm pride.\n\n---\n\n**Session 2: Backend, Cloud & Systems Technical Deep-Dive**\n\n**Focus:** *ShareBox* (FastAPI/Firebase/GCS), *Phanix* (paging/IDT/async), AES-256-GCM, and coursework vs. project boundaries.\n\n**Mentor Push:** Probe past tool names: \"How does FastAPI verify a Firebase token?\" \"Why does AES-GCM break on nonce reuse?\" and \"What have you actually built in Spring Boot vs. FastAPI?\"\n\n---\n\n**Session 3: Debugging & Teamwork STAR Stories**\n\n**Focus:** Lifting Behavioural (3.0 → 4.0) with concrete technical-debugging and SPAR teamwork incidents.\n\n**Mentor Push:** Ask for the exact Debian Linux dependency conflict he resolved in CI and how he handled busy shifts across 320 daily customers at SPAR.\n\n---\n\n**Session 4: The Final Pressure Test**\n\n**Focus:** Full 60-minute Graduate Software Developer simulation.\n\n**Mentor Push:** Mix live REST API design, DSA/SQL basics, and \"Why no software internship yet?\" Confirm Communication and Technical clear 4.0+ and Overall Readiness reaches 4.5."
+    },
+    {
+      "title": "Expected Outcome",
+      "sectionType": "expectedOutcome",
+      "currentScore": 2.5,
+      "targetScore": 4.5,
+      "maxScore": 5,
+      "metrics": [
+        { "label": "Resume walkthrough", "current": "4", "target": "4.6" },
+        { "label": "Answer Structure", "current": "3.6", "target": "4.5" },
+        { "label": "Role-Specific Technical", "current": "3.14", "target": "4.5" },
+        { "label": "Communication + Behavioural", "current": "2.5", "target": "4.5" }
+      ],
+      "content": "**Target Average Score: 4.5**\n\n**Measurable Change:**\n\n- Move from quiet, apologetic graduate introductions to poised, engineering-led pitches highlighting *ShareBox* cloud isolation, *Phanix* bare-metal Rust internals, and *AES-256-GCM* CI rigor.\n- Defend coursework skills (`Java/Spring Boot`, `MySQL`, `AWS SAA`) transparently while steering interviews toward his strongest Python/FastAPI and Rust proof points.\n- The \"After\" Persona: A \"Composure-Ready Graduate Backend & Systems Engineer\" whose vocal confidence matches his 4.0 resume and ambitious technical builds."
+    },
+    {
+      "title": "How to Use This Plan",
+      "sectionType": "howToUse",
+      "candidateSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Complete Week 1 Graduate Pitch Drill before Session 1",
+          "content": "Record a daily 60-second pitch leading with *ShareBox*, *Phanix*, and *File Encryption Tool* at steady, confident volume—with zero apologies for working retail at SPAR. Targets Communication (2.5 → 3.8)."
+        },
+        {
+          "icon": "FileText",
+          "title": "Write a 1-page architecture & crypto defense sheet",
+          "content": "Script crisp 3-sentence explanations for Firebase JWT + GCS isolation, x86_64 four-level paging/IDT, AES-256-GCM nonce safety, and basic SQL/Spring Boot coursework scope."
+        },
+        {
+          "icon": "RotateCcw",
+          "title": "Re-record hesitant or rushed answers within 24 hours",
+          "content": "Listen back to your recordings and re-drill any moment where your voice softened or you hedged a technical answer."
+        },
+        {
+          "icon": "Target",
+          "title": "Do NOT proceed until previous session scores 4.0/5+",
+          "content": "Each session is a gate. Your Resume (4.0) and Structure (3.6) are solid—do not advance to Session 4 until Communication clears 3.8+."
+        }
+      ],
+      "mentorSteps": [
+        {
+          "icon": "FileCheck",
+          "title": "Build vocal confidence without lowering technical rigor",
+          "content": "Coach Harshiv to own *Phanix* and *ShareBox* proudly while still probing deep enough to expose any shaky OS or FastAPI assumptions."
+        },
+        {
+          "icon": "AlertCircle",
+          "title": "Audit skills list honesty (Python/Rust vs. Java/Spring/Angular)",
+          "content": "Ensure he can clearly separate coursework familiarity from hands-on project depth when asked about secondary languages/frameworks."
+        },
+        {
+          "icon": "FileText",
+          "title": "Give specific feedback on pacing, hedging, and STAR impact",
+          "content": "Flag exact filler/hedge words and check that SPAR/AppleGreen stories focus on measurable ownership and calm pressure-handling."
+        },
+        {
+          "icon": "Ban",
+          "title": "Reset expectations",
+          "content": "Passing Session 4 validates interview readiness, not a guaranteed offer. Target Graduate Backend/Python/Cloud Developer roles aligned with *ShareBox* and *File Encryption Tool*."
+        }
+      ],
+      "content": "**Non-negotiable rule:**\nIf you fail Session 4 (score <4.5/5), repeat Sessions 1 and 2 in Week 5. With a 4.0 Resume and 3.6 Structure, unlocking Communication & Confidence is the fastest path to graduate offers.\n\n**Timeline:**\n- Week 1: Vocal Conviction & Graduate Pitch Drill\n- Week 2: Sessions 1-2 (Confidence Reset + Project Architecture Defense)\n- Week 3: Session 3 (Debugging & Teamwork STAR Storybank)\n- Week 4: Session 4 (Final Pressure Test)\n- Week 5: Buffer for repetition if needed\n\nStart Week 1 Pitch Drill today. Send your 60-second recorded *ShareBox* + *Phanix* pitch to your mentor before Session 1."
+    }
+  ]
+}
